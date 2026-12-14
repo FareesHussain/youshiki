@@ -1,0 +1,626 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.photos18/106000/install-38249373894557134/extension.apk",
+    "sha256": "28473a14d81550f490275f069d3a010993cdd98d896136916de2de393245d1de",
+    "bytes": 49655,
+    "package": "eu.kanade.tachiyomi.extension.all.photos18",
+    "versionName": "1.6.0",
+    "versionCode": 106000,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "28473a14d81550f490275f069d3a010993cdd98d896136916de2de393245d1de"
+  },
+  "conversion": {
+    "dexClasses": 21,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=84 patchedSites=2 patchedClasses=1 ctorsAdded=2",
+    "jarSha256": "768ff70a4750edb6c5c2097c87ddd305588d8de08b30127897e4a452d758dd01",
+    "jarBytes": 52171
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "Photos18",
+      "lang": "all",
+      "id": 225835804698740720,
+      "baseUrl": "https://www.photos18.com"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 24,
+    "hasNextPage": true,
+    "first": [
+      "萨菲拉·A：自然之姿 | /v/qlwpE",
+      " | /v/KaWkb",
+      "莉莉特的献礼 | /v/bgbYW",
+      " | /v/mbkYk",
+      " | /v/1l7PA",
+      " | /v/jz812",
+      " | /v/nLNem",
+      " | /v/mNdXE",
+      "娇兰A与拉波查A的刺激诱惑 | /v/4yokE",
+      "印第安纳与克里斯蒂娜的深情献礼 | /v/qqOb9"
+    ]
+  },
+  "details": {
+    "title": "萨菲拉·A：自然之姿",
+    "url": "/v/qlwpE",
+    "author": "",
+    "artist": "",
+    "status": 2,
+    "genres": "欧美写真",
+    "description": ""
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "Gallery",
+        "url": "/v/qlwpE",
+        "number": 0.0,
+        "dateUpload": 0
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Gallery",
+    "count": 108,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073112.avif?0"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073113.avif?0"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073114.avif?0"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073115.avif?0"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073116.avif?0"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073117.avif?0"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073118.avif?0"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073119.avif?0"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073120.avif?0"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073121.avif?0"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073122.avif?0"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073123.avif?0"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073124.avif?0"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073125.avif?0"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073126.avif?0"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073127.avif?0"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073128.avif?0"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073129.avif?0"
+      },
+      {
+        "index": 18,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073130.avif?0"
+      },
+      {
+        "index": 19,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073131.avif?0"
+      },
+      {
+        "index": 20,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073132.avif?0"
+      },
+      {
+        "index": 21,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073133.avif?0"
+      },
+      {
+        "index": 22,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073134.avif?0"
+      },
+      {
+        "index": 23,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073135.avif?0"
+      },
+      {
+        "index": 24,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073136.avif?0"
+      },
+      {
+        "index": 25,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073137.avif?0"
+      },
+      {
+        "index": 26,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073138.avif?0"
+      },
+      {
+        "index": 27,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073139.avif?0"
+      },
+      {
+        "index": 28,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073140.avif?0"
+      },
+      {
+        "index": 29,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073141.avif?0"
+      },
+      {
+        "index": 30,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073142.avif?0"
+      },
+      {
+        "index": 31,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073143.avif?0"
+      },
+      {
+        "index": 32,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073144.avif?0"
+      },
+      {
+        "index": 33,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073145.avif?0"
+      },
+      {
+        "index": 34,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073146.avif?0"
+      },
+      {
+        "index": 35,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073147.avif?0"
+      },
+      {
+        "index": 36,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073148.avif?0"
+      },
+      {
+        "index": 37,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073149.avif?0"
+      },
+      {
+        "index": 38,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073150.avif?0"
+      },
+      {
+        "index": 39,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073151.avif?0"
+      },
+      {
+        "index": 40,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073152.avif?0"
+      },
+      {
+        "index": 41,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073153.avif?0"
+      },
+      {
+        "index": 42,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073154.avif?0"
+      },
+      {
+        "index": 43,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073155.avif?0"
+      },
+      {
+        "index": 44,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073156.avif?0"
+      },
+      {
+        "index": 45,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073157.avif?0"
+      },
+      {
+        "index": 46,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073158.avif?0"
+      },
+      {
+        "index": 47,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073159.avif?0"
+      },
+      {
+        "index": 48,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073160.avif?0"
+      },
+      {
+        "index": 49,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073161.avif?0"
+      },
+      {
+        "index": 50,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073162.avif?0"
+      },
+      {
+        "index": 51,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073163.avif?0"
+      },
+      {
+        "index": 52,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073164.avif?0"
+      },
+      {
+        "index": 53,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073165.avif?0"
+      },
+      {
+        "index": 54,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073166.avif?0"
+      },
+      {
+        "index": 55,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073167.avif?0"
+      },
+      {
+        "index": 56,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073168.avif?0"
+      },
+      {
+        "index": 57,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073169.avif?0"
+      },
+      {
+        "index": 58,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073170.avif?0"
+      },
+      {
+        "index": 59,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073171.avif?0"
+      },
+      {
+        "index": 60,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073172.avif?0"
+      },
+      {
+        "index": 61,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073173.avif?0"
+      },
+      {
+        "index": 62,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073174.avif?0"
+      },
+      {
+        "index": 63,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073175.avif?0"
+      },
+      {
+        "index": 64,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073176.avif?0"
+      },
+      {
+        "index": 65,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073177.avif?0"
+      },
+      {
+        "index": 66,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073178.avif?0"
+      },
+      {
+        "index": 67,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073179.avif?0"
+      },
+      {
+        "index": 68,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073180.avif?0"
+      },
+      {
+        "index": 69,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073181.avif?0"
+      },
+      {
+        "index": 70,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073182.avif?0"
+      },
+      {
+        "index": 71,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073183.avif?0"
+      },
+      {
+        "index": 72,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073184.avif?0"
+      },
+      {
+        "index": 73,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073185.avif?0"
+      },
+      {
+        "index": 74,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073186.avif?0"
+      },
+      {
+        "index": 75,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073187.avif?0"
+      },
+      {
+        "index": 76,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073188.avif?0"
+      },
+      {
+        "index": 77,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073189.avif?0"
+      },
+      {
+        "index": 78,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073190.avif?0"
+      },
+      {
+        "index": 79,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073191.avif?0"
+      },
+      {
+        "index": 80,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073192.avif?0"
+      },
+      {
+        "index": 81,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073193.avif?0"
+      },
+      {
+        "index": 82,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073194.avif?0"
+      },
+      {
+        "index": 83,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073195.avif?0"
+      },
+      {
+        "index": 84,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073196.avif?0"
+      },
+      {
+        "index": 85,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073197.avif?0"
+      },
+      {
+        "index": 86,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073198.avif?0"
+      },
+      {
+        "index": 87,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073199.avif?0"
+      },
+      {
+        "index": 88,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073200.avif?0"
+      },
+      {
+        "index": 89,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073201.avif?0"
+      },
+      {
+        "index": 90,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073202.avif?0"
+      },
+      {
+        "index": 91,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073203.avif?0"
+      },
+      {
+        "index": 92,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073204.avif?0"
+      },
+      {
+        "index": 93,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073205.avif?0"
+      },
+      {
+        "index": 94,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073206.avif?0"
+      },
+      {
+        "index": 95,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073207.avif?0"
+      },
+      {
+        "index": 96,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073208.avif?0"
+      },
+      {
+        "index": 97,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073209.avif?0"
+      },
+      {
+        "index": 98,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073210.avif?0"
+      },
+      {
+        "index": 99,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073211.avif?0"
+      },
+      {
+        "index": 100,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073212.avif?0"
+      },
+      {
+        "index": 101,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073213.avif?0"
+      },
+      {
+        "index": 102,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073214.avif?0"
+      },
+      {
+        "index": 103,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073215.avif?0"
+      },
+      {
+        "index": 104,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073216.avif?0"
+      },
+      {
+        "index": 105,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073217.avif?0"
+      },
+      {
+        "index": 106,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073218.avif?0"
+      },
+      {
+        "index": 107,
+        "url": "",
+        "imageUrl": "https://img.photos18.com/images/image/3207/32073219.avif?0"
+      }
+    ]
+  },
+  "error": "java.lang.IllegalStateException: image body is not JPEG/PNG/GIF/WebP: 00000020",
+  "durationMs": 4043
+}

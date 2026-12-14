@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>day</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ zile</string>
+			<key>one</key>
+			<string>O zi</string>
+			<key>other</key>
+			<string>%2$@ zile</string>
+		</dict>
+	</dict>
+	<key>download_amount</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Următoarele %2$@ capitole</string>
+			<key>one</key>
+			<string>Următorul capitol</string>
+			<key>other</key>
+			<string>Următoarele %2$@ capitole</string>
+		</dict>
+	</dict>
+	<key>download_queue_summary</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ rămase</string>
+			<key>one</key>
+			<string>%2$@ rămasă</string>
+			<key>other</key>
+			<string>%2$@ rămase</string>
+		</dict>
+	</dict>
+	<key>lock_after_mins</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>După %2$@ minute</string>
+			<key>one</key>
+			<string>După %2$@ minut</string>
+			<key>other</key>
+			<string>După %2$@ de minute</string>
+		</dict>
+	</dict>
+	<key>manga_num_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ capitole</string>
+			<key>one</key>
+			<string>%2$@ capitol</string>
+			<key>other</key>
+			<string>%2$@ de capitole</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.copyTitle</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Copiați %2$@ intrări?</string>
+			<key>one</key>
+			<string>Copiați %2$@ intrare?</string>
+			<key>other</key>
+			<string>Copiați %2$@ de intrări?</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.migrateTitle</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Migrați %2$@ intrări?</string>
+			<key>one</key>
+			<string>Migrați %2$@ intrare?</string>
+			<key>other</key>
+			<string>Migrați %2$@ de intrări?</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.skipText</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ intrări au fost omise</string>
+			<key>one</key>
+			<string>O intrare a fost omisă</string>
+			<key>other</key>
+			<string>%2$@ de intrări au fost omise</string>
+		</dict>
+	</dict>
+	<key>missing_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Lipsesc %2$@ capitole</string>
+			<key>one</key>
+			<string>Lipsește %2$@ capitol</string>
+			<key>other</key>
+			<string>Lipsesc %2$@ capitole</string>
+		</dict>
+	</dict>
+	<key>missing_chapters_warning</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Omiterea a %2$@ capitole, fie că sursa nu le are, fie că au fost filtrate</string>
+			<key>one</key>
+			<string>Omiterea %2$@ capitol, fie că sursa lipsește, fie că a fost filtrată</string>
+			<key>other</key>
+			<string>Omiterea a %2$@ capitole, fie că sursa nu le are, fie că au fost filtrate</string>
+		</dict>
+	</dict>
+	<key>next_unread_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Următoarele %2$@ capitole necitite</string>
+			<key>one</key>
+			<string>Următorul capitol necitit</string>
+			<key>other</key>
+			<string>Următoarele %2$@ de capitole necitite</string>
+		</dict>
+	</dict>
+	<key>notification_chapters_generic</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ capitole noi</string>
+			<key>one</key>
+			<string>%2$@ capitol nou</string>
+			<key>other</key>
+			<string>%2$@ capitole noi</string>
+		</dict>
+	</dict>
+	<key>notification_chapters_multiple_and_more</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Capitolele %2$@ și încă %3$@ în plus</string>
+			<key>one</key>
+			<string>Capitolele %2$@ și încă unul</string>
+			<key>other</key>
+			<string>Capitolele %2$@ și încă %3$@ mai multe</string>
+		</dict>
+	</dict>
+	<key>notification_new_chapters_summary</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Pentru %2$@ intrări</string>
+			<key>one</key>
+			<string>Pentru %2$@ intrare</string>
+			<key>other</key>
+			<string>Pentru %2$@ intrări</string>
+		</dict>
+	</dict>
+	<key>notification_update_error</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>actualizari esuate</string>
+			<key>one</key>
+			<string>actualizare esuata</string>
+			<key>other</key>
+			<string>actualizari esuate</string>
+		</dict>
+	</dict>
+	<key>num_categories</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ categorii</string>
+			<key>one</key>
+			<string>%2$@ categorie</string>
+			<key>other</key>
+			<string>%2$@ de categorii</string>
+		</dict>
+	</dict>
+	<key>num_repos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ repozitorii</string>
+			<key>one</key>
+			<string>%2$@ repozitoriu</string>
+			<key>other</key>
+			<string>%2$@ de repozitorii</string>
+		</dict>
+	</dict>
+	<key>num_trackers</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ servicii de urmărire</string>
+			<key>one</key>
+			<string>%2$@ serviciu de urmărire</string>
+			<key>other</key>
+			<string>%2$@ de servicii de urmărire</string>
+		</dict>
+	</dict>
+	<key>pref_pages</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ pagini</string>
+			<key>one</key>
+			<string>O pagină</string>
+			<key>other</key>
+			<string>%2$@ de pagini</string>
+		</dict>
+	</dict>
+	<key>relative_time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Acum %2$@ zile</string>
+			<key>one</key>
+			<string>Ieri</string>
+			<key>other</key>
+			<string>Acum %2$@ de zile</string>
+		</dict>
+	</dict>
+	<key>restore_completed_message</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Gata în %2$@ cu %3$@ erori</string>
+			<key>one</key>
+			<string>Gata în %2$@ cu eroarea %3$@</string>
+			<key>other</key>
+			<string>Gata în %2$@ cu %3$@ erori</string>
+		</dict>
+	</dict>
+	<key>upcoming_relative_time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>În %2$@ zile</string>
+			<key>one</key>
+			<string>Mâine</string>
+			<key>other</key>
+			<string>În %2$@ de zile</string>
+		</dict>
+	</dict>
+	<key>update_check_notification_ext_updates</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ actualizări de extensii sunt disponibile</string>
+			<key>one</key>
+			<string>Actualizare de extensie disponibilă</string>
+			<key>other</key>
+			<string>%2$@ actualizări de extensii sunt disponibile</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

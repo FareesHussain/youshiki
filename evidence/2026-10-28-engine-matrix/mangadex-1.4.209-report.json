@@ -1,0 +1,770 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/all.mangadex.apk",
+    "sha256": "d9d789196df5ae3a30a5aea9bba0becef0e27646abeb3e1ada974fe03df7b772",
+    "bytes": 109168,
+    "package": "eu.kanade.tachiyomi.extension.all.mangadex",
+    "versionName": "1.4.209",
+    "versionCode": 209,
+    "minSdk": 21,
+    "targetSdk": 34,
+    "factory": ".MangaDexFactory",
+    "extensionLib": null,
+    "contentWarning": null,
+    "signatureSchemes": [
+      "v1",
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "d9d789196df5ae3a30a5aea9bba0becef0e27646abeb3e1ada974fe03df7b772"
+  },
+  "conversion": {
+    "dexClasses": 238,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=607 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "f789caeec3dcd2a814d9e75f91de0e8e74145773216b785b424c94bf13255776",
+    "jarBytes": 252735
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexEnglish",
+      "name": "MangaDex",
+      "lang": "en",
+      "id": 2499283573021220255,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangadexAfrikaans",
+      "name": "MangaDex",
+      "lang": "af",
+      "id": 4638673959522768501,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexAlbanian",
+      "name": "MangaDex",
+      "lang": "sq",
+      "id": 987803387023224960,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexArabic",
+      "name": "MangaDex",
+      "lang": "ar",
+      "id": 3339599426223341161,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexAzerbaijani",
+      "name": "MangaDex",
+      "lang": "az",
+      "id": 9127464796236242233,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexBasque",
+      "name": "MangaDex",
+      "lang": "eu",
+      "id": 1553736397938752611,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexBelarusian",
+      "name": "MangaDex",
+      "lang": "be",
+      "id": 3601180820582582605,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexBengali",
+      "name": "MangaDex",
+      "lang": "bn",
+      "id": 4150470519566206911,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexBulgarian",
+      "name": "MangaDex",
+      "lang": "bg",
+      "id": 5463447640980279236,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexBurmese",
+      "name": "MangaDex",
+      "lang": "my",
+      "id": 1347402746269051958,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexCatalan",
+      "name": "MangaDex",
+      "lang": "ca",
+      "id": 5860541308324630662,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexChineseSimplified",
+      "name": "MangaDex",
+      "lang": "zh-Hans",
+      "id": 5148895169070562838,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexChineseTraditional",
+      "name": "MangaDex",
+      "lang": "zh-Hant",
+      "id": 1493666528525752601,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexChuvash",
+      "name": "MangaDex",
+      "lang": "cv",
+      "id": 2072928884077964642,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexCroatian",
+      "name": "MangaDex",
+      "lang": "hr",
+      "id": 8548374501079910130,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexCzech",
+      "name": "MangaDex",
+      "lang": "cs",
+      "id": 3578612018159256808,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexDanish",
+      "name": "MangaDex",
+      "lang": "da",
+      "id": 425785191804166217,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexDutch",
+      "name": "MangaDex",
+      "lang": "nl",
+      "id": 6750440049024086587,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexEsperanto",
+      "name": "MangaDex",
+      "lang": "eo",
+      "id": 2819252027406613931,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexEstonian",
+      "name": "MangaDex",
+      "lang": "et",
+      "id": 8773024089257004344,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexFilipino",
+      "name": "MangaDex",
+      "lang": "fil",
+      "id": 8578871918181236609,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexFinnish",
+      "name": "MangaDex",
+      "lang": "fi",
+      "id": 8254121249433835847,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexFrench",
+      "name": "MangaDex",
+      "lang": "fr",
+      "id": 4505830566611664829,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexGeorgian",
+      "name": "MangaDex",
+      "lang": "ka",
+      "id": 8952567078513962586,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexGerman",
+      "name": "MangaDex",
+      "lang": "de",
+      "id": 5098537545549490547,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexGreek",
+      "name": "MangaDex",
+      "lang": "el",
+      "id": 3260701926561129943,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexHebrew",
+      "name": "MangaDex",
+      "lang": "he",
+      "id": 1424273154577029558,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexHindi",
+      "name": "MangaDex",
+      "lang": "hi",
+      "id": 6840513937945146538,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexHungarian",
+      "name": "MangaDex",
+      "lang": "hu",
+      "id": 4284949320785450865,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexIrish",
+      "name": "MangaDex",
+      "lang": "ga",
+      "id": 3686775439235747344,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexIndonesian",
+      "name": "MangaDex",
+      "lang": "id",
+      "id": 3807502156582598786,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexItalian",
+      "name": "MangaDex",
+      "lang": "it",
+      "id": 1952071260038453057,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexJavanese",
+      "name": "MangaDex",
+      "lang": "jv",
+      "id": 1573550798452063564,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexJapanese",
+      "name": "MangaDex",
+      "lang": "ja",
+      "id": 1411768577036936240,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexKazakh",
+      "name": "MangaDex",
+      "lang": "kk",
+      "id": 8884149958776527952,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexKorean",
+      "name": "MangaDex",
+      "lang": "ko",
+      "id": 3285208643537017688,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexLatin",
+      "name": "MangaDex",
+      "lang": "la",
+      "id": 764587568075398530,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexLithuanian",
+      "name": "MangaDex",
+      "lang": "lt",
+      "id": 737986167355114438,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexMalay",
+      "name": "MangaDex",
+      "lang": "ms",
+      "id": 1471784905273036181,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexMongolian",
+      "name": "MangaDex",
+      "lang": "mn",
+      "id": 5967745367608513818,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexNepali",
+      "name": "MangaDex",
+      "lang": "ne",
+      "id": 954368055061084457,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexNorwegian",
+      "name": "MangaDex",
+      "lang": "no",
+      "id": 4872213291993424667,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexPersian",
+      "name": "MangaDex",
+      "lang": "fa",
+      "id": 3781216447842245147,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexPolish",
+      "name": "MangaDex",
+      "lang": "pl",
+      "id": 8033579885162383068,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexPortugueseBrazil",
+      "name": "MangaDex",
+      "lang": "pt-BR",
+      "id": 2655149515337070132,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexPortuguesePortugal",
+      "name": "MangaDex",
+      "lang": "pt",
+      "id": 5189216366882819742,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexRomanian",
+      "name": "MangaDex",
+      "lang": "ro",
+      "id": 4774459486579224459,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexRussian",
+      "name": "MangaDex",
+      "lang": "ru",
+      "id": 2098905203823335614,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexSerbian",
+      "name": "MangaDex",
+      "lang": "sr",
+      "id": 3507378005483435886,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexSlovak",
+      "name": "MangaDex",
+      "lang": "sk",
+      "id": 2875503798326600410,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexSpanishLatinAmerica",
+      "name": "MangaDex",
+      "lang": "es-419",
+      "id": 4938773340256184018,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexSpanishSpain",
+      "name": "MangaDex",
+      "lang": "es",
+      "id": 6400665728063187402,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexSwedish",
+      "name": "MangaDex",
+      "lang": "sv",
+      "id": 1145824452519314725,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexTamil",
+      "name": "MangaDex",
+      "lang": "ta",
+      "id": 4273071356706429527,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexTelugu",
+      "name": "MangaDex",
+      "lang": "te",
+      "id": 6886894829142702925,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexThai",
+      "name": "MangaDex",
+      "lang": "th",
+      "id": 1713554459881080228,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexTurkish",
+      "name": "MangaDex",
+      "lang": "tr",
+      "id": 3846770256925560569,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexUkrainian",
+      "name": "MangaDex",
+      "lang": "uk",
+      "id": 5779037855201976894,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexUrdu",
+      "name": "MangaDex",
+      "lang": "ur",
+      "id": 72800122520214493,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexUzbek",
+      "name": "MangaDex",
+      "lang": "uz",
+      "id": 2838715564514827672,
+      "baseUrl": "https://mangadex.org"
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mangadex.MangaDexVietnamese",
+      "name": "MangaDex",
+      "lang": "vi",
+      "id": 9194073792736219759,
+      "baseUrl": "https://mangadex.org"
+    }
+  ],
+  "search": {
+    "query": "elf",
+    "count": 20,
+    "hasNextPage": true,
+    "first": [
+      "Elf | /manga/588a9be5-7d6d-4c17-96ed-2c36ab1826fe",
+      "Elf | /manga/a518bbea-1c49-4053-8225-ef0d0923d815",
+      "Meshi ni Michibikareshi Elf | /manga/a0f0c2ae-b574-429c-9998-182fe1529ab8",
+      "Elf 17 | /manga/6b6fb1e9-6fad-4f3a-a809-b78e75410082",
+      "Ittare Elf-neechan (Fan Colored) | /manga/86f4f0e2-2eef-4990-b59a-00c789eb725b",
+      "The Abandoned Great Saint Is Doted on by an Elf and Returns to Her Homeland | /manga/0832fb33-ba5a-4eab-bfb0-6e9700a4fd46",
+      "Oishii Elf | /manga/6d1349d2-0b12-4fe5-8e18-0801c8dc400c",
+      "Elfen Lied Special Episode | /manga/9e49d426-349f-49e5-8960-4557a6d85c4c",
+      "Lanana, the Troublemaker Elf! | /manga/36404423-4c4e-4b15-b1c9-df7d172d6c40",
+      "Elf-neechan, Cum On | /manga/daaf4ef3-35e9-4c5b-a82c-277a50bad23d"
+    ]
+  },
+  "details": {
+    "title": "Elf 17",
+    "url": "/manga/6b6fb1e9-6fad-4f3a-a809-b78e75410082",
+    "author": "Yamamoto Atsuji",
+    "artist": "Yamamoto Atsuji",
+    "status": 5,
+    "genres": "Adventure, Comedy, Fantasy, Sci-Fi, Aliens, Martial Arts, Supernatural, Seinen, Content rating: Suggestive, Japanese",
+    "description": "Ruu, an elf who haphazardly won the Grand Galactic Martial Arts Tournament, and K.K., the runner-up mechanic, go on a journey across the galaxy accompanying Muscat Tylor, the eccentric prince of the Galactic Empire.\n\nFinal chapter:\nVol.8 Ch.43"
+  },
+  "chapters": {
+    "count": 6,
+    "first": [
+      {
+        "name": "Vol.2 Ch.5 - The Dreaming Alien -Planet Alie- ",
+        "url": "/chapter/d1e38b70-215c-47e3-8334-a7e0e9022819",
+        "number": -1.0,
+        "dateUpload": 1644538988000
+      },
+      {
+        "name": "Vol.1 Ch.4.5 - Savior of the Desert -Planet Arahas- ",
+        "url": "/chapter/879f6f52-a88d-4fbf-97da-605208a93a29",
+        "number": -1.0,
+        "dateUpload": 1634502067000
+      },
+      {
+        "name": "Vol.1 Ch.4 - Temple of Wine -Planet Arahas-",
+        "url": "/chapter/8638c4c3-a2d2-4f5c-a437-c796b2169c04",
+        "number": -1.0,
+        "dateUpload": 1634501762000
+      },
+      {
+        "name": "Vol.1 Ch.3 - Seaside Rumble -Planet Kokohore Beach-",
+        "url": "/chapter/8bfc0246-5ad2-4f96-b6f4-3de615680725",
+        "number": -1.0,
+        "dateUpload": 1634501378000
+      },
+      {
+        "name": "Vol.1 Ch.2 - Ruu Much Obliged! -Planet Dosukonia-",
+        "url": "/chapter/f0d17d0d-b38f-4f83-92ce-bed83da75d34",
+        "number": -1.0,
+        "dateUpload": 1634501143000
+      },
+      {
+        "name": "Vol.1 Ch.1 - The Imperial Planet",
+        "url": "/chapter/e5defc42-86b2-4fe9-ac9b-2fac7703dfa4",
+        "number": -1.0,
+        "dateUpload": 1634500646000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Vol.2 Ch.5 - The Dreaming Alien -Planet Alie- ",
+    "count": 37,
+    "first": [
+      {
+        "index": 0,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/1-ff08cc12503eac70467786c0da038894b2ea96b48fbd047a915c6ae06ba5201e.png"
+      },
+      {
+        "index": 1,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/2-385fbd1137123119f74351cefe91c897de7c179ea23ba0bdba3199856446a699.png"
+      },
+      {
+        "index": 2,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/3-0651c813fd63f7a60dc7ef9bbefe4e48af498d2ae6b39da9d81e299fe1666ff9.png"
+      },
+      {
+        "index": 3,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/4-06b1718f91c749b88555cdfd755507405064763cc4e01a7d66dab9497765b447.png"
+      },
+      {
+        "index": 4,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/5-6aa01bc5a116caf200acee908d5acc59982b437bc261bee2af27f0915130b421.png"
+      },
+      {
+        "index": 5,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/6-4bf1f2c3ae18fcb148d1a7e24ab52578912ecd795dcffe1bb40f8452b28647ae.png"
+      },
+      {
+        "index": 6,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/7-4215fce67975325ca41b4351f206893d48bbc8ade41bc1b86bb0b65dad64f282.png"
+      },
+      {
+        "index": 7,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/8-bfbb4b0ea20eff7133c41432a83dff284d0970da54be8567429e91514e171805.png"
+      },
+      {
+        "index": 8,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/9-498fa22b6c842c8950c8de3522e4f42d848f7aac7d98062b4e4899cb780a3e05.png"
+      },
+      {
+        "index": 9,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/10-f052c9053cb4c6322770d622148a1046eaaebf21f7808fc7ab1bcc019dc1a521.png"
+      },
+      {
+        "index": 10,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/11-8d14084802ce00a5e1c354c6be67355d2e6033e5e5037e8543c5f54ad8f77837.png"
+      },
+      {
+        "index": 11,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/12-65c9a0046e0327c85ebf02f34a4545fbb6b1fae82daac2e457699b40b6cec627.png"
+      },
+      {
+        "index": 12,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/13-788ab4c59deaf0aa1c0bec1b55d2a9b30ba1d69d6d45afb14d802e67453f571a.png"
+      },
+      {
+        "index": 13,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/14-390c5a5526f92cade536dd8c73a0329ab430e3f04475c9b6c96f6e823c05ea35.png"
+      },
+      {
+        "index": 14,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/15-99b4914b726815acd5803df95d76fb9163df32bbf2d1360f7f504cf7908737c7.png"
+      },
+      {
+        "index": 15,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/16-df7081a381815c6c7d62219464083daa7dda241f2ccedbdba83b2ee510547a21.png"
+      },
+      {
+        "index": 16,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/17-04c78fc8f054dbef370e50dfd908eecdb8522ff0131687387e80829b6e47914b.png"
+      },
+      {
+        "index": 17,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/18-d5f04b38c72ede0b17fb446ad679495e64c28bf3bdfd2507d443ec40c4d567ae.png"
+      },
+      {
+        "index": 18,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/19-3cdbfcc942200dd678ac834a138666dc14bf10135828a9f6d79d63624d6969e8.png"
+      },
+      {
+        "index": 19,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/20-2ed8d1e652b075c76e556888a8a499ff5feae9c08d51cbfcaed0143cd309ac4d.png"
+      },
+      {
+        "index": 20,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/21-454d855c1bc8a4593774d325051926c10e2ecce03c5fce04450ed573dea2070e.png"
+      },
+      {
+        "index": 21,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/22-9e73e98af844487043dad339ab5e6e70fd386089ff348a35d77677d78e79de4e.png"
+      },
+      {
+        "index": 22,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/23-72c84e8b7654a4177185d24f22a242607627e7869c520a410379ecdd85e989a1.png"
+      },
+      {
+        "index": 23,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/24-7923a2a3f3d2d901ab3c75bf794fa7f72517c08e012d2bdb9ab847243aeb1e77.png"
+      },
+      {
+        "index": 24,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/25-39c80ecc4da771f029e332d70ecf6b747f2cae5ba1261dc99d665fdaa09701d4.png"
+      },
+      {
+        "index": 25,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/26-82cf9f34a27a1a83198a62849619cc142ff2e4a18cd462b31792422e2ec1694f.png"
+      },
+      {
+        "index": 26,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/27-b700b48ef964e148324b16520cbba6004439782e7befec1cdf0f453a9855a999.png"
+      },
+      {
+        "index": 27,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/28-a2d8f2dfe9e9d74c8d7721e867d17cc1adace371d123ec534e33180690733cbf.png"
+      },
+      {
+        "index": 28,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/29-670c5af7ef3b352e2604bee26e3491c987b919268750a1f6126ad55531c91d2f.png"
+      },
+      {
+        "index": 29,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/30-9cec58e5bf2b340606d3d28653ee97b77834380a3b5674ffdc78b55c8820732a.png"
+      },
+      {
+        "index": 30,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/31-98a3210fbc7c490ba78f68ead82d710fb85e8c48f6bf44b229db015f9767aecd.png"
+      },
+      {
+        "index": 31,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/32-c9643d06f06c755f9a60b424e8b0d12a7063ef75a0ec0e257592d22993dbcd10.png"
+      },
+      {
+        "index": 32,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/33-0707568b37f4a3cd5c4316414a7412ca32b19f2d687b532f0abeadf21069b9b4.png"
+      },
+      {
+        "index": 33,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/34-e2e802a93a64884613ed395e474dd501dc2cc094c867d89ed789d948c4b46afd.png"
+      },
+      {
+        "index": 34,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/35-bfade05859f6f746bebcd5c88c006c54cff6a27bdc79e3263745d518375d6103.png"
+      },
+      {
+        "index": 35,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/36-4b03d78edd656acd4561943ac0d1932930a20276d24ba657ebc85b246de8f214.png"
+      },
+      {
+        "index": 36,
+        "url": "https://cmdxd98sb0x3yprd.mangadex.network,https://api.mangadex.org/at-home/server/d1e38b70-215c-47e3-8334-a7e0e9022819,1793180274774",
+        "imageUrl": "/data/80450c035506ec6ca70935c21322b9d1/37-789df36d5757ed86bc9c1cff04a04121947881885ecf5b79b6c4e7c669ca6c9d.png"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://cmdxd98sb0x3yprd.mangadex.network/data/80450c035506ec6ca70935c21322b9d1/1-ff08cc12503eac70467786c0da038894b2ea96b48fbd047a915c6ae06ba5201e.png",
+    "bytes": 3097436,
+    "sha256": "ff08cc12503eac70467786c0da038894b2ea96b48fbd047a915c6ae06ba5201e",
+    "path": "/tmp/compat-mangadex2/image.bin",
+    "requestHeaders": [
+      "User-Agent: Tachiyomi null",
+      "Referer: https://mangadex.org/",
+      "Origin: https://mangadex.org",
+      "Extra: Android/null Tachiyomi/2.4.2366 MangaDex/1.4.209 Keiyoushi",
+      "Cache-Control: max-age=600"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 09:37:55 GMT",
+      "content-type: image/png",
+      "content-length: 3097436",
+      "last-modified: Fri, 11 Feb 2022 14:11:53 GMT",
+      "etag: \"62066ea9-2f435c\"",
+      "cache-control: public, max-age=604800, immutable",
+      "accept-ranges: bytes",
+      "vary: Origin, Referer",
+      "allow: GET, OPTIONS",
+      "access-control-allow-credentials: true",
+      "access-control-allow-headers: *",
+      "access-control-allow-origin: https://mangadex.org",
+      "access-control-allow-methods: GET, OPTIONS",
+      "access-control-expose-headers: https://mangadex.org",
+      "timing-allow-origin: https://mangadex.org",
+      "server: cloudflare",
+      "via: HTTP/1.1 AS-SOUTHEAST-S1x2",
+      "x-request-id: 01a181df-91a7-7cee-a1d9-6f8bca74dd29",
+      "permissions-policy: fullscreen=(self)",
+      "referrer-policy: strict-origin",
+      "x-content-type-options: nosniff",
+      "x-xss-protection: 1; mode=block",
+      "x-frame-options: DENY",
+      "cross-origin-embedder-policy: unsafe-none",
+      "cross-origin-opener-policy: same-origin-allow-popups",
+      "cross-origin-resource-policy: cross-origin",
+      "strict-transport-security: max-age=15552000; includeSubDomains; preload",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status: MISS",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=K114c%2BOkWhSfg5GAj%2F2T3%2BeroGbxDfrmViCZ7eUlY4h4xek6nIIVgHMPXMSgEmIxwRLbnxxlsbTOcLMrMTzE4dMB4okCqzzo4saGYUGpHVg6SxQ3fPItr5wOrGNid2o6lkXYx1SN%2F9Gn8%2B1Y0NQYJKvV4%2Fe3aC%2BrzWvjaVjhrw%3D%3D\"}]}",
+      "cf-ray: a518f6eeaa5ba90d-MAA"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 7168
+}

@@ -1,0 +1,6 @@
+== Downloads path
+ui-lint: clean
+exit:0
+== omp path
+ui-lint: clean
+exit:0

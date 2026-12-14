@@ -1,0 +1,22 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 18 visible nodes
+@e1 [application] "Youshiki"
+@e2 [button] "Back"
+@e3 [text] "Reader"
+@e4 [scroll-area] "READER" [scrollable]
+  [content below scroll-area hidden]
+@e5 [other] "READER"
+@e6 [other] "Reading mode, Default for every series"
+@e7 [button] "Right to left"
+@e8 [button] "Double tap animation"
+@e9 [button] "Show reading mode, Show a toast when the mode changes"
+@e10 [button] "Show navigation overlay, Show the tap zones when the reader opens"
+@e11 [button] "Classic start button, Show a floating Start Reading button on the manga details screen."
+@e12 [button] "Page transitions"
+@e13 [button] "Load ahead only on Wi-Fi, Save mobile data while reading"
+@e14 [other] "DISPLAY"
+@e15 [other] "Rotation"
+@e16 [button] "Rotation"
+@e17 [button] "Reader theme"
+@e18 [button] "Fullscreen, Hide the status bar while reading"

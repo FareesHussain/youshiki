@@ -1,0 +1,6 @@
+[check] ok: the challenge page parses
+[check] ok: the page inside a chain parses
+[check] ok: a plain error gives no page
+[check] ok: a marker with no page gives no page
+[check] ok: a page with no host gives no page
+[check] ok: all Cloudflare message checks pass

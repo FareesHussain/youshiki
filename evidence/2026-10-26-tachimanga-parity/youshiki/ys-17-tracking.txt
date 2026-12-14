@@ -1,0 +1,44 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 40 visible nodes
+@e1 [application] "Youshiki"
+@e2 [other] "UPDATE PROGRESS WHEN MARKED AS READ"
+@e3 [button] "Back"
+@e4 [text] "Tracking"
+@e5 [button] "Refresh"
+@e6 [scroll-area] "Update progress after reading" [scrollable]
+  [content below scroll-area hidden]
+@e7 [other] [same label as parent]
+@e8 [switch] "1"
+@e9 [scroll-area] "Always" [scrollable]
+@e10 [cell] "Always"
+@e11 [button] "Always" [selected]
+@e12 [button] "Ask"
+@e13 [button] "Never"
+@e14 [text] "TRACKERS"
+@e15 [cell] "MangaBaka"
+@e16 [text] "Not connected"
+@e17 [button] "MangaBaka, Login"
+@e18 [cell] "MyAnimeList"
+@e19 [text] "Not connected"
+@e20 [button] "MyAnimeList, Login"
+@e21 [cell] "AniList"
+@e22 [text] "Not connected"
+@e23 [button] "AniList, Login"
+@e24 [cell] "Kitsu"
+@e25 [text] "Client registration required."
+@e26 [button] "Kitsu, Login"
+@e27 [cell] "Shikimori"
+@e28 [text] "Client registration required."
+@e29 [button] "Shikimori, Login"
+@e30 [cell] "Bangumi"
+@e31 [text] "Client registration required."
+@e32 [button] "Bangumi, Login"
+@e33 [cell] "MangaUpdates"
+@e34 [text] "Not connected"
+@e35 [button] "MangaUpdates, Login"
+@e36 [cell] "Hikka"
+@e37 [text] "Client registration required."
+@e38 [button] "Hikka, Login"
+@e39 [other] "Comick"
+@e40 [button] "Comick, Login"

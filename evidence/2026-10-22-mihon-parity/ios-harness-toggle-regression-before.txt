@@ -1,0 +1,4 @@
+Youshiki parity API smoke
+2026-10-23T16:08:11Z
+FAIL preparation: The bundled font, Dynamic Type scale or control layout failed.
+UI, radio-off, gesture and authenticated tracking checks are separate device checks.

@@ -1,0 +1,979 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "width": 414,
+          "y": 0,
+          "x": 0,
+          "height": 896
+        },
+        "index": 0,
+        "label": "Tachimanga",
+        "ref": "e1"
+      },
+      {
+        "label": "dismiss popup",
+        "type": "Window",
+        "rect": {
+          "width": 414,
+          "y": 0,
+          "x": 0,
+          "height": 896
+        },
+        "depth": 1,
+        "parentIndex": 0,
+        "hittable": true,
+        "enabled": true,
+        "index": 1,
+        "ref": "e2"
+      },
+      {
+        "label": "dismiss popup",
+        "type": "Other",
+        "rect": {
+          "width": 414,
+          "y": 0,
+          "x": 0,
+          "height": 896
+        },
+        "depth": 2,
+        "parentIndex": 1,
+        "hittable": true,
+        "enabled": true,
+        "index": 2,
+        "ref": "e3"
+      },
+      {
+        "type": "Other",
+        "depth": 3,
+        "rect": {
+          "width": 396,
+          "y": 374,
+          "x": 9,
+          "height": 513.5
+        },
+        "parentIndex": 2,
+        "hittable": true,
+        "enabled": true,
+        "index": 3,
+        "identifier": "ActivityListView",
+        "ref": "e4"
+      },
+      {
+        "type": "Other",
+        "depth": 4,
+        "rect": {
+          "width": 396,
+          "y": 374,
+          "x": 9,
+          "height": 513.5
+        },
+        "parentIndex": 3,
+        "hittable": true,
+        "enabled": true,
+        "index": 4,
+        "identifier": "ShareSheet.RemoteContainerView",
+        "ref": "e5"
+      },
+      {
+        "label": "insert text",
+        "type": "Other",
+        "rect": {
+          "width": 396,
+          "y": 0,
+          "x": 0,
+          "height": 513.5
+        },
+        "depth": 5,
+        "parentIndex": 4,
+        "hittable": true,
+        "enabled": true,
+        "index": 5,
+        "ref": "e6"
+      },
+      {
+        "label": "insert text",
+        "type": "NavigationBar",
+        "rect": {
+          "width": 396,
+          "y": 0,
+          "x": 0,
+          "height": 105
+        },
+        "depth": 6,
+        "parentIndex": 5,
+        "hittable": true,
+        "enabled": true,
+        "index": 6,
+        "identifier": "UIActivityContentView",
+        "ref": "e7"
+      },
+      {
+        "label": "insert text",
+        "type": "Image",
+        "rect": {
+          "width": 64,
+          "y": 25,
+          "x": 25,
+          "height": 64
+        },
+        "depth": 7,
+        "parentIndex": 6,
+        "hittable": true,
+        "enabled": true,
+        "index": 7,
+        "identifier": "text.cursor",
+        "ref": "e8"
+      },
+      {
+        "label": "Tachimanga on the App Store. https://apps.apple.com/app/apple-store/id6447486175?pt=10591908&ct=share&mt=8",
+        "type": "Other",
+        "rect": {
+          "width": 267,
+          "y": 48,
+          "x": 104,
+          "height": 18
+        },
+        "depth": 7,
+        "parentIndex": 6,
+        "hittable": true,
+        "enabled": true,
+        "index": 8,
+        "identifier": "LP.CaptionBar.BottomCaption",
+        "ref": "e9"
+      },
+      {
+        "label": "Farees",
+        "type": "CollectionView",
+        "rect": {
+          "y": 0,
+          "width": 396,
+          "height": 513.5,
+          "x": 0
+        },
+        "depth": 8,
+        "parentIndex": 5,
+        "hittable": true,
+        "enabled": true,
+        "identifier": "activityCollectionView",
+        "index": 9,
+        "ref": "e10"
+      },
+      {
+        "parentIndex": 9,
+        "enabled": true,
+        "index": 10,
+        "hittable": true,
+        "type": "ScrollView",
+        "depth": 9,
+        "rect": {
+          "y": 105,
+          "width": 356,
+          "height": 141,
+          "x": 20
+        },
+        "label": "Farees",
+        "ref": "e11"
+      },
+      {
+        "parentIndex": 10,
+        "identifier": "airDropCell",
+        "index": 11,
+        "enabled": true,
+        "hittable": true,
+        "value": "XCElementSnapshotPrivilegedValuePlaceholder",
+        "type": "Cell",
+        "depth": 10,
+        "rect": {
+          "y": 105,
+          "width": 82,
+          "height": 141,
+          "x": 20
+        },
+        "label": "Farees",
+        "ref": "e12"
+      },
+      {
+        "parentIndex": 11,
+        "enabled": true,
+        "index": 12,
+        "hittable": true,
+        "type": "Other",
+        "depth": 11,
+        "rect": {
+          "y": 105,
+          "width": 82,
+          "height": 141,
+          "x": 20
+        },
+        "label": "Farees",
+        "ref": "e13"
+      },
+      {
+        "parentIndex": 12,
+        "identifier": "circleProgressView",
+        "enabled": true,
+        "index": 13,
+        "hittable": true,
+        "type": "Other",
+        "depth": 12,
+        "rect": {
+          "y": 116,
+          "width": 82,
+          "height": 82,
+          "x": 20
+        },
+        "ref": "e14"
+      },
+      {
+        "parentIndex": 12,
+        "identifier": "imageView",
+        "enabled": true,
+        "index": 14,
+        "hittable": true,
+        "type": "Image",
+        "depth": 12,
+        "rect": {
+          "y": 121,
+          "width": 72,
+          "height": 72,
+          "x": 25
+        },
+        "ref": "e15"
+      },
+      {
+        "parentIndex": 12,
+        "identifier": "transportImageView",
+        "enabled": true,
+        "index": 15,
+        "hittable": true,
+        "type": "Image",
+        "depth": 12,
+        "rect": {
+          "y": 171,
+          "width": 22,
+          "height": 22,
+          "x": 75
+        },
+        "ref": "e16"
+      },
+      {
+        "parentIndex": 10,
+        "identifier": "peopleCell",
+        "index": 16,
+        "enabled": true,
+        "hittable": true,
+        "value": "XCElementSnapshotPrivilegedValuePlaceholder",
+        "type": "Cell",
+        "depth": 10,
+        "rect": {
+          "y": 105,
+          "width": 82,
+          "height": 141,
+          "x": 111
+        },
+        "label": "Ramya 🐽🫀",
+        "ref": "e17"
+      },
+      {
+        "parentIndex": 16,
+        "enabled": true,
+        "index": 17,
+        "hittable": true,
+        "type": "Other",
+        "depth": 11,
+        "rect": {
+          "y": 105,
+          "width": 82,
+          "height": 141,
+          "x": 111
+        },
+        "label": "Ramya\n🐽🫀",
+        "ref": "e18"
+      },
+      {
+        "parentIndex": 17,
+        "identifier": "circleProgressView",
+        "enabled": true,
+        "index": 18,
+        "hittable": true,
+        "type": "Other",
+        "depth": 12,
+        "rect": {
+          "y": 116,
+          "width": 82,
+          "height": 82,
+          "x": 111
+        },
+        "ref": "e19"
+      },
+      {
+        "parentIndex": 17,
+        "identifier": "imageView",
+        "enabled": true,
+        "index": 19,
+        "hittable": true,
+        "type": "Image",
+        "depth": 12,
+        "rect": {
+          "y": 121,
+          "width": 72,
+          "height": 72,
+          "x": 116
+        },
+        "ref": "e20"
+      },
+      {
+        "parentIndex": 17,
+        "identifier": "transportImageView",
+        "enabled": true,
+        "index": 20,
+        "hittable": true,
+        "type": "Image",
+        "depth": 12,
+        "rect": {
+          "y": 171,
+          "width": 22,
+          "height": 22,
+          "x": 166
+        },
+        "ref": "e21"
+      },
+      {
+        "parentIndex": 9,
+        "enabled": true,
+        "index": 21,
+        "hittable": true,
+        "type": "ScrollView",
+        "depth": 9,
+        "rect": {
+          "y": 247,
+          "width": 356,
+          "height": 125,
+          "x": 20
+        },
+        "label": "AirDrop",
+        "ref": "e22"
+      },
+      {
+        "parentIndex": 21,
+        "identifier": "shareCell",
+        "enabled": true,
+        "index": 22,
+        "hittable": true,
+        "type": "Cell",
+        "depth": 10,
+        "rect": {
+          "y": 247,
+          "width": 82,
+          "height": 124.5,
+          "x": 20
+        },
+        "label": "AirDrop",
+        "ref": "e23"
+      },
+      {
+        "parentIndex": 22,
+        "enabled": true,
+        "index": 23,
+        "hittable": true,
+        "type": "Other",
+        "depth": 11,
+        "rect": {
+          "y": 247,
+          "width": 82,
+          "height": 124.5,
+          "x": 20
+        },
+        "label": "AirDrop",
+        "ref": "e24"
+      },
+      {
+        "parentIndex": 23,
+        "identifier": "cellTitleLabel",
+        "enabled": true,
+        "index": 24,
+        "hittable": true,
+        "type": "StaticText",
+        "depth": 13,
+        "rect": {
+          "y": 341,
+          "width": 33,
+          "height": 30.5,
+          "x": 20
+        },
+        "label": "Apple Inc",
+        "ref": "e25"
+      },
+      {
+        "parentIndex": 23,
+        "identifier": "activityImageView",
+        "enabled": true,
+        "index": 25,
+        "hittable": true,
+        "type": "Image",
+        "depth": 12,
+        "rect": {
+          "y": 263,
+          "width": 70,
+          "height": 70,
+          "x": 26
+        },
+        "ref": "e26"
+      },
+      {
+        "parentIndex": 21,
+        "identifier": "shareCell",
+        "enabled": true,
+        "index": 26,
+        "hittable": true,
+        "type": "Cell",
+        "depth": 10,
+        "rect": {
+          "y": 247,
+          "width": 82,
+          "height": 124.5,
+          "x": 111
+        },
+        "label": "Messages",
+        "ref": "e27"
+      },
+      {
+        "label": "Messages",
+        "rect": {
+          "y": 247,
+          "width": 82,
+          "height": 124.5,
+          "x": 111
+        },
+        "parentIndex": 26,
+        "enabled": true,
+        "index": 27,
+        "depth": 11,
+        "hittable": true,
+        "type": "Other",
+        "ref": "e28"
+      },
+      {
+        "label": "Apple Inc",
+        "rect": {
+          "y": 341,
+          "width": 33,
+          "height": 30.5,
+          "x": 111
+        },
+        "hittable": true,
+        "parentIndex": 27,
+        "enabled": true,
+        "index": 28,
+        "depth": 13,
+        "type": "StaticText",
+        "identifier": "cellTitleLabel",
+        "ref": "e29"
+      },
+      {
+        "type": "Image",
+        "rect": {
+          "y": 263,
+          "width": 70,
+          "height": 70,
+          "x": 117
+        },
+        "parentIndex": 27,
+        "enabled": true,
+        "index": 29,
+        "depth": 12,
+        "hittable": true,
+        "identifier": "activityImageView",
+        "ref": "e30"
+      },
+      {
+        "label": "Mail",
+        "rect": {
+          "y": 247,
+          "width": 82,
+          "height": 124.5,
+          "x": 202
+        },
+        "hittable": true,
+        "parentIndex": 21,
+        "enabled": true,
+        "index": 30,
+        "depth": 10,
+        "type": "Cell",
+        "identifier": "shareCell",
+        "ref": "e31"
+      },
+      {
+        "label": "Mail",
+        "rect": {
+          "y": 247,
+          "width": 82,
+          "height": 124.5,
+          "x": 202
+        },
+        "parentIndex": 30,
+        "enabled": true,
+        "index": 31,
+        "depth": 11,
+        "hittable": true,
+        "type": "Other",
+        "ref": "e32"
+      },
+      {
+        "label": "Apple Inc",
+        "rect": {
+          "y": 341,
+          "width": 33,
+          "height": 30.5,
+          "x": 202
+        },
+        "hittable": true,
+        "parentIndex": 31,
+        "enabled": true,
+        "index": 32,
+        "depth": 13,
+        "type": "StaticText",
+        "identifier": "cellTitleLabel",
+        "ref": "e33"
+      },
+      {
+        "type": "Image",
+        "rect": {
+          "y": 263,
+          "width": 70,
+          "height": 70,
+          "x": 208
+        },
+        "parentIndex": 31,
+        "enabled": true,
+        "index": 33,
+        "depth": 12,
+        "hittable": true,
+        "identifier": "activityImageView",
+        "ref": "e34"
+      },
+      {
+        "label": "Notes",
+        "rect": {
+          "y": 247,
+          "width": 82,
+          "height": 124.5,
+          "x": 293
+        },
+        "hittable": true,
+        "parentIndex": 21,
+        "enabled": true,
+        "index": 34,
+        "depth": 10,
+        "type": "Cell",
+        "identifier": "shareCell",
+        "ref": "e35"
+      },
+      {
+        "label": "Notes",
+        "rect": {
+          "x": 293,
+          "y": 247,
+          "width": 82,
+          "height": 124.5
+        },
+        "parentIndex": 34,
+        "index": 35,
+        "enabled": true,
+        "depth": 11,
+        "type": "Other",
+        "hittable": true,
+        "ref": "e36"
+      },
+      {
+        "label": "Apple Inc",
+        "rect": {
+          "width": 33,
+          "y": 341,
+          "height": 30.5,
+          "x": 293
+        },
+        "hittable": true,
+        "parentIndex": 35,
+        "index": 36,
+        "enabled": true,
+        "depth": 13,
+        "type": "StaticText",
+        "identifier": "cellTitleLabel",
+        "ref": "e37"
+      },
+      {
+        "identifier": "activityImageView",
+        "rect": {
+          "width": 70,
+          "y": 263,
+          "height": 70,
+          "x": 299
+        },
+        "parentIndex": 35,
+        "index": 37,
+        "enabled": true,
+        "depth": 12,
+        "type": "Image",
+        "hittable": true,
+        "ref": "e38"
+      },
+      {
+        "identifier": "collectionView.footerView",
+        "rect": {
+          "width": 346,
+          "y": 246,
+          "height": 1,
+          "x": 25
+        },
+        "parentIndex": 9,
+        "index": 38,
+        "enabled": true,
+        "depth": 9,
+        "type": "Other",
+        "hittable": true,
+        "ref": "e39"
+      },
+      {
+        "label": "Copy",
+        "rect": {
+          "width": 356,
+          "y": 373,
+          "height": 140.5,
+          "x": 20
+        },
+        "parentIndex": 9,
+        "index": 39,
+        "enabled": true,
+        "depth": 9,
+        "type": "ScrollView",
+        "hittable": true,
+        "ref": "e40"
+      },
+      {
+        "label": "Copy",
+        "rect": {
+          "width": 82,
+          "y": 373,
+          "height": 140.5,
+          "x": 20
+        },
+        "hittable": true,
+        "parentIndex": 39,
+        "index": 40,
+        "enabled": true,
+        "depth": 10,
+        "type": "Cell",
+        "identifier": "actionGroupCell",
+        "ref": "e41"
+      },
+      {
+        "label": "Copy",
+        "rect": {
+          "width": 82,
+          "y": 373,
+          "height": 140.5,
+          "x": 20
+        },
+        "parentIndex": 40,
+        "index": 41,
+        "enabled": true,
+        "depth": 11,
+        "type": "Other",
+        "hittable": true,
+        "ref": "e42"
+      },
+      {
+        "index": 42,
+        "rect": {
+          "width": 33,
+          "y": 467,
+          "height": 30.5,
+          "x": 20
+        },
+        "label": "Apple Inc",
+        "enabled": true,
+        "hittable": true,
+        "identifier": "cellTitleLabel",
+        "parentIndex": 41,
+        "type": "StaticText",
+        "depth": 13,
+        "ref": "e43"
+      },
+      {
+        "index": 43,
+        "rect": {
+          "width": 32,
+          "y": 407,
+          "height": 36,
+          "x": 45
+        },
+        "label": "copy",
+        "enabled": true,
+        "hittable": true,
+        "identifier": "activityImageView",
+        "parentIndex": 41,
+        "type": "Image",
+        "depth": 12,
+        "ref": "e44"
+      },
+      {
+        "index": 44,
+        "rect": {
+          "width": 82,
+          "y": 373,
+          "height": 140.5,
+          "x": 111
+        },
+        "label": "New Quick Note",
+        "enabled": true,
+        "hittable": true,
+        "identifier": "actionGroupCell",
+        "parentIndex": 39,
+        "type": "Cell",
+        "depth": 10,
+        "ref": "e45"
+      },
+      {
+        "index": 45,
+        "rect": {
+          "width": 82,
+          "y": 373,
+          "height": 140.5,
+          "x": 111
+        },
+        "label": "New Quick Note",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 44,
+        "type": "Other",
+        "depth": 11,
+        "ref": "e46"
+      },
+      {
+        "index": 46,
+        "rect": {
+          "width": 33,
+          "y": 467,
+          "height": 30.5,
+          "x": 111
+        },
+        "label": "Apple Inc",
+        "enabled": true,
+        "hittable": true,
+        "identifier": "cellTitleLabel",
+        "parentIndex": 45,
+        "type": "StaticText",
+        "depth": 13,
+        "ref": "e47"
+      },
+      {
+        "index": 47,
+        "rect": {
+          "width": 32,
+          "y": 411.5,
+          "height": 27.5,
+          "x": 136
+        },
+        "label": "quicknote",
+        "enabled": true,
+        "hittable": true,
+        "identifier": "activityImageView",
+        "parentIndex": 45,
+        "type": "Image",
+        "depth": 12,
+        "ref": "e48"
+      },
+      {
+        "index": 48,
+        "rect": {
+          "width": 82,
+          "y": 373,
+          "height": 140.5,
+          "x": 202
+        },
+        "label": "Save to Files",
+        "enabled": true,
+        "hittable": true,
+        "identifier": "actionGroupCell",
+        "parentIndex": 39,
+        "type": "Cell",
+        "depth": 10,
+        "ref": "e49"
+      },
+      {
+        "index": 49,
+        "rect": {
+          "width": 82,
+          "y": 373,
+          "height": 140.5,
+          "x": 202
+        },
+        "label": "Save to Files",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 48,
+        "type": "Other",
+        "depth": 11,
+        "ref": "e50"
+      },
+      {
+        "index": 50,
+        "rect": {
+          "width": 33,
+          "y": 467,
+          "height": 30.5,
+          "x": 202
+        },
+        "label": "Apple Inc",
+        "enabled": true,
+        "hittable": true,
+        "identifier": "cellTitleLabel",
+        "parentIndex": 49,
+        "type": "StaticText",
+        "depth": 13,
+        "ref": "e51"
+      },
+      {
+        "index": 51,
+        "rect": {
+          "width": 43,
+          "y": 403.5,
+          "height": 43,
+          "x": 221.5
+        },
+        "hittable": true,
+        "enabled": true,
+        "identifier": "activityImageView",
+        "parentIndex": 49,
+        "type": "Image",
+        "depth": 12,
+        "ref": "e52"
+      },
+      {
+        "index": 52,
+        "rect": {
+          "width": 82,
+          "y": 373,
+          "height": 140.5,
+          "x": 293
+        },
+        "label": "View More",
+        "enabled": true,
+        "hittable": true,
+        "identifier": "actionGroupCell",
+        "parentIndex": 39,
+        "type": "Cell",
+        "depth": 10,
+        "ref": "e53"
+      },
+      {
+        "index": 53,
+        "rect": {
+          "width": 82,
+          "y": 373,
+          "height": 140.5,
+          "x": 293
+        },
+        "label": "View More",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 52,
+        "type": "Other",
+        "depth": 11,
+        "ref": "e54"
+      },
+      {
+        "index": 54,
+        "rect": {
+          "width": 33,
+          "y": 467,
+          "height": 30.5,
+          "x": 293
+        },
+        "label": "Apple Inc",
+        "enabled": true,
+        "hittable": true,
+        "identifier": "cellTitleLabel",
+        "parentIndex": 53,
+        "type": "StaticText",
+        "depth": 13,
+        "ref": "e55"
+      },
+      {
+        "parentIndex": 53,
+        "depth": 12,
+        "label": "go down",
+        "hittable": true,
+        "identifier": "activityImageView",
+        "enabled": true,
+        "type": "Image",
+        "index": 55,
+        "rect": {
+          "width": 32,
+          "y": 417,
+          "height": 17,
+          "x": 318
+        },
+        "ref": "e56"
+      },
+      {
+        "depth": 9,
+        "hittable": true,
+        "parentIndex": 9,
+        "identifier": "collectionView.footerView",
+        "enabled": true,
+        "type": "Other",
+        "index": 56,
+        "rect": {
+          "width": 346,
+          "y": 372,
+          "height": 1,
+          "x": 25
+        },
+        "ref": "e57"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 57,
+      "totalNodeCount": 57,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 1142.7329778671265,
+        "presentationMs": 1.2350082397460938
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 212,
+        "p50Ms": 426,
+        "p95Ms": 575,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 212
+        }
+      }
+    },
+    "refsGeneration": 626470
+  }
+}

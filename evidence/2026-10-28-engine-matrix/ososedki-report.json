@@ -1,0 +1,218 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/all.ososedki.apk",
+    "sha256": "7653affe67127a85fb0789ca2167afc9418e4b18fa6985176e035d0b08c959c3",
+    "bytes": 82852,
+    "package": "eu.kanade.tachiyomi.extension.all.ososedki",
+    "versionName": "1.4.1",
+    "versionCode": 1,
+    "minSdk": 21,
+    "targetSdk": 34,
+    "factory": ".Ososedki",
+    "extensionLib": null,
+    "contentWarning": null,
+    "signatureSchemes": [
+      "v1",
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "7653affe67127a85fb0789ca2167afc9418e4b18fa6985176e035d0b08c959c3"
+  },
+  "conversion": {
+    "dexClasses": 16,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=44 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "e78ec8c7be8352e9c022163aa993993249c50c3b9a97d93a557c8f93aeb80afb",
+    "jarBytes": 79819
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.ososedki.Ososedki",
+      "name": "OSOSEDKI",
+      "lang": "all",
+      "id": 703138310497011533,
+      "baseUrl": "https://ososedki.com"
+    }
+  ],
+  "search": {
+    "query": "elf",
+    "count": 24,
+    "hasNextPage": true,
+    "first": [
+      "水淼Aqua - Hot Spring Selfies | -10000001_10008508",
+      "Potato Godzilla - Lingerie Selfie | -10000001_10008476",
+      "Monoki Chan - Shizuku (Selfie Set) | -10000001_10003345",
+      "Coser Potato Godzilla - Casual Teasing Selfie Nsfw | -10000001_10009394",
+      "Rissoft - Belfast - Azur Lane | -10000001_10008398",
+      "Nine Words - Spotted Bear Cat Residence Self-Beat 若隐若现的诱惑 | -10000001_10008709",
+      "Atsuki - Marin Kitagawa Selfies Part1 | -10000001_10008973",
+      "Zira Merz. Elf. Bikini | -121959315_302316549",
+      "Alice Delish - Elf Angel Bunny Set | -70000692_283734256",
+      "九言 (Jiu Yan) cosplay Yae Miko Selfie - Genshin Impact | -10000001_10007481"
+    ]
+  },
+  "details": {
+    "title": "Aqua Area",
+    "url": "-10000001_10008508",
+    "author": "Aqua Area",
+    "artist": "",
+    "status": 2,
+    "genres": "Aqua Area",
+    "description": ""
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "Gallery",
+        "url": "-10000001_10008508",
+        "number": 0.0,
+        "dateUpload": 1735643337000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Gallery",
+    "count": 20,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/1.webp"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/2.webp"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/3.webp"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/4.webp"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/5.webp"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/6.webp"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/7.webp"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/8.webp"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/9.webp"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/10.webp"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/11.webp"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/12.webp"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/13.webp"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/14.webp"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/15.webp"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/16.webp"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/17.webp"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/18.webp"
+      },
+      {
+        "index": 18,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/19.webp"
+      },
+      {
+        "index": 19,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008508/20.webp"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://ososedki.com/images/a/1280/-10000001/10008508/1.webp",
+    "bytes": 127776,
+    "sha256": "042cb1dc0d01764e190c083a330568badc6cb575ee39ebf25d41056b3bd95c7c",
+    "path": "/tmp/compat-ososedki/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://ososedki.com/",
+      "Cache-Control: max-age=600"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 09:44:00 GMT",
+      "content-type: image/webp",
+      "content-length: 127776",
+      "server: cloudflare",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "last-modified: Tue, 31 Dec 2024 11:08:45 GMT",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ipmcewKagW5hBAZKpCTCrqUEBkB9FsAcJvzuLn87tZkQO5sqs4Njd%2Bnwa4bgRSdF%2FQsA9SETWBDR5MPIOTkjfEG7qL0PdknzWGgIZ4ncTCPkpYYaheXLnGaInBalEdKsRSu%2FM3oUOb7E9Fs%3D\"}]}",
+      "etag: \"6773d0bd-1f320\"",
+      "expires: Fri, 27 Nov 2026 09:44:00 GMT",
+      "cache-control: public, max-age=2592000, immutable",
+      "accept-ranges: bytes",
+      "cf-cache-status: MISS",
+      "server-timing: cfCacheStatus;desc=\"MISS\"",
+      "server-timing: cfEdge;dur=248,cfOrigin;dur=62",
+      "cf-ray: a518ffd7f81fbe0a-MAA",
+      "alt-svc: h3=\":443\"; ma=86400"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 5225
+}

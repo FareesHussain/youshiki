@@ -1,0 +1,540 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "index": 0,
+        "depth": 0,
+        "label": "Youshiki",
+        "rect": {
+          "height": 896,
+          "x": 0,
+          "y": 0,
+          "width": 414
+        },
+        "type": "Application",
+        "enabled": true,
+        "hittable": false,
+        "ref": "e1"
+      },
+      {
+        "index": 1,
+        "depth": 1,
+        "label": "Apply",
+        "rect": {
+          "height": 896,
+          "x": 0,
+          "y": 0,
+          "width": 414
+        },
+        "type": "Window",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "ref": "e2"
+      },
+      {
+        "index": 2,
+        "depth": 4,
+        "label": "Close",
+        "rect": {
+          "height": 671.5,
+          "x": 0,
+          "y": 122.5,
+          "width": 414
+        },
+        "type": "ScrollView",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "hiddenContentBelow": true,
+        "ref": "e3"
+      },
+      {
+        "index": 3,
+        "depth": 5,
+        "label": "Close",
+        "rect": {
+          "height": 671.5,
+          "x": 0,
+          "y": 122.5,
+          "width": 414
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 2,
+        "ref": "e4"
+      },
+      {
+        "index": 4,
+        "depth": 7,
+        "label": "Close",
+        "rect": {
+          "height": 44,
+          "x": 350,
+          "y": 122.5,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 3,
+        "identifier": "topbar.sheet.close",
+        "ref": "e5"
+      },
+      {
+        "index": 5,
+        "depth": 7,
+        "label": "Library",
+        "rect": {
+          "height": 23.5,
+          "x": 20,
+          "y": 133,
+          "width": 62.5
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 3,
+        "ref": "e6"
+      },
+      {
+        "index": 6,
+        "depth": 7,
+        "label": "Display",
+        "rect": {
+          "height": 44,
+          "x": 20,
+          "y": 182.5,
+          "width": 374
+        },
+        "type": "ScrollView",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 3,
+        "ref": "e7"
+      },
+      {
+        "index": 7,
+        "depth": 8,
+        "label": "Display",
+        "rect": {
+          "height": 44,
+          "x": 40,
+          "y": 182.5,
+          "width": 136.5
+        },
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e8"
+      },
+      {
+        "index": 8,
+        "selected": true,
+        "label": "Display",
+        "rect": {
+          "height": 44,
+          "x": 40,
+          "y": 182.5,
+          "width": 70.5
+        },
+        "depth": 9,
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 7,
+        "identifier": "pill.0",
+        "ref": "e9"
+      },
+      {
+        "index": 9,
+        "depth": 9,
+        "label": "Filter",
+        "rect": {
+          "height": 44,
+          "x": 118.5,
+          "y": 182.5,
+          "width": 58
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 7,
+        "identifier": "pill.1",
+        "ref": "e10"
+      },
+      {
+        "index": 10,
+        "depth": 6,
+        "label": "LAYOUT",
+        "rect": {
+          "height": 551.5,
+          "x": 20,
+          "y": 242.5,
+          "width": 374
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 3,
+        "ref": "e11"
+      },
+      {
+        "index": 11,
+        "depth": 8,
+        "label": "Grid",
+        "rect": {
+          "height": 44,
+          "x": 20,
+          "y": 265,
+          "width": 374
+        },
+        "type": "ScrollView",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 10,
+        "ref": "e12"
+      },
+      {
+        "index": 12,
+        "depth": 9,
+        "label": "Grid",
+        "rect": {
+          "height": 44,
+          "x": 20,
+          "y": 265,
+          "width": 368.5
+        },
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 11,
+        "ref": "e13"
+      },
+      {
+        "index": 13,
+        "depth": 10,
+        "label": "Grid",
+        "rect": {
+          "height": 44,
+          "x": 20,
+          "y": 265,
+          "width": 52.5
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "identifier": "pill.0",
+        "ref": "e14"
+      },
+      {
+        "index": 14,
+        "selected": true,
+        "label": "Comfortable grid",
+        "rect": {
+          "height": 44,
+          "x": 80.5,
+          "y": 265,
+          "width": 127
+        },
+        "depth": 10,
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "identifier": "pill.1",
+        "ref": "e15"
+      },
+      {
+        "index": 15,
+        "depth": 10,
+        "label": "Cover only grid",
+        "rect": {
+          "height": 44,
+          "x": 215.5,
+          "y": 265,
+          "width": 115.5
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "identifier": "pill.2",
+        "ref": "e16"
+      },
+      {
+        "index": 16,
+        "depth": 10,
+        "label": "List",
+        "rect": {
+          "height": 44,
+          "x": 339,
+          "y": 265,
+          "width": 49.5
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "identifier": "pill.3",
+        "ref": "e17"
+      },
+      {
+        "index": 17,
+        "depth": 7,
+        "label": "Items per row, Columns in the library, 4",
+        "rect": {
+          "height": 64,
+          "x": 20,
+          "y": 317,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 10,
+        "ref": "e18"
+      },
+      {
+        "index": 18,
+        "depth": 7,
+        "label": "SORT",
+        "rect": {
+          "height": 14.5,
+          "x": 20,
+          "y": 389,
+          "width": 374
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 10,
+        "ref": "e19"
+      },
+      {
+        "index": 19,
+        "depth": 7,
+        "label": "Sort by, Order inside a category, Last update",
+        "rect": {
+          "height": 64,
+          "x": 20,
+          "y": 411.5,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 10,
+        "ref": "e20"
+      },
+      {
+        "index": 20,
+        "depth": 7,
+        "label": "Direction, Ascending or descending, Ascending",
+        "rect": {
+          "height": 65.5,
+          "x": 20,
+          "y": 483.5,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 10,
+        "ref": "e21"
+      },
+      {
+        "index": 21,
+        "depth": 7,
+        "label": "BADGES",
+        "rect": {
+          "height": 14.5,
+          "x": 20,
+          "y": 557,
+          "width": 374
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 10,
+        "ref": "e22"
+      },
+      {
+        "index": 22,
+        "depth": 7,
+        "label": "Unread chapters",
+        "rect": {
+          "height": 64,
+          "x": 20,
+          "y": 579.5,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 10,
+        "ref": "e23"
+      },
+      {
+        "index": 23,
+        "value": "1",
+        "label": "Unread chapters",
+        "rect": {
+          "height": 31,
+          "x": 331,
+          "y": 596,
+          "width": 51
+        },
+        "depth": 8,
+        "type": "Switch",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 22,
+        "ref": "e24"
+      },
+      {
+        "index": 24,
+        "depth": 7,
+        "label": "Downloaded chapters",
+        "rect": {
+          "height": 64,
+          "x": 20,
+          "y": 651.5,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 10,
+        "ref": "e25"
+      },
+      {
+        "index": 25,
+        "value": "1",
+        "label": "Downloaded chapters",
+        "rect": {
+          "height": 31,
+          "x": 331,
+          "y": 668,
+          "width": 51
+        },
+        "depth": 8,
+        "type": "Switch",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 24,
+        "ref": "e26"
+      },
+      {
+        "index": 26,
+        "depth": 7,
+        "label": "Local source",
+        "rect": {
+          "height": 64,
+          "x": 20,
+          "y": 723.5,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 10,
+        "ref": "e27"
+      },
+      {
+        "index": 27,
+        "value": "1",
+        "label": "Local source",
+        "rect": {
+          "height": 31,
+          "x": 331,
+          "y": 740,
+          "width": 51
+        },
+        "depth": 8,
+        "type": "Switch",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 26,
+        "ref": "e28"
+      },
+      {
+        "index": 28,
+        "depth": 4,
+        "label": "Apply",
+        "rect": {
+          "height": 56,
+          "x": 0,
+          "y": 794,
+          "width": 414
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "ref": "e29"
+      },
+      {
+        "index": 29,
+        "depth": 5,
+        "label": "Apply",
+        "rect": {
+          "height": 44,
+          "x": 20,
+          "y": 806,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 28,
+        "ref": "e30"
+      }
+    ],
+    "truncated": false,
+    "appName": "app.farees.youshiki",
+    "appBundleId": "app.farees.youshiki",
+    "visibility": {
+      "partial": true,
+      "visibleNodeCount": 30,
+      "totalNodeCount": 30,
+      "reasons": [
+        "scroll-hidden-below"
+      ]
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "recovered",
+      "backend": "tree",
+      "reason": "XCTest-backed snapshot tiers are running with a short recovery probe after recent slow accessibility work on this screen",
+      "reasonCode": "budget",
+      "timing": {
+        "acquisitionMs": 599.5819568634033,
+        "presentationMs": 1.3380050659179688
+      }
+    },
+    "warnings": [
+      "Detected an overly complex or slow accessibility tree. Fell back to the tree snapshot backend. It is OK to continue; use --json to inspect snapshotQuality.reason if you need recovery details."
+    ],
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 15,
+        "p50Ms": 680,
+        "p95Ms": 1562,
+        "maxMs": 1562,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 15
+        }
+      }
+    },
+    "refsGeneration": 249548
+  }
+}

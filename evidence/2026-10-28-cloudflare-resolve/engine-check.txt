@@ -1,0 +1,11 @@
+[check] ok: a normal page passes through
+[check] ok: the error carries the status: 503
+[check] ok: the error carries the page: http://127.0.0.1:57654/challenge
+[check] ok: the message is only the page: http://127.0.0.1:57654/challenge
+[check] ok: a challenge throws CloudflareChallengeException
+[check] ok: prepare: {"ok":true,"ready":true,"extensions":"Extensions","pages":"Pages","covers":"Covers","downloads":"Downloads","runtime":"Runtime"}
+[check] ok: putCookie: {"ok":true,"name":"cf_clearance","domain":"weebcentral.com","host":"weebcentral.com","stored":true}
+[check] ok: putCookie keeps the domain: {"ok":true,"name":"cf_clearance","domain":"weebcentral.com","host":"weebcentral.com","stored":true}
+[check] ok: the engine jar holds the cookie: {"ok":true,"name":"cf_clearance","domain":"weebcentral.com","host":"weebcentral.com","stored":true}
+[check] ok: clearCookies removes it: {"ok":true,"sourceId":"","cleared":1}
+[check] ok: all Cloudflare checks pass

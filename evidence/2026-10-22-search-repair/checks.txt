@@ -1,0 +1,17 @@
+2026-10-22 — parent-run checks
+
+bash scripts/compat-build-engine.sh Java/YoushikiEngine.jar
+PASS module gate: no forbidden runtime module references
+Engine SHA-256: b1162e2d7c7c033239be70d95665fadfc1bec2c905877ac26aba55a871e32852
+
+ENGINE_JAR=Java/YoushikiEngine.jar bash scripts/check-http-compression.sh
+PASS http compression: gzip decoded, br decoded, zstd not offered, repeated calls ok, caller headers kept
+The local HTTP check exercises the exact extension interceptor shape with the iOS os.name value darwin.
+
+bash scripts/check-storage.sh
+PASS storage: policy, json file, backup, schema guard, library sort, replace, stale owner, failed write
+
+node /Users/farees/.omp/plugins/node_modules/ios-harness/skills/ios-house-ui/scripts/ui-lint.mjs Youshiki
+Exit 0, no violations.
+
+SourceKit limitation: this workspace has no Xcode build-server config. Standalone diagnostics report UIKit unavailable and missing sibling definitions. The signed Xcode target build is the type-check gate.

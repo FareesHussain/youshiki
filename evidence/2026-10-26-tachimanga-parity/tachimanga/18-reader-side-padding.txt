@@ -1,0 +1,19 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 14 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Dismiss"
+@e3 [other] "Side padding"
+@e4 [other] "Portrait"
+@e5 [scroll-area] [scrollable]
+@e6 [button] "Portrait"
+@e7 [button] "Landscape"
+@e8 [other] "Webtoon
+0%"
+@e9 [other] "0%"
+@e10 [button]
+@e11 [other] "Paged
+0%"
+@e12 [other] "0%"
+@e13 [button]
+@e14 [button] "Close"

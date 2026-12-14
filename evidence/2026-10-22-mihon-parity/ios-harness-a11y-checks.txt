@@ -1,0 +1,77 @@
+Observed ios-harness accessibility and source checks — 2026-10-24
+
+Device: iPhone 11, UDID 00008030-001524113E51402E.
+Build: signed Debug, team JVVUN7BSSF, IPHONEOS_DEPLOYMENT_TARGET=26.2 override, SWIFT_TREAT_WARNINGS_AS_ERRORS=YES.
+The fixed project target remains iOS 18. This build does not prove iOS 18 support.
+ui-lint: clean before every install below.
+No APK, extension index or reading store file was replaced.
+
+## Native self-check on the phone
+
+`ios-harness-controls-native-probe.txt` and `ios-harness-settings-native-probe.txt` are the same run pattern: app launched with -YoushikiParityCheck -YoushikiOfflineCheck, report copied from Documents/parity-probe.txt.
+Final report lines: 13 PASS, Published downloads on disk 529, sources 13, library 24.
+The checks cover the bundled Roboto scale, badge text at XXXL, the bounded top-bar text, pill text, the shared scrollable pill row, the shared value row with a 51 x 31 toggle, the Settings value row with a full-row hit test at XXXL, browse merge, the download manifest and recovery, the backup merge, history grouping, and 20 decoded local pages from the saved chapter with the owner library unchanged.
+The report states that no source HTTP call happens in that check.
+
+## Largest text, measured on the device
+
+Accessibility XXXL was applied with -UIPreferredContentSizeCategoryName UICTContentSizeCategoryAccessibilityXXXL and light mode with -yk.pref_theme_mode_KEY LIGHT.
+The source catalogue uses two columns at accessibility sizes; normal text keeps four.
+Comfortable titles reserve two scaled caption lines; list rows size from two body lines plus one caption line.
+
+| Surface | Measured height | Evidence |
+|---|---|---|
+| Global search field | 58 pt | ios-global-search-largest-intrinsic.png |
+| Source search field | 58 pt | ios-source-search-largest-intrinsic.png |
+| Library search field | 51 pt | ios-library-search-largest-intrinsic.png |
+| Source filter author field | 54.5 pt | ios-source-filter-input-largest-final.png |
+| Extension search field | 51 pt | ios-extension-search-largest-intrinsic.png |
+| Category name field | 54.5 pt | ios-category-input-largest-intrinsic.png |
+| Source pill row | 71 pt, scrollable | ios-source-values-largest-final.png |
+| Library pill row | 71 pt, scrollable | ios-library-display-pills-largest.png |
+| Library toggle | 51 x 31 pt | ios-library-toggle-51x31-final.png |
+| Filter Apply button | 65.5 pt | ios-source-filter-input-largest-final.png |
+
+Each field was filled with real glyphs and read back with `agent-device get attrs`; the text rendered inside its field with no clipping in the screenshot.
+The previous fixed 44 pt fields clipped the glyphs at XXXL.
+
+## Shared value rows
+
+`ios-library-values-largest-repaired.png` shows the Library display sheet with "Sort by", the sort subtitle and "Last update" on separate lines, and the Direction row reading Ascending.
+`ios-library-accessory-largest-repaired.png` shows the badge toggles alongside their titles.
+`ios-settings-library-values-largest-final.png` shows Settings > Library with the value under the title and the full row still tappable.
+Pressing that row's value area opened Edit categories on the device, which proves the decorative value view no longer consumes the tap.
+
+## Source menu capability
+
+Weeb Central is not a ConfigurableSource. Its More menu now shows only the four display modes and Open in WebView; there is no Source settings row (`ios-weeb-source-menu-capability.png`).
+Webtoons.com is configurable. Its extension detail shows Source settings, and the live screen lists the three real switches (`ios-source-preferences-live-toggle.png`).
+Toggling "Show author's notes" wrote the engine preference and the switch read back its new value; toggling it again restored the original off state.
+
+## Source navigation and bar state
+
+The global result row "One Piece" opens the real detail (`ios-global-result-tap-pass.png`).
+The source header button opens the real Weeb Central catalogue (`ios-global-open-source-pass.png`).
+The source filter sheet was cancelled and then applied: the pushed catalogue keeps its hidden bottom bar and its results in both cases (`ios-source-filter-cancel-final.png`, `ios-source-filter-apply-final.png`).
+The fix uses the outgoing view controller for a cancelled transition; previously any cancelled transition restored the root bar.
+
+## Web view and honest failure
+
+Open in WebView loads the real site and follows a real link to Advanced Search (`ios-webview-link-and-human-challenge.png`).
+The site then served its own "Verify you are human" challenge. The app does not bypass it; the challenge is shown by the site inside the web view.
+
+## Language names
+
+The host mapping for `zh-Hans` and `zh-Hant` resolves to "Chinese, Simplified" and "Chinese, Traditional" through `Locale.localizedString(forIdentifier:)`.
+The source language list previously printed "Chinese" twice because it used `forLanguageCode`.
+The device surface of that label is not verified in this file: the iPhone 11 disconnected before the filter screen was reopened.
+
+## Remaining restoration and checks
+
+The iPhone 11 is no longer connected; the host now lists a different iPhone (E5E3C6AD-44F6-5792-A210-C9BBEF893352).
+Two small owner-data items from these checks need the iPhone 11:
+- The Browse pin check unpinned Weeb Central. Pin it again so `yk.pinned_catalogues` returns to its two original stable IDs.
+- The source preference check created `Runtime/shared_prefs/source_2522335540328470744.json` with the default `showAuthorsNotes: false`. Remove the file to restore the pre-change state.
+The display-mode check added `yk.pref_display_mode_catalogue = COMPACT_GRID`, which is the same as the previous default, and `yk.hidden_catalogues = []`. The Updates badge counter changed from 1 to 0.
+The Incognito surface reads Off on the phone; a file readback was not possible after the disconnect.
+Still open: the native 529 rescan, the cold offline reader on this build, the category and selection paths at normal size, VoiceOver, Reduce Motion, hardware pinch, private tracking accounts, the Android queue comparison, the iPad run, and the owner's Cmd+S for youshiki.pen.

@@ -1,0 +1,28 @@
+Reader menus, gallery and download policy, 27 Oct 2026 12:00-12:10
+Device: iPhone 11 (iPhone12,1), UDID 00008030-001524113E51402E
+
+Build
+  BUILD SUCCEEDED, 0 Swift warnings, ui-lint exit 0, installed on the iPhone 11.
+
+Checks
+  ReaderBehaviorCheck   -> 134 checks passed (was 128; six cover YKReaderDownloadPolicy)
+  ChapterActionsCheck   -> all checks passed (default sort pinned to number, descending)
+  PreferencesBehaviorCheck -> PASS, 131 keys / 144 values
+  scripts/check-storage.sh -> PASS
+
+Reader menus (device)
+  more-menu-anchored.png        the More menu sits under the "..." button at the right edge
+  rotation-menu-anchored.png    the Rotation menu sits above its button, trailing edges aligned
+  page-actions-at-finger.png    a long press at (150, 400) opens the page menu at that point
+
+Gallery (device)
+  gallery-joined-chapter.png    take. 25 page 40 / 40 -> take. 26 page 1 / 41 with one swipe
+
+Caching
+  YKReadingStore.cachedState decodes reading.json once per process; LibraryStore keeps a stamped
+  entry cache; YKImageLoader has cover and page NSCache with byte cost limits; the reader effect
+  cache has a page count and a byte limit. No repeated decode was found, so no new cache is added.
+
+Owner state
+  Auto download while reading was set to Next 2 for the check and restored to Next 3.
+  The DEAD Tube per-series reading mode stayed Gallery (a series setting).

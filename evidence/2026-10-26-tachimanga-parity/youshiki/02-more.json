@@ -1,0 +1,412 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "index": 0,
+        "depth": 0,
+        "label": "Youshiki",
+        "rect": {
+          "width": 414,
+          "height": 896,
+          "y": 0,
+          "x": 0
+        },
+        "type": "Application",
+        "enabled": true,
+        "hittable": false,
+        "ref": "e1"
+      },
+      {
+        "index": 1,
+        "depth": 2,
+        "label": "More",
+        "rect": {
+          "width": 414,
+          "height": 896,
+          "y": 0,
+          "x": 0
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "ref": "e2"
+      },
+      {
+        "index": 2,
+        "depth": 6,
+        "label": "Settings",
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 48,
+          "x": 350
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "identifier": "topbar.settings",
+        "ref": "e3"
+      },
+      {
+        "index": 3,
+        "depth": 3,
+        "label": "Youshiki. Version 1.0 (1) · Mihon v0.21.2 parity",
+        "rect": {
+          "width": 414,
+          "height": 896,
+          "y": 0,
+          "x": 0
+        },
+        "type": "ScrollView",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "hiddenContentBelow": true,
+        "ref": "e4"
+      },
+      {
+        "index": 4,
+        "depth": 4,
+        "rect": {
+          "width": 374,
+          "height": 788,
+          "y": 108,
+          "x": 20
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 3,
+        "ref": "e5",
+        "inheritsLabel": true
+      },
+      {
+        "index": 5,
+        "depth": 5,
+        "label": "Downloaded only, Filters all entries in your library",
+        "rect": {
+          "width": 374,
+          "height": 152,
+          "y": 228,
+          "x": 20
+        },
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 4,
+        "ref": "e6"
+      },
+      {
+        "index": 6,
+        "value": "Off",
+        "rect": {
+          "width": 374,
+          "height": 72,
+          "y": 228,
+          "x": 20
+        },
+        "depth": 6,
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "identifier": "more.downloadedOnly",
+        "ref": "e7",
+        "inheritsLabel": true
+      },
+      {
+        "index": 7,
+        "value": "Off",
+        "label": "Incognito mode, Pauses reading history and tracker sync",
+        "rect": {
+          "width": 374,
+          "height": 72,
+          "y": 308,
+          "x": 20
+        },
+        "depth": 6,
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "identifier": "more.incognito",
+        "ref": "e8"
+      },
+      {
+        "index": 8,
+        "depth": 5,
+        "label": "Download queue",
+        "rect": {
+          "width": 374,
+          "height": 312,
+          "y": 404,
+          "x": 20
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 4,
+        "ref": "e9"
+      },
+      {
+        "index": 9,
+        "depth": 6,
+        "label": "Download queue",
+        "rect": {
+          "width": 374,
+          "height": 72,
+          "y": 404,
+          "x": 20
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 8,
+        "identifier": "more.downloads",
+        "ref": "e10"
+      },
+      {
+        "index": 10,
+        "depth": 6,
+        "label": "Categories",
+        "rect": {
+          "width": 374,
+          "height": 72,
+          "y": 484,
+          "x": 20
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 8,
+        "identifier": "more.categories",
+        "ref": "e11"
+      },
+      {
+        "index": 11,
+        "depth": 6,
+        "label": "Statistics",
+        "rect": {
+          "width": 374,
+          "height": 72,
+          "y": 564,
+          "x": 20
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 8,
+        "identifier": "more.statistics",
+        "ref": "e12"
+      },
+      {
+        "index": 12,
+        "depth": 6,
+        "label": "Data and storage",
+        "rect": {
+          "width": 374,
+          "height": 72,
+          "y": 644,
+          "x": 20
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 8,
+        "identifier": "more.storage",
+        "ref": "e13"
+      },
+      {
+        "index": 13,
+        "depth": 5,
+        "label": "Settings",
+        "rect": {
+          "width": 374,
+          "height": 156,
+          "y": 740,
+          "x": 20
+        },
+        "type": "Cell",
+        "enabled": true,
+        "hittable": false,
+        "parentIndex": 4,
+        "ref": "e14"
+      },
+      {
+        "index": 14,
+        "depth": 6,
+        "label": "Settings",
+        "rect": {
+          "width": 374,
+          "height": 72,
+          "y": 740,
+          "x": 20
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 13,
+        "identifier": "more.settings",
+        "ref": "e15"
+      },
+      {
+        "index": 15,
+        "depth": 6,
+        "label": "Support Us",
+        "rect": {
+          "width": 374,
+          "height": 72,
+          "y": 820,
+          "x": 20
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 13,
+        "identifier": "more.support",
+        "ref": "e16"
+      },
+      {
+        "index": 16,
+        "depth": 2,
+        "label": "Library",
+        "rect": {
+          "width": 414,
+          "height": 92,
+          "y": 804,
+          "x": 0
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "ref": "e17"
+      },
+      {
+        "index": 17,
+        "depth": 4,
+        "label": "Library",
+        "rect": {
+          "width": 78,
+          "height": 50,
+          "y": 812,
+          "x": 12
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 16,
+        "identifier": "tab.library",
+        "ref": "e18"
+      },
+      {
+        "index": 18,
+        "depth": 4,
+        "label": "Updates",
+        "rect": {
+          "width": 78,
+          "height": 50,
+          "y": 812,
+          "x": 90
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 16,
+        "identifier": "tab.updates",
+        "ref": "e19"
+      },
+      {
+        "index": 19,
+        "depth": 4,
+        "label": "History",
+        "rect": {
+          "width": 78,
+          "height": 50,
+          "y": 812,
+          "x": 168
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 16,
+        "identifier": "tab.history",
+        "ref": "e20"
+      },
+      {
+        "index": 20,
+        "depth": 4,
+        "label": "Browse",
+        "rect": {
+          "width": 78,
+          "height": 50,
+          "y": 812,
+          "x": 246
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 16,
+        "identifier": "tab.browse",
+        "ref": "e21"
+      },
+      {
+        "index": 21,
+        "selected": true,
+        "label": "More",
+        "rect": {
+          "width": 78,
+          "height": 50,
+          "y": 812,
+          "x": 324
+        },
+        "depth": 4,
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 16,
+        "identifier": "tab.more",
+        "ref": "e22"
+      }
+    ],
+    "truncated": false,
+    "appName": "app.farees.youshiki",
+    "appBundleId": "app.farees.youshiki",
+    "visibility": {
+      "partial": true,
+      "visibleNodeCount": 22,
+      "totalNodeCount": 22,
+      "reasons": [
+        "scroll-hidden-below"
+      ]
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 245.81801891326904,
+        "presentationMs": 0.3629922866821289
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 4,
+        "p50Ms": 441,
+        "p95Ms": 1562,
+        "maxMs": 1562,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 4
+        }
+      }
+    },
+    "refsGeneration": 249537
+  }
+}

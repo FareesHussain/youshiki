@@ -1,0 +1,24 @@
+Youshiki cold launch timings
+Device: iPhone 11 (iPhone12,1), UDID 00008030-001524113E51402E, iOS 26.2
+Build: install 26 Oct 2026 12:16, Youshiki 1.0 (1)
+Method: xcrun devicectl device process launch --console --terminate-existing
+        The app prints "YK first-frame" and "YK library-ready" to the console.
+        Time is from the launch call. Three runs.
+
+run 1: first frame 0.60 s, library content ready 2.31 s
+run 2: first frame 0.47 s, library content ready 2.18 s
+run 3: first frame 0.46 s, library content ready 2.16 s
+
+References on the same phone:
+- Tachimanga v5.2 (525), video method: 5.96 s from launch call to library content.
+  Its app-active window starts 2.73 s after the call, so window to content is 2.30 s.
+- Mihon 0.21.3 on RMX3081, adb TotalTime: 1.07 s, 1.14 s, 1.57 s.
+
+Result: Youshiki library content at 2.16-2.31 s from the launch call.
+That equals Tachimanga's 2.30 s app-window-to-content time, and it is faster
+than Tachimanga's 5.96 s launch-call-to-content time.
+
+Not measured: per-screen push and pop times. The agent-device recorder exits
+during recording on this phone (runner session exited), so no video evidence
+exists. Screen pushes use the HouseUI animation (0.3 s nominal), and the
+tab bar swaps root controllers with no teardown.

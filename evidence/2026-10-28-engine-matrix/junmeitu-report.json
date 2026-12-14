@@ -1,0 +1,317 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/all.junmeitu.apk",
+    "sha256": "58897e54f8d25ece8707db340f2b9f91ab86ba30f63a6aa2cd768b4ae228715e",
+    "bytes": 35716,
+    "package": "eu.kanade.tachiyomi.extension.all.junmeitu",
+    "versionName": "1.4.7",
+    "versionCode": 7,
+    "minSdk": 21,
+    "targetSdk": 34,
+    "factory": ".Junmeitu",
+    "extensionLib": null,
+    "contentWarning": null,
+    "signatureSchemes": [
+      "v1",
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "58897e54f8d25ece8707db340f2b9f91ab86ba30f63a6aa2cd768b4ae228715e"
+  },
+  "conversion": {
+    "dexClasses": 19,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=50 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "82081b453f5a2955a9371ab09565a032804315677b483f5d7fcd24f9672a4cc2",
+    "jarBytes": 33344
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.junmeitu.Junmeitu",
+      "name": "Junmeitu",
+      "lang": "all",
+      "id": 4721197766605490540,
+      "baseUrl": "https://meijuntu.com"
+    }
+  ],
+  "search": {
+    "query": "elf",
+    "count": 13,
+    "hasNextPage": false,
+    "first": [
+      "磯山さやか/矶山沙也加 《to myself》 [Image.tv] 写真集 | /beauty/jishan_jishanshayejia_to_myself.html",
+      "杉原杏璃《Selfish Body》 [Image.tv] 写真集 | /beauty/shanyuanxingli_selfish_body.html",
+      "[For-side] 桜木睦子 《～by oneself～》写真集 | /beauty/yingmumuzi_by_oneself.html",
+      "[For-side] Mai Mizoguchi 溝口麻衣 《Mai Self》写真集 | /beauty/mai_mizoguchi_goukoumayi_mai_self.html",
+      "绫香 (サク Saku Ayaka) 《elf (オリジナル - エルフ)》 [Shooting Star's] 写真集 | /beauty/lingxiang_saku_ayaka_elf_shooting_star_039_s.html",
+      "Belfie臀拍女王双手一扳 满满版面浑圆有实 | /beauty/belfietunpainvwangshuangshouyiban.html",
+      "[COS福利] Azami 《June Selfies》 写真集 | /beauty/cosfuli_azami_june_selfies.html",
+      "[网红COSER] Sally Dorasnow - Fischl Selfie | /beauty/wanghongcoser_sally_dorasnow_fischl_selfie.html",
+      "027.Lilynah – Inah (이나) Vol.5 - Selfietime [83P] | /beauty/027_inah_vol_5_selfietime_83p.html",
+      "027.[Patreon]Chono Black-Selfie -Mitsuri Bunny[13P] | /beauty/027_chono_black_selfie_mitsuri_bunny_13p.html"
+    ]
+  },
+  "details": {
+    "title": "磯山さやか/矶山沙也加 《to myself》 [Image.tv] 寫真集",
+    "url": "/beauty/jishan_jishanshayejia_to_myself.html",
+    "author": "",
+    "artist": "",
+    "status": 2,
+    "genres": "街拍美女",
+    "description": "模特: 矶山沙耶香 機構: Image.tv 日期: 2023-08-13\n"
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "Gallery",
+        "url": "/beauty/jishan_jishanshayejia_to_myself.html",
+        "number": -1.0,
+        "dateUpload": 1691865000000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Gallery",
+    "count": 40,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://i.wujituku.com/jmt/mm/2019090803/ehrzwsypjzj.webp"
+      },
+      {
+        "index": 1,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-2.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 2,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-3.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 3,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-4.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 4,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-5.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 5,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-6.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 6,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-7.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 7,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-8.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 8,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-9.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 9,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-10.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 10,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-11.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 11,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-12.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 12,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-13.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 13,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-14.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 14,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-15.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 15,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-16.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 16,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-17.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 17,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-18.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 18,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-19.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 19,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-20.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 20,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-21.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 21,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-22.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 22,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-23.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 23,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-24.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 24,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-25.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 25,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-26.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 26,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-27.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 27,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-28.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 28,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-29.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 29,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-30.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 30,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-31.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 31,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-32.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 32,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-33.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 33,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-34.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 34,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-35.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 35,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-36.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 36,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-37.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 37,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-38.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 38,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-39.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      },
+      {
+        "index": 39,
+        "url": "https://meijuntu.com/ajax_beauty/jishan_jishanshayejia_to_myself-40.html?ajax=1&catid=6&conid=6942",
+        "imageUrl": null
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://i.wujituku.com/jmt/mm/2019090803/ehrzwsypjzj.webp",
+    "bytes": 39264,
+    "sha256": "fc9b91c615cc42264085a12b62bec46dcb9992ec5aff410ecd6819097cd4a9b2",
+    "path": "/tmp/compat-junmeitu/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Cache-Control: max-age=600"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 09:43:51 GMT",
+      "content-type: image/webp",
+      "content-length: 39264",
+      "server: cloudflare",
+      "last-modified: Wed, 19 Feb 2025 09:38:16 GMT",
+      "etag: \"67b5a688-9960\"",
+      "strict-transport-security: max-age=31536000",
+      "alt-svc: h3=\":443\"; ma=86400",
+      "accept-ranges: bytes",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cache-control: max-age=5356800",
+      "cf-cache-status: HIT",
+      "server-timing: cfCacheStatus;desc=\"HIT\"",
+      "server-timing: cfEdge;dur=270,cfOrigin;dur=0",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=dM4rKRHIipu%2FOnepYa4HiS0HSFQ1ptwdyzSzs%2Bd3gtDcGDaUQPRzJ8PGkSqdjt4fxXT8rnBvDdCc007id%2BOL%2BkWIOkenxLuVILcfjwxJWkfqjMFKtVtlrnlJ6JIBoQYd7V5VzzLuttejISzTxQ%3D%3D\"}]}",
+      "cf-ray: a518ff9edfe9b72a-MAA"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 3945
+}

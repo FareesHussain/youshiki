@@ -1,0 +1,355 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "index": 0,
+        "depth": 0,
+        "label": "Youshiki",
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "height": 896,
+          "y": 0
+        },
+        "type": "Application",
+        "enabled": true,
+        "hittable": false,
+        "ref": "e1"
+      },
+      {
+        "index": 1,
+        "depth": 3,
+        "label": "Updates",
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "height": 896,
+          "y": 0
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "ref": "e2"
+      },
+      {
+        "index": 2,
+        "depth": 6,
+        "label": "Filter",
+        "rect": {
+          "width": 148,
+          "x": 246,
+          "height": 44,
+          "y": 48
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "ref": "e3"
+      },
+      {
+        "index": 3,
+        "depth": 7,
+        "label": "Filter",
+        "rect": {
+          "width": 44,
+          "x": 246,
+          "height": 44,
+          "y": 48
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 2,
+        "identifier": "topbar.filter",
+        "ref": "e4"
+      },
+      {
+        "index": 4,
+        "depth": 7,
+        "label": "Upcoming",
+        "rect": {
+          "width": 44,
+          "x": 298,
+          "height": 44,
+          "y": 48
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 2,
+        "identifier": "topbar.upcoming",
+        "ref": "e5"
+      },
+      {
+        "index": 5,
+        "depth": 7,
+        "label": "Update library",
+        "rect": {
+          "width": 44,
+          "x": 350,
+          "height": 44,
+          "y": 48
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 2,
+        "identifier": "topbar.update",
+        "ref": "e6"
+      },
+      {
+        "index": 6,
+        "depth": 4,
+        "label": "Empty list",
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "height": 896,
+          "y": 0
+        },
+        "type": "Table",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "ref": "e7"
+      },
+      {
+        "value": "Run an update to check the library.",
+        "index": 7,
+        "label": "Not updated yet",
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "height": 72,
+          "y": 100
+        },
+        "depth": 5,
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e8"
+      },
+      {
+        "index": 8,
+        "depth": 6,
+        "label": "Forward",
+        "rect": {
+          "width": 16,
+          "x": 378,
+          "height": 12.5,
+          "y": 129.5
+        },
+        "type": "Image",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 7,
+        "identifier": "chevron.right",
+        "ref": "e9"
+      },
+      {
+        "index": 9,
+        "depth": 5,
+        "label": "No updates",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 203,
+          "y": 392.5
+        },
+        "type": "ScrollView",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "ref": "e10"
+      },
+      {
+        "index": 10,
+        "depth": 6,
+        "label": "No updates",
+        "rect": {
+          "width": 310,
+          "x": 52,
+          "height": 203,
+          "y": 392.5
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 9,
+        "ref": "e11"
+      },
+      {
+        "index": 11,
+        "depth": 7,
+        "label": "New chapters appear here after a library chapter update. No source latest feed is used.",
+        "rect": {
+          "width": 306,
+          "x": 54,
+          "height": 35.5,
+          "y": 504
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 10,
+        "ref": "e12"
+      },
+      {
+        "index": 12,
+        "depth": 7,
+        "label": "Check now",
+        "rect": {
+          "width": 84,
+          "x": 165,
+          "height": 44,
+          "y": 551.5
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 10,
+        "ref": "e13"
+      },
+      {
+        "index": 13,
+        "depth": 2,
+        "label": "Library",
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "height": 92,
+          "y": 804
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "ref": "e14"
+      },
+      {
+        "index": 14,
+        "depth": 4,
+        "label": "Library",
+        "rect": {
+          "width": 78,
+          "x": 12,
+          "height": 50,
+          "y": 812
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 13,
+        "identifier": "tab.library",
+        "ref": "e15"
+      },
+      {
+        "index": 15,
+        "selected": true,
+        "label": "Updates",
+        "rect": {
+          "width": 78,
+          "x": 90,
+          "height": 50,
+          "y": 812
+        },
+        "depth": 4,
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 13,
+        "identifier": "tab.updates",
+        "ref": "e16"
+      },
+      {
+        "index": 16,
+        "depth": 4,
+        "label": "History",
+        "rect": {
+          "width": 78,
+          "x": 168,
+          "height": 50,
+          "y": 812
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 13,
+        "identifier": "tab.history",
+        "ref": "e17"
+      },
+      {
+        "index": 17,
+        "depth": 4,
+        "label": "Browse",
+        "rect": {
+          "width": 78,
+          "x": 246,
+          "height": 50,
+          "y": 812
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 13,
+        "identifier": "tab.browse",
+        "ref": "e18"
+      },
+      {
+        "index": 18,
+        "depth": 4,
+        "label": "More",
+        "rect": {
+          "width": 78,
+          "x": 324,
+          "height": 50,
+          "y": 812
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 13,
+        "identifier": "tab.more",
+        "ref": "e19"
+      }
+    ],
+    "truncated": false,
+    "appName": "app.farees.youshiki",
+    "appBundleId": "app.farees.youshiki",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 19,
+      "totalNodeCount": 19,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 238.79897594451904,
+        "presentationMs": 0.45490264892578125
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 8,
+        "p50Ms": 400,
+        "p95Ms": 1562,
+        "maxMs": 1562,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 8
+        }
+      }
+    },
+    "refsGeneration": 249541
+  }
+}

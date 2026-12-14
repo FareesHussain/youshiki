@@ -1,0 +1,23 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 17 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Scrim"
+@e3 [other] "Filter
+Tab 1 of 3"
+@e4 [other] "Sort
+Tab 2 of 3" [selected]
+@e5 [text] "Display
+Tab 3 of 3"
+@e6 [other] "Alphabetical"
+@e7 [scroll-area] [scrollable]
+@e8 [button] "Alphabetical"
+@e9 [button] "Total chapters"
+@e10 [button] "Last Read"
+@e11 [button] "Unread"
+@e12 [button] "Latest chapter"
+@e13 [button] "Chapter fetch date"
+@e14 [button] "Date Added"
+@e15 [other] "Set as default"
+@e16 [button] "Set as default" [disabled]
+@e17 [button] "Reset to default" [disabled]

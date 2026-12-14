@@ -1,0 +1,850 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "y": 0,
+          "height": 896
+        },
+        "label": "Tachimanga",
+        "index": 0,
+        "ref": "e1"
+      },
+      {
+        "index": 1,
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "y": 0,
+          "height": 896
+        },
+        "depth": 1,
+        "hittable": true,
+        "enabled": true,
+        "parentIndex": 0,
+        "label": "Emoji",
+        "type": "Window",
+        "ref": "e2"
+      },
+      {
+        "index": 2,
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "y": 578,
+          "height": 318
+        },
+        "depth": 3,
+        "hittable": true,
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Emoji",
+        "type": "Other",
+        "ref": "e3"
+      },
+      {
+        "index": 3,
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "y": 595,
+          "height": 243
+        },
+        "depth": 4,
+        "hittable": true,
+        "enabled": true,
+        "parentIndex": 2,
+        "label": "Padding-Left",
+        "type": "Other",
+        "ref": "e4"
+      },
+      {
+        "index": 4,
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "y": 595,
+          "height": 243
+        },
+        "depth": 5,
+        "hittable": true,
+        "enabled": true,
+        "parentIndex": 3,
+        "label": "Padding-Left",
+        "type": "Keyboard",
+        "ref": "e5"
+      },
+      {
+        "index": 5,
+        "rect": {
+          "width": 0,
+          "x": 0,
+          "y": 595,
+          "height": 0
+        },
+        "depth": 7,
+        "hittable": false,
+        "enabled": true,
+        "parentIndex": 4,
+        "label": "Padding-Left",
+        "type": "Key",
+        "ref": "e6"
+      },
+      {
+        "index": 6,
+        "rect": {
+          "width": 0,
+          "x": 0,
+          "y": 595,
+          "height": 0
+        },
+        "depth": 7,
+        "hittable": false,
+        "enabled": true,
+        "parentIndex": 4,
+        "label": "Padding-Right",
+        "type": "Key",
+        "ref": "e7"
+      },
+      {
+        "index": 7,
+        "rect": {
+          "width": 40.5,
+          "x": 4.5,
+          "y": 602,
+          "height": 56
+        },
+        "depth": 7,
+        "hittable": true,
+        "enabled": true,
+        "parentIndex": 4,
+        "label": "q",
+        "type": "Key",
+        "ref": "e8"
+      },
+      {
+        "index": 8,
+        "rect": {
+          "width": 41,
+          "x": 45,
+          "y": 602,
+          "height": 56
+        },
+        "depth": 7,
+        "hittable": true,
+        "enabled": true,
+        "parentIndex": 4,
+        "label": "w",
+        "type": "Key",
+        "ref": "e9"
+      },
+      {
+        "index": 9,
+        "rect": {
+          "width": 40.5,
+          "x": 86,
+          "y": 602,
+          "height": 56
+        },
+        "depth": 7,
+        "hittable": true,
+        "enabled": true,
+        "parentIndex": 4,
+        "label": "e",
+        "type": "Key",
+        "ref": "e10"
+      },
+      {
+        "index": 10,
+        "rect": {
+          "width": 41,
+          "x": 126.5,
+          "y": 602,
+          "height": 56
+        },
+        "depth": 7,
+        "hittable": true,
+        "enabled": true,
+        "parentIndex": 4,
+        "label": "r",
+        "type": "Key",
+        "ref": "e11"
+      },
+      {
+        "label": "t",
+        "rect": {
+          "width": 40.5,
+          "x": 167.5,
+          "y": 602,
+          "height": 56
+        },
+        "parentIndex": 4,
+        "index": 11,
+        "enabled": true,
+        "depth": 7,
+        "hittable": true,
+        "type": "Key",
+        "ref": "e12"
+      },
+      {
+        "label": "y",
+        "rect": {
+          "width": 40.5,
+          "y": 602,
+          "height": 56,
+          "x": 208
+        },
+        "parentIndex": 4,
+        "index": 12,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e13"
+      },
+      {
+        "label": "u",
+        "rect": {
+          "width": 41,
+          "y": 602,
+          "height": 56,
+          "x": 248.5
+        },
+        "parentIndex": 4,
+        "index": 13,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e14"
+      },
+      {
+        "label": "i",
+        "rect": {
+          "width": 40.5,
+          "y": 602,
+          "height": 56,
+          "x": 289.5
+        },
+        "parentIndex": 4,
+        "index": 14,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e15"
+      },
+      {
+        "label": "o",
+        "rect": {
+          "width": 41,
+          "y": 602,
+          "height": 56,
+          "x": 330
+        },
+        "parentIndex": 4,
+        "index": 15,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e16"
+      },
+      {
+        "label": "p",
+        "rect": {
+          "width": 40.5,
+          "y": 602,
+          "height": 56,
+          "x": 371
+        },
+        "parentIndex": 4,
+        "index": 16,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e17"
+      },
+      {
+        "label": "a",
+        "rect": {
+          "width": 40.5,
+          "y": 658,
+          "height": 56,
+          "x": 25
+        },
+        "parentIndex": 4,
+        "index": 17,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e18"
+      },
+      {
+        "label": "s",
+        "rect": {
+          "width": 41,
+          "y": 658,
+          "height": 56,
+          "x": 65.5
+        },
+        "parentIndex": 4,
+        "index": 18,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e19"
+      },
+      {
+        "label": "d",
+        "rect": {
+          "width": 40.5,
+          "y": 658,
+          "height": 56,
+          "x": 106.5
+        },
+        "parentIndex": 4,
+        "index": 19,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e20"
+      },
+      {
+        "label": "f",
+        "rect": {
+          "width": 40.5,
+          "y": 658,
+          "height": 56,
+          "x": 147
+        },
+        "parentIndex": 4,
+        "index": 20,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e21"
+      },
+      {
+        "label": "g",
+        "rect": {
+          "width": 41,
+          "y": 658,
+          "height": 56,
+          "x": 187.5
+        },
+        "parentIndex": 4,
+        "index": 21,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e22"
+      },
+      {
+        "label": "h",
+        "rect": {
+          "width": 40.5,
+          "y": 658,
+          "height": 56,
+          "x": 228.5
+        },
+        "parentIndex": 4,
+        "index": 22,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e23"
+      },
+      {
+        "label": "j",
+        "rect": {
+          "width": 41,
+          "y": 658,
+          "height": 56,
+          "x": 269
+        },
+        "parentIndex": 4,
+        "index": 23,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e24"
+      },
+      {
+        "label": "k",
+        "rect": {
+          "width": 40.5,
+          "y": 658,
+          "height": 56,
+          "x": 310
+        },
+        "parentIndex": 4,
+        "index": 24,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e25"
+      },
+      {
+        "label": "l",
+        "rect": {
+          "width": 40.5,
+          "y": 658,
+          "height": 56,
+          "x": 350.5
+        },
+        "parentIndex": 4,
+        "index": 25,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e26"
+      },
+      {
+        "label": "shift",
+        "rect": {
+          "width": 53,
+          "y": 714,
+          "height": 56,
+          "x": 4.5
+        },
+        "hittable": true,
+        "parentIndex": 4,
+        "index": 26,
+        "enabled": true,
+        "depth": 7,
+        "type": "Button",
+        "identifier": "shift",
+        "ref": "e27"
+      },
+      {
+        "label": "z",
+        "rect": {
+          "width": 41,
+          "y": 714,
+          "height": 56,
+          "x": 65.5
+        },
+        "parentIndex": 4,
+        "index": 27,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e28"
+      },
+      {
+        "label": "x",
+        "rect": {
+          "width": 40.5,
+          "y": 714,
+          "height": 56,
+          "x": 106.5
+        },
+        "parentIndex": 4,
+        "index": 28,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e29"
+      },
+      {
+        "label": "c",
+        "rect": {
+          "width": 40.5,
+          "y": 714,
+          "height": 56,
+          "x": 147
+        },
+        "parentIndex": 4,
+        "index": 29,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e30"
+      },
+      {
+        "label": "v",
+        "rect": {
+          "width": 41,
+          "y": 714,
+          "height": 56,
+          "x": 187.5
+        },
+        "parentIndex": 4,
+        "index": 30,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e31"
+      },
+      {
+        "label": "b",
+        "rect": {
+          "width": 40.5,
+          "y": 714,
+          "height": 56,
+          "x": 228.5
+        },
+        "parentIndex": 4,
+        "index": 31,
+        "enabled": true,
+        "depth": 7,
+        "type": "Key",
+        "hittable": true,
+        "ref": "e32"
+      },
+      {
+        "index": 32,
+        "rect": {
+          "width": 41,
+          "y": 714,
+          "height": 56,
+          "x": 269
+        },
+        "label": "n",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 4,
+        "type": "Key",
+        "depth": 7,
+        "ref": "e33"
+      },
+      {
+        "index": 33,
+        "rect": {
+          "width": 40.5,
+          "y": 714,
+          "height": 56,
+          "x": 310
+        },
+        "label": "m",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 4,
+        "type": "Key",
+        "depth": 7,
+        "ref": "e34"
+      },
+      {
+        "index": 34,
+        "rect": {
+          "width": 53,
+          "y": 714,
+          "height": 56,
+          "x": 358.5
+        },
+        "label": "delete",
+        "enabled": true,
+        "hittable": true,
+        "identifier": "delete",
+        "parentIndex": 4,
+        "type": "Key",
+        "depth": 7,
+        "ref": "e35"
+      },
+      {
+        "index": 35,
+        "rect": {
+          "width": 102,
+          "y": 770,
+          "height": 56,
+          "x": 4.5
+        },
+        "label": "numbers",
+        "enabled": true,
+        "hittable": true,
+        "identifier": "more",
+        "parentIndex": 4,
+        "type": "Key",
+        "depth": 7,
+        "ref": "e36"
+      },
+      {
+        "index": 36,
+        "rect": {
+          "width": 203.5,
+          "y": 770,
+          "height": 56,
+          "x": 106.5
+        },
+        "hittable": true,
+        "enabled": true,
+        "identifier": "space",
+        "parentIndex": 4,
+        "type": "Key",
+        "depth": 7,
+        "ref": "e37"
+      },
+      {
+        "index": 37,
+        "rect": {
+          "width": 101.5,
+          "y": 770,
+          "height": 56,
+          "x": 310
+        },
+        "label": "done",
+        "enabled": true,
+        "hittable": true,
+        "identifier": "Done",
+        "parentIndex": 4,
+        "type": "Button",
+        "depth": 7,
+        "ref": "e38"
+      },
+      {
+        "index": 38,
+        "rect": {
+          "width": 72.3776297161559,
+          "y": 825.114760598109,
+          "height": 70.885239401891,
+          "x": 9.011701995841037
+        },
+        "label": "Emoji",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 2,
+        "type": "Button",
+        "depth": 5,
+        "ref": "e39"
+      },
+      {
+        "index": 39,
+        "rect": {
+          "width": 72.37762971615592,
+          "y": 824.614760598109,
+          "height": 71.385239401891,
+          "x": 332.61066828800307
+        },
+        "label": "Dictate",
+        "enabled": true,
+        "hittable": true,
+        "identifier": "dictation",
+        "parentIndex": 2,
+        "type": "Button",
+        "depth": 5,
+        "ref": "e40"
+      },
+      {
+        "index": 40,
+        "rect": {
+          "width": 414,
+          "y": 578,
+          "height": 318,
+          "x": 0
+        },
+        "hittable": true,
+        "enabled": true,
+        "identifier": "inputView",
+        "parentIndex": 0,
+        "type": "Other",
+        "depth": 1,
+        "ref": "e41"
+      },
+      {
+        "index": 41,
+        "rect": {
+          "width": 414,
+          "y": 0,
+          "height": 896,
+          "x": 0
+        },
+        "label": "0",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "type": "Other",
+        "depth": 1,
+        "ref": "e42"
+      },
+      {
+        "index": 42,
+        "rect": {
+          "width": 414,
+          "height": 56,
+          "x": 0,
+          "y": 48
+        },
+        "label": "Back",
+        "hittable": true,
+        "enabled": true,
+        "parentIndex": 41,
+        "type": "NavigationBar",
+        "depth": 5,
+        "ref": "e43"
+      },
+      {
+        "index": 43,
+        "rect": {
+          "width": 36,
+          "x": 24,
+          "y": 52,
+          "height": 36
+        },
+        "label": "Back",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 42,
+        "type": "Button",
+        "depth": 6,
+        "ref": "e44"
+      },
+      {
+        "index": 44,
+        "label": "Global Search",
+        "rect": {
+          "y": 48,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 41,
+        "type": "Other",
+        "depth": 5,
+        "ref": "e45"
+      },
+      {
+        "index": 45,
+        "label": "Search",
+        "rect": {
+          "y": 112,
+          "width": 382,
+          "height": 48,
+          "x": 16
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 41,
+        "type": "TextField",
+        "depth": 4,
+        "ref": "e46"
+      },
+      {
+        "index": 46,
+        "rect": {
+          "y": 112,
+          "width": 48,
+          "height": 48,
+          "x": 350
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 41,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e47"
+      },
+      {
+        "parentIndex": 41,
+        "enabled": true,
+        "index": 47,
+        "hittable": true,
+        "value": "0",
+        "type": "Switch",
+        "depth": 3,
+        "rect": {
+          "y": 168,
+          "width": 20,
+          "height": 48,
+          "x": 16
+        },
+        "label": "0",
+        "ref": "e48"
+      },
+      {
+        "parentIndex": 41,
+        "enabled": true,
+        "index": 48,
+        "hittable": true,
+        "type": "StaticText",
+        "depth": 3,
+        "rect": {
+          "y": 168,
+          "width": 350,
+          "height": 48,
+          "x": 48
+        },
+        "label": "Only include pinned sources",
+        "ref": "e49"
+      },
+      {
+        "parentIndex": 41,
+        "enabled": true,
+        "index": 49,
+        "hittable": true,
+        "depth": 3,
+        "type": "ScrollView",
+        "rect": {
+          "y": 216,
+          "width": 414,
+          "height": 362,
+          "x": 0
+        },
+        "ref": "e50"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 50,
+      "totalNodeCount": 50,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "visible",
+      "frame": {
+        "x": 0,
+        "y": 595,
+        "width": 414,
+        "height": 243
+      }
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 483.42299461364746,
+        "presentationMs": 0.4169940948486328
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 305,
+        "p50Ms": 441,
+        "p95Ms": 698,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 305
+        }
+      }
+    },
+    "refsGeneration": 626560
+  }
+}

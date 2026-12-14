@@ -1,0 +1,29 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 16 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Tachimanga Data
+Used by other apps
+Remaining storage"
+@e3 [navigation-bar] "Back"
+@e4 [button] "Back"
+@e5 [other] "Storage"
+@e6 [scroll-area] [scrollable]
+@e7 [text] "Tachimanga Data
+56.86 MB"
+@e8 [other] "Cache
+34.05 MB
+The cache consists of temporary data generated during usage. Clearing this data will not affect the normal use of Tachimanga."
+@e9 [button] "Clear Cache"
+@e10 [other] "Local source
+895.07 KB"
+@e11 [button] "Manage"
+@e12 [other] "Downloads
+0.00 B"
+@e13 [button] "Manage" [disabled]
+@e14 [other] "Backups
+0.00 B"
+@e15 [button] "Manage" [disabled]
+@e16 [text] "Other Data
+21.91 MB
+Essential files including databases, preferences, installed extensions, custom covers, etc. must not be deleted."

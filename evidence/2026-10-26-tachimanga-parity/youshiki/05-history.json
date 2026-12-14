@@ -1,0 +1,23 @@
+{
+  "success": false,
+  "error": {
+    "code": "COMMAND_FAILED",
+    "message": "The iOS runner is still finishing a previous command that exceeded its execution watchdog (usually an accessibility capture on a heavy or animating screen).",
+    "hint": "Wait a few seconds and retry. If snapshots keep failing on this screen, use screenshot as visual truth and interact by coordinates, or navigate to another screen.",
+    "diagnosticId": "mvoucb4w-bf23cf42",
+    "logPath": "/Users/farees/.agent-device/sessions/cwd_b26bcfcc1518c8cc_ios/runner.log",
+    "diagnosticsRecord": {
+      "session": "cwd:b26bcfcc1518c8cc:ios",
+      "requestId": "7a27ee4558b3a397"
+    },
+    "retriable": true,
+    "details": {
+      "command": "snapshot",
+      "commandId": "runner-5d0bc280-4175-41e2-a347-af5597eb8af2",
+      "lifecycleState": "failed",
+      "recovery": "runner_reported_failure",
+      "runnerErrorCode": "RUNNER_BUSY",
+      "transportError": "The iOS runner is still finishing a previous command that exceeded its execution watchdog (usually an accessibility capture on a heavy or animating screen)."
+    }
+  }
+}

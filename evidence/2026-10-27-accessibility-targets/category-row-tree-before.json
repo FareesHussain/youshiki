@@ -1,0 +1,799 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "hittable": false,
+        "label": "Komikku",
+        "depth": 0,
+        "rect": {
+          "width": 414,
+          "height": 896,
+          "y": 0,
+          "x": 0
+        },
+        "index": 0,
+        "enabled": true,
+        "type": "Application",
+        "ref": "e1"
+      },
+      {
+        "parentIndex": 0,
+        "hittable": true,
+        "label": "Back",
+        "depth": 6,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 48,
+          "x": 20
+        },
+        "identifier": "topbar.back",
+        "enabled": true,
+        "index": 1,
+        "type": "Button",
+        "ref": "e2"
+      },
+      {
+        "hittable": true,
+        "label": "Edit categories",
+        "depth": 6,
+        "rect": {
+          "width": 134.5,
+          "height": 44,
+          "y": 48,
+          "x": 140
+        },
+        "index": 2,
+        "enabled": true,
+        "type": "StaticText",
+        "parentIndex": 0,
+        "ref": "e3"
+      },
+      {
+        "hittable": true,
+        "label": "up to date",
+        "depth": 5,
+        "rect": {
+          "width": 414,
+          "height": 788,
+          "y": 108,
+          "x": 0
+        },
+        "index": 3,
+        "enabled": true,
+        "type": "CollectionView",
+        "parentIndex": 0,
+        "ref": "e4"
+      },
+      {
+        "hittable": true,
+        "label": "up to date",
+        "depth": 6,
+        "rect": {
+          "width": 374,
+          "height": 64,
+          "y": 116,
+          "x": 20
+        },
+        "index": 4,
+        "enabled": true,
+        "type": "Cell",
+        "parentIndex": 3,
+        "ref": "e5"
+      },
+      {
+        "hittable": true,
+        "label": "Hide in library",
+        "depth": 7,
+        "rect": {
+          "width": 374,
+          "height": 64,
+          "y": 116,
+          "x": 20
+        },
+        "index": 5,
+        "enabled": true,
+        "type": "Other",
+        "parentIndex": 4,
+        "ref": "e6"
+      },
+      {
+        "hittable": true,
+        "label": "Hide in library",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 126,
+          "x": 246
+        },
+        "index": 6,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 5,
+        "ref": "e7"
+      },
+      {
+        "hittable": true,
+        "label": "Rename category",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 126,
+          "x": 298
+        },
+        "index": 7,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 5,
+        "ref": "e8"
+      },
+      {
+        "hittable": true,
+        "label": "Delete category",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 126,
+          "x": 350
+        },
+        "index": 8,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 5,
+        "ref": "e9"
+      },
+      {
+        "parentIndex": 5,
+        "hittable": true,
+        "label": "drag",
+        "depth": 8,
+        "rect": {
+          "width": 24,
+          "height": 14.5,
+          "y": 141,
+          "x": 28
+        },
+        "identifier": "line.3.horizontal",
+        "enabled": true,
+        "index": 9,
+        "type": "Image",
+        "ref": "e10"
+      },
+      {
+        "hittable": true,
+        "label": "up to date",
+        "depth": 8,
+        "rect": {
+          "width": 71.5,
+          "height": 19,
+          "y": 138.5,
+          "x": 72
+        },
+        "index": 10,
+        "enabled": true,
+        "type": "StaticText",
+        "parentIndex": 5,
+        "ref": "e11"
+      },
+      {
+        "hittable": true,
+        "label": "binge",
+        "depth": 6,
+        "rect": {
+          "width": 374,
+          "height": 64,
+          "y": 188,
+          "x": 20
+        },
+        "index": 11,
+        "enabled": true,
+        "type": "Cell",
+        "parentIndex": 3,
+        "ref": "e12"
+      },
+      {
+        "hittable": true,
+        "label": "Hide in library",
+        "depth": 7,
+        "rect": {
+          "width": 374,
+          "height": 64,
+          "y": 188,
+          "x": 20
+        },
+        "index": 12,
+        "enabled": true,
+        "type": "Other",
+        "parentIndex": 11,
+        "ref": "e13"
+      },
+      {
+        "hittable": true,
+        "label": "Hide in library",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 198,
+          "x": 246
+        },
+        "index": 13,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 12,
+        "ref": "e14"
+      },
+      {
+        "hittable": true,
+        "label": "Rename category",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 198,
+          "x": 298
+        },
+        "index": 14,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 12,
+        "ref": "e15"
+      },
+      {
+        "hittable": true,
+        "label": "Delete category",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 198,
+          "x": 350
+        },
+        "index": 15,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 12,
+        "ref": "e16"
+      },
+      {
+        "parentIndex": 12,
+        "hittable": true,
+        "label": "drag",
+        "depth": 8,
+        "rect": {
+          "width": 24,
+          "height": 14.5,
+          "y": 213,
+          "x": 28
+        },
+        "identifier": "line.3.horizontal",
+        "enabled": true,
+        "index": 16,
+        "type": "Image",
+        "ref": "e17"
+      },
+      {
+        "hittable": true,
+        "label": "binge",
+        "depth": 8,
+        "rect": {
+          "width": 39.5,
+          "height": 19,
+          "y": 210.5,
+          "x": 72
+        },
+        "index": 17,
+        "enabled": true,
+        "type": "StaticText",
+        "parentIndex": 12,
+        "ref": "e18"
+      },
+      {
+        "hittable": true,
+        "label": "catch up",
+        "depth": 6,
+        "rect": {
+          "width": 374,
+          "height": 64,
+          "y": 260,
+          "x": 20
+        },
+        "index": 18,
+        "enabled": true,
+        "type": "Cell",
+        "parentIndex": 3,
+        "ref": "e19"
+      },
+      {
+        "hittable": true,
+        "label": "Hide in library",
+        "depth": 7,
+        "rect": {
+          "width": 374,
+          "height": 64,
+          "y": 260,
+          "x": 20
+        },
+        "index": 19,
+        "enabled": true,
+        "type": "Other",
+        "parentIndex": 18,
+        "ref": "e20"
+      },
+      {
+        "hittable": true,
+        "label": "Hide in library",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 270,
+          "x": 246
+        },
+        "index": 20,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 19,
+        "ref": "e21"
+      },
+      {
+        "hittable": true,
+        "label": "Rename category",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 270,
+          "x": 298
+        },
+        "index": 21,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 19,
+        "ref": "e22"
+      },
+      {
+        "hittable": true,
+        "label": "Delete category",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 270,
+          "x": 350
+        },
+        "index": 22,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 19,
+        "ref": "e23"
+      },
+      {
+        "parentIndex": 19,
+        "hittable": true,
+        "label": "drag",
+        "depth": 8,
+        "rect": {
+          "width": 24,
+          "height": 14.5,
+          "y": 285,
+          "x": 28
+        },
+        "identifier": "line.3.horizontal",
+        "enabled": true,
+        "index": 23,
+        "type": "Image",
+        "ref": "e24"
+      },
+      {
+        "hittable": true,
+        "label": "catch up",
+        "depth": 8,
+        "rect": {
+          "width": 61.5,
+          "height": 19,
+          "y": 282.5,
+          "x": 72
+        },
+        "index": 24,
+        "enabled": true,
+        "type": "StaticText",
+        "parentIndex": 19,
+        "ref": "e25"
+      },
+      {
+        "hittable": true,
+        "label": "ech",
+        "depth": 6,
+        "rect": {
+          "width": 374,
+          "height": 64,
+          "y": 332,
+          "x": 20
+        },
+        "index": 25,
+        "enabled": true,
+        "type": "Cell",
+        "parentIndex": 3,
+        "ref": "e26"
+      },
+      {
+        "hittable": true,
+        "label": "Hide in library",
+        "depth": 7,
+        "rect": {
+          "width": 374,
+          "height": 64,
+          "y": 332,
+          "x": 20
+        },
+        "index": 26,
+        "enabled": true,
+        "type": "Other",
+        "parentIndex": 25,
+        "ref": "e27"
+      },
+      {
+        "hittable": true,
+        "label": "Hide in library",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 342,
+          "x": 246
+        },
+        "index": 27,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 26,
+        "ref": "e28"
+      },
+      {
+        "hittable": true,
+        "label": "Rename category",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 342,
+          "x": 298
+        },
+        "index": 28,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 26,
+        "ref": "e29"
+      },
+      {
+        "hittable": true,
+        "label": "Delete category",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 342,
+          "x": 350
+        },
+        "index": 29,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 26,
+        "ref": "e30"
+      },
+      {
+        "parentIndex": 26,
+        "hittable": true,
+        "label": "drag",
+        "depth": 8,
+        "rect": {
+          "width": 24,
+          "height": 14.5,
+          "y": 357,
+          "x": 28
+        },
+        "identifier": "line.3.horizontal",
+        "enabled": true,
+        "index": 30,
+        "type": "Image",
+        "ref": "e31"
+      },
+      {
+        "hittable": true,
+        "label": "ech",
+        "depth": 8,
+        "rect": {
+          "width": 26,
+          "height": 19,
+          "y": 354.5,
+          "x": 72
+        },
+        "index": 31,
+        "enabled": true,
+        "type": "StaticText",
+        "parentIndex": 26,
+        "ref": "e32"
+      },
+      {
+        "hittable": true,
+        "label": "hanga",
+        "depth": 6,
+        "rect": {
+          "width": 374,
+          "height": 64,
+          "y": 404,
+          "x": 20
+        },
+        "index": 32,
+        "enabled": true,
+        "type": "Cell",
+        "parentIndex": 3,
+        "ref": "e33"
+      },
+      {
+        "hittable": true,
+        "label": "Hide in library",
+        "depth": 7,
+        "rect": {
+          "width": 374,
+          "height": 64,
+          "y": 404,
+          "x": 20
+        },
+        "index": 33,
+        "enabled": true,
+        "type": "Other",
+        "parentIndex": 32,
+        "ref": "e34"
+      },
+      {
+        "hittable": true,
+        "label": "Hide in library",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 414,
+          "x": 246
+        },
+        "index": 34,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 33,
+        "ref": "e35"
+      },
+      {
+        "hittable": true,
+        "label": "Rename category",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 414,
+          "x": 298
+        },
+        "index": 35,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 33,
+        "ref": "e36"
+      },
+      {
+        "hittable": true,
+        "label": "Delete category",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 414,
+          "x": 350
+        },
+        "index": 36,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 33,
+        "ref": "e37"
+      },
+      {
+        "parentIndex": 33,
+        "hittable": true,
+        "label": "drag",
+        "depth": 8,
+        "rect": {
+          "width": 24,
+          "height": 14.5,
+          "y": 429,
+          "x": 28
+        },
+        "identifier": "line.3.horizontal",
+        "enabled": true,
+        "index": 37,
+        "type": "Image",
+        "ref": "e38"
+      },
+      {
+        "hittable": true,
+        "label": "hanga",
+        "depth": 8,
+        "rect": {
+          "width": 44.5,
+          "height": 19,
+          "y": 426.5,
+          "x": 72
+        },
+        "index": 38,
+        "enabled": true,
+        "type": "StaticText",
+        "parentIndex": 33,
+        "ref": "e39"
+      },
+      {
+        "hittable": true,
+        "label": "gallery",
+        "depth": 6,
+        "rect": {
+          "width": 374,
+          "height": 64,
+          "y": 476,
+          "x": 20
+        },
+        "index": 39,
+        "enabled": true,
+        "type": "Cell",
+        "parentIndex": 3,
+        "ref": "e40"
+      },
+      {
+        "hittable": true,
+        "label": "Hide in library",
+        "depth": 7,
+        "rect": {
+          "width": 374,
+          "height": 64,
+          "y": 476,
+          "x": 20
+        },
+        "index": 40,
+        "enabled": true,
+        "type": "Other",
+        "parentIndex": 39,
+        "ref": "e41"
+      },
+      {
+        "hittable": true,
+        "label": "Hide in library",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 486,
+          "x": 246
+        },
+        "index": 41,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 40,
+        "ref": "e42"
+      },
+      {
+        "hittable": true,
+        "label": "Rename category",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 486,
+          "x": 298
+        },
+        "index": 42,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 40,
+        "ref": "e43"
+      },
+      {
+        "hittable": true,
+        "label": "Delete category",
+        "depth": 8,
+        "rect": {
+          "width": 44,
+          "height": 44,
+          "y": 486,
+          "x": 350
+        },
+        "index": 43,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 40,
+        "ref": "e44"
+      },
+      {
+        "parentIndex": 40,
+        "hittable": true,
+        "label": "drag",
+        "depth": 8,
+        "rect": {
+          "width": 24,
+          "height": 14.5,
+          "y": 501,
+          "x": 28
+        },
+        "identifier": "line.3.horizontal",
+        "enabled": true,
+        "index": 44,
+        "type": "Image",
+        "ref": "e45"
+      },
+      {
+        "hittable": true,
+        "label": "gallery",
+        "depth": 8,
+        "rect": {
+          "width": 47.5,
+          "height": 19,
+          "y": 498.5,
+          "x": 72
+        },
+        "index": 45,
+        "enabled": true,
+        "type": "StaticText",
+        "parentIndex": 40,
+        "ref": "e46"
+      },
+      {
+        "hittable": true,
+        "label": "Add category",
+        "depth": 4,
+        "rect": {
+          "width": 166.5,
+          "height": 48,
+          "y": 794,
+          "x": 227.5
+        },
+        "index": 46,
+        "enabled": true,
+        "type": "Button",
+        "parentIndex": 0,
+        "ref": "e47"
+      }
+    ],
+    "truncated": false,
+    "appName": "app.farees.youshiki",
+    "appBundleId": "app.farees.youshiki",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 47,
+      "totalNodeCount": 47,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 318.0919885635376,
+        "presentationMs": 0.4379749298095703
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 238,
+        "p50Ms": 501,
+        "p95Ms": 1178,
+        "maxMs": 2712,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 238
+        }
+      }
+    },
+    "refsGeneration": 107646
+  }
+}

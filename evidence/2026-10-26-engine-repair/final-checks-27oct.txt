@@ -1,0 +1,35 @@
+Final checks, 27 Oct 2026 11:33-11:36
+Device: iPhone 11 (iPhone12,1), UDID 00008030-001524113E51402E
+
+Build
+  xcodebuild -project Youshiki.xcodeproj -scheme Youshiki -configuration Debug
+  -destination 'id=00008030-001524113E51402E' -derivedDataPath build/dd
+  -allowProvisioningUpdates build
+  Result: BUILD SUCCEEDED
+  Swift compiler warnings: 0 (25 ld notes come from the prebuilt runtime archive)
+
+Checks
+  node skills/ios-house-ui/scripts/ui-lint.mjs Youshiki          -> exit 0
+  scripts/check-storage.sh                                       -> PASS storage: policy, json file, backup, schema guard, library sort, replace, stale owner, failed write
+  PreferencesBehaviorCheck                                        -> PASS: 131 keys, 144 registered values
+  ReaderBehaviorCheck                                             -> 128 checks passed
+  ChapterActionsCheck                                             -> all checks passed
+
+Settings fix this session
+  The screen-parity pass removed the classic-start toggle and the check still named it: the two expects are deleted.
+  The downloads source limit had drifted to 1...5; Mihon 0.21.2 and the check use 1...10.
+  YKSettingsCatalog "Concurrent downloads" and YKSettingValidation.parallelSources are 1...10 again.
+
+Device
+  gate-build-27oct.png          More tab after the install, Download queue badge 1 failed
+  queue-after-gate-build.png    564 downloaded, 15 waiting
+  retry-failed-27oct.png        566 downloaded, Downloading 1 of 13, 3.1 pages/s
+  download-from-63-queued.png   DEAD Tube from chapter 63: 47 chapters queued
+  download-queue-dead-tube3.png Downloading 1 of 47
+  queue-resumed.png             Resume -> Downloading 1 of 18
+  failed-records-cleared.png    three stale failed records removed
+  tokyo-select-all.png          Tokyo Ghoul:re 181 selected, download hidden, delete shown
+
+Owner data
+  No reset. The More tab kept Incognito on and Downloaded only off. The library and the 566
+  downloaded chapters are unchanged.

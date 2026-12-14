@@ -1,0 +1,11 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 7 visible nodes
+@e1 [application] "Tachimanga"
+@e2 [collection] "Select"
+  [content below collection hidden]
+@e3 [cell] "Select"
+@e4 [cell] "Category Update"
+@e5 [cell] "Global Update"
+@e6 [cell] "Updates Summary"
+@e7 [cell] "Open random entry"

@@ -1,0 +1,277 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "height": 896,
+          "x": 0,
+          "width": 414,
+          "y": 0
+        },
+        "index": 0,
+        "label": "Safari",
+        "ref": "e1"
+      },
+      {
+        "type": "Other",
+        "label": "Toolbar",
+        "rect": {
+          "height": 896,
+          "x": 0,
+          "width": 414,
+          "y": 0
+        },
+        "depth": 1,
+        "parentIndex": 0,
+        "hittable": true,
+        "enabled": true,
+        "index": 1,
+        "ref": "e2"
+      },
+      {
+        "type": "Other",
+        "label": "Close",
+        "rect": {
+          "height": 54,
+          "x": 0,
+          "width": 414,
+          "y": 48
+        },
+        "depth": 4,
+        "parentIndex": 1,
+        "hittable": true,
+        "enabled": true,
+        "identifier": "TopBrowserBar",
+        "index": 2,
+        "ref": "e3"
+      },
+      {
+        "type": "Button",
+        "label": "Close",
+        "rect": {
+          "height": 44,
+          "x": 16,
+          "width": 44,
+          "y": 48
+        },
+        "depth": 5,
+        "parentIndex": 2,
+        "hittable": true,
+        "enabled": true,
+        "identifier": "Close",
+        "index": 3,
+        "ref": "e4"
+      },
+      {
+        "type": "Button",
+        "label": "Address",
+        "rect": {
+          "height": 44,
+          "x": 26,
+          "width": 362,
+          "y": 48
+        },
+        "depth": 5,
+        "value": "‎tachimanga.app",
+        "hittable": true,
+        "parentIndex": 2,
+        "enabled": true,
+        "identifier": "URL",
+        "index": 4,
+        "ref": "e5"
+      },
+      {
+        "type": "Button",
+        "label": "Format Options",
+        "rect": {
+          "height": 44,
+          "x": 354,
+          "width": 44,
+          "y": 48
+        },
+        "depth": 6,
+        "parentIndex": 4,
+        "hittable": true,
+        "enabled": true,
+        "identifier": "PageFormatMenuButton",
+        "index": 5,
+        "ref": "e6"
+      },
+      {
+        "depth": 4,
+        "index": 6,
+        "identifier": "BottomBrowserToolbar",
+        "type": "Toolbar",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "label": "Toolbar",
+        "rect": {
+          "height": 48,
+          "y": 820,
+          "width": 400,
+          "x": 7
+        },
+        "ref": "e7"
+      },
+      {
+        "depth": 7,
+        "index": 7,
+        "identifier": "BackButton",
+        "type": "Button",
+        "enabled": false,
+        "hittable": false,
+        "parentIndex": 6,
+        "label": "Back",
+        "rect": {
+          "height": 38,
+          "y": 825,
+          "width": 38,
+          "x": 32
+        },
+        "ref": "e8"
+      },
+      {
+        "depth": 5,
+        "index": 8,
+        "hittable": true,
+        "type": "Other",
+        "enabled": true,
+        "parentIndex": 6,
+        "label": "Share",
+        "rect": {
+          "height": 48,
+          "y": 820,
+          "width": 158.99999999999997,
+          "x": 228.00000000000003
+        },
+        "ref": "e9"
+      },
+      {
+        "depth": 8,
+        "index": 9,
+        "identifier": "ShareButton",
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 8,
+        "label": "Share",
+        "rect": {
+          "height": 38,
+          "y": 825,
+          "width": 40.49999999999997,
+          "x": 233.00000000000003
+        },
+        "ref": "e10"
+      },
+      {
+        "depth": 6,
+        "index": 10,
+        "hittable": true,
+        "type": "Other",
+        "enabled": true,
+        "parentIndex": 8,
+        "label": "Stop",
+        "rect": {
+          "height": 48,
+          "y": 820,
+          "width": 48.5,
+          "x": 282.5
+        },
+        "ref": "e11"
+      },
+      {
+        "depth": 8,
+        "index": 11,
+        "identifier": "ReloadButton",
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 10,
+        "label": "Stop",
+        "rect": {
+          "height": 38,
+          "y": 825,
+          "width": 38.5,
+          "x": 287.5
+        },
+        "ref": "e12"
+      },
+      {
+        "depth": 6,
+        "index": 12,
+        "hittable": true,
+        "type": "Other",
+        "enabled": true,
+        "parentIndex": 8,
+        "label": "Open in Safari",
+        "rect": {
+          "height": 48,
+          "y": 820,
+          "width": 52,
+          "x": 335
+        },
+        "ref": "e13"
+      },
+      {
+        "depth": 8,
+        "index": 13,
+        "identifier": "OpenInSafariButton",
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "label": "Open in Safari",
+        "rect": {
+          "height": 38,
+          "y": 825,
+          "width": 42,
+          "x": 340
+        },
+        "ref": "e14"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 14,
+      "totalNodeCount": 14,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 424.00503158569336,
+        "presentationMs": 0.22804737091064453
+      }
+    },
+    "warnings": [
+      "This snapshot shows a system web sign-in sheet presented over the app (hosted out of the app process), not app content. Its controls are real and interactive; complete or dismiss the sheet to return to app content."
+    ],
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 204,
+        "p50Ms": 423,
+        "p95Ms": 514,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 204
+        }
+      }
+    },
+    "refsGeneration": 626462
+  }
+}

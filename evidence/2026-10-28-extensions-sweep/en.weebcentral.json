@@ -1,0 +1,362 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.en.weebcentral/106025/extension.apk",
+    "sha256": "04331a9b4bb878325dfca1079757c9152cdf66916f7859d0dddf41cf26553d30",
+    "bytes": 65731,
+    "package": "eu.kanade.tachiyomi.extension.en.weebcentral",
+    "versionName": "1.6.25",
+    "versionCode": 106025,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "1",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "04331a9b4bb878325dfca1079757c9152cdf66916f7859d0dddf41cf26553d30"
+  },
+  "conversion": {
+    "dexClasses": 34,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=171 patchedSites=2 patchedClasses=2 ctorsAdded=2",
+    "jarSha256": "4fa78da4d05ab820141ec745e25d1474ef4b2d115e009cf4e783b8b7281fe05e",
+    "jarBytes": 76119
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "Weeb Central",
+      "lang": "en",
+      "id": 2131019126180322627,
+      "baseUrl": "https://weebcentral.com"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 32,
+    "hasNextPage": true,
+    "first": [
+      "Blue Exorcist | /series/01J76XY7EBJ4EG5QDZJYFTF8K8/Ao-No-Exorcist",
+      "Kimi no Iru Machi | /series/01J76XY7F049Y3WQ1WM57D8VGD/Kimi-No-Iru-Machi",
+      "Air Gear | /series/01J76XY7FSTE8N9SAT8HCPYCRY/Air-Gear",
+      "Fullmetal Alchemist | /series/01J76XY7G0WYV1216AF67J3382/Fullmetal-Alchemist",
+      "Kekkaishi | /series/01J76XY7G7N9TR5F8P69N0EXKM/Kekkaishi",
+      "S.A - Special A | /series/01J76XY7GPFP1NDVWTMM4Y4HJN/Special-A",
+      "AIKI | /series/01J76XY7H17TT8B41K3AHH71YG/A-I-K-I",
+      "Snow White with the Red Hair | /series/01J76XY7H24WZD4D1FRYJG1BE6/Akagami-No-Shirayukihime",
+      "Denpa Kyoushi | /series/01J76XY7H9MC0W61WDR5CTYF3M/Denpa-Kyoushi",
+      "Faster Than a Kiss | /series/01J76XY7HCZBTKFJYN9CNGVZD7/Faster-Than-A-Kiss"
+    ]
+  },
+  "details": {
+    "title": "Blue Exorcist",
+    "url": "/series/01J76XY7EBJ4EG5QDZJYFTF8K8/Ao-No-Exorcist",
+    "author": "KATOU Kazue",
+    "artist": "",
+    "status": 1,
+    "genres": "Action, Adventure, Comedy, Drama, Fantasy, Romance, Shounen, Supernatural, Manga",
+    "description": "Raised by Father Fujimoto, a famous exorcist, Rin Okumura never knew his real father. One day a fateful argument with Father Fujimoto forces Rin to face a terrible truth—the blood of the demon lord Satan runs in Rin's veins! Rin swears to defeat Satan, but doing that means entering the mysterious True Cross Academy and becoming an exorcist himself. Can Rin fight demons and keep his infernal bloodline a secret? It won't be easy, especially when drawing his father's sword releases the demonic power within him!\n\nRelated Series(s):\n- [Salaryman Futsumashi Okumura Yukio no Aishuu](https://weebcentral.com/series/01J76XY9QBQ6D2Z30BFHZR0BT7) (Side Story)\n- [Blue Exorcist (Color)](https://weebcentral.com/series/01KEYBQQTS8PVRM1EXZ8PHZYAT) (Alternate Story)\n\nAssociated Name(s):\n- Ao no Exorcist\n- Ao no Futsumashi\n\nTracker(s):\n- [Official Source](https://www.viz.com/shonenjump/chapters/blue-exorcist)\n- [AniList](https://anilist.co/manga/43492)\n- [MangaUpdates](https://www.mangaupdates.com/series/210wthv)"
+  },
+  "chapters": {
+    "count": 176,
+    "first": [
+      {
+        "name": "Chapter 170",
+        "url": "/chapters/01M3W13QVEPQWTCJGRXBP9T47C",
+        "number": -1.0,
+        "dateUpload": 1790868316015
+      },
+      {
+        "name": "Chapter 169",
+        "url": "/chapters/01M1KX3K9REENM12DB1QPPB1QG",
+        "number": -1.0,
+        "dateUpload": 1788448197944
+      },
+      {
+        "name": "Chapter 168",
+        "url": "/chapters/01KZ4300R0E2Z0JB3CHQ49X1J6",
+        "number": -1.0,
+        "dateUpload": 1785770017536
+      },
+      {
+        "name": "Chapter 167",
+        "url": "/chapters/01KWHP7154677MDM6CA4S9FS7D",
+        "number": -1.0,
+        "dateUpload": 1783005152420
+      },
+      {
+        "name": "Chapter 166",
+        "url": "/chapters/01KGJ0W9DDJPE6W1H22GT0XTQY",
+        "number": -1.0,
+        "dateUpload": 1770131432877
+      },
+      {
+        "name": "Chapter 165",
+        "url": "/chapters/01KEHSBFN9FH71PMPRVTWRVAZ5",
+        "number": -1.0,
+        "dateUpload": 1767976058538
+      },
+      {
+        "name": "Chapter 164",
+        "url": "/chapters/01KBJDPBQGDNBFB26C9JZYHR7H",
+        "number": -1.0,
+        "dateUpload": 1764776161008
+      },
+      {
+        "name": "Chapter 163",
+        "url": "/chapters/01K954ZP9S6BKBSZZTZRN4C0H0",
+        "number": -1.0,
+        "dateUpload": 1762183338297
+      },
+      {
+        "name": "Chapter 162",
+        "url": "/chapters/01K6JRM2H6A5KTS2BV6CR5SPDY",
+        "number": -1.0,
+        "dateUpload": 1759418911270
+      },
+      {
+        "name": "Chapter 161",
+        "url": "/chapters/01K4828Z2XBJAM3ZKN989S57HD",
+        "number": -1.0,
+        "dateUpload": 1756912450653
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Chapter 170",
+    "count": 38,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-001.png"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-002.png"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-003.png"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-004.png"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-005.png"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-006.png"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-007.png"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-008.png"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-009.png"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-010.png"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-011.png"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-012.png"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-013.png"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-014.png"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-015.png"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-016.png"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-017.png"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-018.png"
+      },
+      {
+        "index": 18,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-019.png"
+      },
+      {
+        "index": 19,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-020.png"
+      },
+      {
+        "index": 20,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-021.png"
+      },
+      {
+        "index": 21,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-022.png"
+      },
+      {
+        "index": 22,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-023.png"
+      },
+      {
+        "index": 23,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-024.png"
+      },
+      {
+        "index": 24,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-025.png"
+      },
+      {
+        "index": 25,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-026.png"
+      },
+      {
+        "index": 26,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-027.png"
+      },
+      {
+        "index": 27,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-028.png"
+      },
+      {
+        "index": 28,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-029.png"
+      },
+      {
+        "index": 29,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-030.png"
+      },
+      {
+        "index": 30,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-031.png"
+      },
+      {
+        "index": 31,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-032.png"
+      },
+      {
+        "index": 32,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-033.png"
+      },
+      {
+        "index": 33,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-034.png"
+      },
+      {
+        "index": 34,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-035.png"
+      },
+      {
+        "index": 35,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-036.png"
+      },
+      {
+        "index": 36,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-037.png"
+      },
+      {
+        "index": 37,
+        "url": "",
+        "imageUrl": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-038.png"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://scans-hot.planeptune.us/manga/Ao-No-Exorcist/0170-001.png",
+    "bytes": 101241,
+    "sha256": "f6753eb271134faf4c06504d2c27bfd5a83cc9a5a8931022f46cae92ed7c3085",
+    "path": "/tmp/extwork2/en.weebcentral/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://weebcentral.com/",
+      "Accept: image/avif,image/webp,*/*",
+      "Host: scans-hot.planeptune.us",
+      "Cache-Control: max-age=600",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 07:14:09 GMT",
+      "content-type: image/png",
+      "content-length: 101241",
+      "server: cloudflare",
+      "last-modified: Thu, 01 Oct 2026 15:25:15 GMT",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "etag: \"6abe7b5b-18b79\"",
+      "expires: Thu, 31 Dec 2037 23:55:55 GMT",
+      "cache-control: max-age=315360000",
+      "accept-ranges: bytes",
+      "cf-cache-status: HIT",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Ly%2B%2BG%2BT8cKxNX2JAtneXVyWUd2FHERwex07sMHY%2F66qse8fpSZ7VTtvWSakoHucHn0M6rQHQ1lv6OCEQDkh8vu4J6x1zFpCfn4wP%2BJBoyJThOlARhEmjZo8MysoOYDPBGfEwP2gQhihd55XTFT0QpMEHa6vMTA%3D%3D\"}]}",
+      "cf-ray: a518245b7bfeea43-FCO",
+      "alt-svc: h3=\":443\"; ma=86400"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 8304
+}

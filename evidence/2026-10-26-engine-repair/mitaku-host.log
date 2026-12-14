@@ -1,0 +1,33 @@
+Note: /Users/farees/dev/indie/youshiki/engine/src/main/java/app/youshiki/Engine.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+[compat] apk=/tmp/ext/mitaku-1.6.4.apk
+[compat] apkSha256=d9ea22bc1a9d413afcfbcb2d9acc259a3b9a008156192676a19da0fef37b602d bytes=86835
+[compat] package=eu.kanade.tachiyomi.extension.all.mitaku version=1.6.4 code=106004 minSdk=26 targetSdk=37 factory=keiyoushi.source.Generated extensionLib={4:1070386381} contentWarning=2
+[compat] signature verified schemes=[v2] signerSha256=9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2
+[compat] apkSha256After=d9ea22bc1a9d413afcfbcb2d9acc259a3b9a008156192676a19da0fef37b602d
+[compat] dexClasses=19 dex2jar=/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work-mitaku/dex2jar.jar extensionJar=/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work-mitaku/extension.jar jarSha256=ecae2cbb890d2f852eec7d2ec5c6127694be379b4e3649e1c677955b2d460b3b
+[compat] repair dexSites=70 patchedSites=2 patchedClasses=1 ctorsAdded=2
+[compat] FAILED: java.lang.VerifyError: Bad <init> method call
+Exception Details:
+  Location:
+    keiyoushi/source/Generated.<init>()V @1: invokespecial
+  Reason:
+    Type 'h' is not assignable to 'keiyoushi/source/Generated'
+  Bytecode:
+    0000000: 2ab7 0019 b1                           
+
+java.lang.VerifyError: Bad <init> method call
+Exception Details:
+  Location:
+    keiyoushi/source/Generated.<init>()V @1: invokespecial
+  Reason:
+    Type 'h' is not assignable to 'keiyoushi/source/Generated'
+  Bytecode:
+    0000000: 2ab7 0019 b1                           
+
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:561)
+	at dev.youshiki.compat.CompatHarness.runFixture(CompatHarness.java:320)
+	at dev.youshiki.compat.CompatHarness.run(CompatHarness.java:125)
+	at dev.youshiki.compat.CompatHarness.main(CompatHarness.java:96)
+[compat] report=/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work-mitaku/report.json

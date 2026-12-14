@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>day</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ dni</string>
+			<key>many</key>
+			<string>%2$@ dní</string>
+			<key>one</key>
+			<string>1 deň</string>
+			<key>other</key>
+			<string>%2$@ dní</string>
+		</dict>
+	</dict>
+	<key>download_amount</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Next chapter</string>
+			<key>other</key>
+			<string>Next %2$@ chapters</string>
+		</dict>
+	</dict>
+	<key>download_queue_summary</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ zostávajúce</string>
+			<key>many</key>
+			<string>%2$@ zostávajúcich</string>
+			<key>one</key>
+			<string>%2$@ zostáva</string>
+			<key>other</key>
+			<string>%2$@ zostávajúcich</string>
+		</dict>
+	</dict>
+	<key>lock_after_mins</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Po %2$@ minútach</string>
+			<key>many</key>
+			<string>Po %2$@ minútach</string>
+			<key>one</key>
+			<string>Po %2$@ minute</string>
+			<key>other</key>
+			<string>Po %2$@ minútach</string>
+		</dict>
+	</dict>
+	<key>manga_num_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ kapitoly</string>
+			<key>many</key>
+			<string>%2$@ kapitol</string>
+			<key>one</key>
+			<string>%2$@ kapitola</string>
+			<key>other</key>
+			<string>%2$@ kapitol</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.copyTitle</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Copy %2$@ entry?</string>
+			<key>other</key>
+			<string>Copy %2$@ entries?</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.migrateTitle</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Migrate %2$@ entry?</string>
+			<key>other</key>
+			<string>Migrate %2$@ entries?</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.skipText</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>An entry was skipped</string>
+			<key>other</key>
+			<string>%2$@ entries were skipped</string>
+		</dict>
+	</dict>
+	<key>missing_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Missing %2$@ chapter</string>
+			<key>other</key>
+			<string>Missing %2$@ chapters</string>
+		</dict>
+	</dict>
+	<key>missing_chapters_warning</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Preskočenie %2$@ kapitol, buď zdroj chýba, alebo bol odfiltrovaný</string>
+			<key>many</key>
+			<string>Zložky %2$@ kapitoly, buď zdroj chýba, alebo boli filtrované</string>
+			<key>one</key>
+			<string>Preskočenie %2$@ kapitoly, buď zdroj chýba, alebo bol odfiltrovaný</string>
+			<key>other</key>
+			<string>Zložky %2$@ kapitoly, buď zdroj chýba, alebo boli filtrované</string>
+		</dict>
+	</dict>
+	<key>next_unread_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Ďalšie %2$@ neprečítané kapitoly</string>
+			<key>many</key>
+			<string>Ďalších %2$@ neprečítaných kapitol</string>
+			<key>one</key>
+			<string>Ďalšia neprečítaná kapitola</string>
+			<key>other</key>
+			<string>Ďalších %2$@ neprečítaných kapitol</string>
+		</dict>
+	</dict>
+	<key>notification_chapters_generic</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ nové kapitoly</string>
+			<key>many</key>
+			<string>%2$@ nových kapitol</string>
+			<key>one</key>
+			<string>%2$@ nová kapitola</string>
+			<key>other</key>
+			<string>%2$@ nových kapitol</string>
+		</dict>
+	</dict>
+	<key>notification_chapters_multiple_and_more</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Kapitoly %2$@ a %3$@ ďalšie</string>
+			<key>many</key>
+			<string>Kapitoly %2$@ a %3$@ ďalších</string>
+			<key>one</key>
+			<string>Kapitoly %2$@ a 1 ďalšia</string>
+			<key>other</key>
+			<string>Kapitoly %2$@ a %3$@ ďalších</string>
+		</dict>
+	</dict>
+	<key>notification_new_chapters_summary</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Pre %2$@ tituly</string>
+			<key>many</key>
+			<string>Pre %2$@ titulov</string>
+			<key>one</key>
+			<string>Pre %2$@ titul</string>
+			<key>other</key>
+			<string>Pre %2$@ titulov</string>
+		</dict>
+	</dict>
+	<key>notification_update_error</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%2$@ update failed</string>
+			<key>other</key>
+			<string>%2$@ updates failed</string>
+		</dict>
+	</dict>
+	<key>num_categories</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ kategórie</string>
+			<key>many</key>
+			<string>%2$@ kegórií</string>
+			<key>one</key>
+			<string>%2$@ kategória</string>
+			<key>other</key>
+			<string>%2$@ kegórií</string>
+		</dict>
+	</dict>
+	<key>num_repos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%2$@ store</string>
+			<key>other</key>
+			<string>%2$@ stores</string>
+		</dict>
+	</dict>
+	<key>num_trackers</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ sledovače</string>
+			<key>many</key>
+			<string>%2$@ sledovačov</string>
+			<key>one</key>
+			<string>%2$@ sledovač</string>
+			<key>other</key>
+			<string>%2$@ sledovačov</string>
+		</dict>
+	</dict>
+	<key>pref_pages</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ strany</string>
+			<key>many</key>
+			<string>%2$@ strán</string>
+			<key>one</key>
+			<string>1 strana</string>
+			<key>other</key>
+			<string>%2$@ strán</string>
+		</dict>
+	</dict>
+	<key>relative_time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Pred %2$@ dňami</string>
+			<key>many</key>
+			<string>Pred %2$@ dňami</string>
+			<key>one</key>
+			<string>Včera</string>
+			<key>other</key>
+			<string>Pred %2$@ dňami</string>
+		</dict>
+	</dict>
+	<key>restore_completed_message</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Dokončené za %2$@ s %3$@ chybami</string>
+			<key>many</key>
+			<string>Dokončené za %2$@ s %3$@ chybami</string>
+			<key>one</key>
+			<string>Dokončené za %2$@ s %3$@ chybou</string>
+			<key>other</key>
+			<string>Dokončené za %2$@ s %3$@ chybami</string>
+		</dict>
+	</dict>
+	<key>upcoming_relative_time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>O %2$@ dni</string>
+			<key>many</key>
+			<string>O %2$@ dní</string>
+			<key>one</key>
+			<string>Zajtra</string>
+			<key>other</key>
+			<string>O %2$@ dní</string>
+		</dict>
+	</dict>
+	<key>update_check_notification_ext_updates</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ dostupných aktualizácii rozšírenia</string>
+			<key>many</key>
+			<string>%2$@ dostupné aktualizácie rozšírenia</string>
+			<key>one</key>
+			<string>Dostupná aktualizácia rozšírenia</string>
+			<key>other</key>
+			<string>%2$@ dostupné aktualizácie rozšírenia</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

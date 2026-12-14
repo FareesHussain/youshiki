@@ -1,0 +1,188 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.coomer/106001/install-8349117279191821188/extension.apk",
+    "sha256": "7f3ce04d73c1324268d6ea81411d76202fdf35f36f87c30986e7a71523f35317",
+    "bytes": 45515,
+    "package": "eu.kanade.tachiyomi.extension.all.coomer",
+    "versionName": "1.6.1",
+    "versionCode": 106001,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "7f3ce04d73c1324268d6ea81411d76202fdf35f36f87c30986e7a71523f35317"
+  },
+  "conversion": {
+    "dexClasses": 48,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=162 patchedSites=17 patchedClasses=14 ctorsAdded=17",
+    "jarSha256": "9f29ac4e91a3ada60c30f5b71aa24b24cc3c9241b39b086243b5e762c5266656",
+    "jarBytes": 64268
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "Coomer",
+      "lang": "all",
+      "id": 8715899195746116471,
+      "baseUrl": "https://coomer.st"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 50,
+    "hasNextPage": true,
+    "first": [
+      "hannahowo | /onlyfans/user/hannahowo",
+      "imsadspice | /onlyfans/user/imsadspice",
+      "sierralisabeth | /onlyfans/user/sierralisabeth",
+      "me1adinha | /onlyfans/user/me1adinha",
+      "anaimiya | /onlyfans/user/anaimiya",
+      "lopesariana | /onlyfans/user/lopesariana",
+      "emma_ruby | /onlyfans/user/emma_ruby",
+      "arilove272 | /onlyfans/user/arilove272",
+      "mayvisalycevip | /onlyfans/user/mayvisalycevip",
+      "jamelizzzz | /onlyfans/user/jamelizzzz"
+    ]
+  },
+  "details": {
+    "title": "hannahowo",
+    "url": "/onlyfans/user/hannahowo",
+    "author": "OnlyFans",
+    "artist": "",
+    "status": 0,
+    "genres": "",
+    "description": "You can change how many posts to load in the extension preferences."
+  },
+  "chapters": {
+    "count": 49,
+    "first": [
+      {
+        "name": "bought some new lingerie just for youuu... :3",
+        "url": "/onlyfans/user/hannahowo/post/1912674014",
+        "number": -2.0,
+        "dateUpload": 1755662649000
+      },
+      {
+        "name": ":p",
+        "url": "/onlyfans/user/hannahowo/post/1738356081",
+        "number": -2.0,
+        "dateUpload": 1748194430000
+      },
+      {
+        "name": "need a place to rest your head...? (つゝω・)つ (* )( *)",
+        "url": "/onlyfans/user/hannahowo/post/1665208547",
+        "number": -2.0,
+        "dateUpload": 1745197337000
+      },
+      {
+        "name": "i know you wanna kiss me...(⋆ˆ ³ ˆ)♥",
+        "url": "/onlyfans/user/hannahowo/post/1665207350",
+        "number": -2.0,
+        "dateUpload": 1745115666000
+      },
+      {
+        "name": "hey!! my eyes are up here...✧♡(◦’ ⌣ ˉ✿)",
+        "url": "/onlyfans/user/hannahowo/post/1665204287",
+        "number": -2.0,
+        "dateUpload": 1745039227000
+      },
+      {
+        "name": "wanna make you fall in love (｡•ᴗ-)✧",
+        "url": "/onlyfans/user/hannahowo/post/1649570472",
+        "number": -2.0,
+        "dateUpload": 1744495390000
+      },
+      {
+        "name": "bet we'd have really good bed chem...(づ￣ ³￣)づ",
+        "url": "/onlyfans/user/hannahowo/post/1649569394",
+        "number": -2.0,
+        "dateUpload": 1744422005000
+      },
+      {
+        "name": "wanna join me...?",
+        "url": "/onlyfans/user/hannahowo/post/1649566740",
+        "number": -2.0,
+        "dateUpload": 1744352784000
+      },
+      {
+        "name": "just a little peek...(^ω~)",
+        "url": "/onlyfans/user/hannahowo/post/1629801352",
+        "number": -2.0,
+        "dateUpload": 1743810606000
+      },
+      {
+        "name": "been up all night waiting for you...(づ￣ ³￣)づ",
+        "url": "/onlyfans/user/hannahowo/post/1629800618",
+        "number": -2.0,
+        "dateUpload": 1743656347000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "bought some new lingerie just for youuu... :3",
+    "count": 2,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://coomer.st/data/9d/75/9d7537690dbd0f93ae99edc666767e9c0a4711fd9790beec9fb513093f5c026e.jpg?f=2795x4968_8f08934af29d36d0aeb09004c02c3a47.jpg"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://coomer.st/data/df/b7/dfb7a17a37f486af361437d15ae1f4a7a3a4188342b62c4f821b4ea9760c2de7.jpg?f=2795x4968_d4982f9c46b082afefa76450426d9be8.jpg"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://img.coomer.st/thumbnail/data/9d/75/9d7537690dbd0f93ae99edc666767e9c0a4711fd9790beec9fb513093f5c026e.jpg?f=2795x4968_8f08934af29d36d0aeb09004c02c3a47.jpg",
+    "bytes": 21595,
+    "sha256": "c0c27f7fa2f8fda12232d653da1ae56fb47e92dd62424dceda9fa9874fb9a95c",
+    "path": "/tmp/extwork/eu.kanade.tachiyomi.extension.all.coomer/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://coomer.st/",
+      "Origin: https://coomer.st",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "server: ddos-guard",
+      "set-cookie: __ddg8_=iJYiVvGdLhxd08W9; Domain=.coomer.st; Path=/; Expires=Wed, 28-Oct-2026 07:06:32 GMT",
+      "set-cookie: __ddg10_=1793169992; Domain=.coomer.st; Path=/; Expires=Wed, 28-Oct-2026 07:06:32 GMT",
+      "set-cookie: __ddg9_=106.51.211.187; Domain=.coomer.st; Path=/; Expires=Wed, 28-Oct-2026 07:06:32 GMT",
+      "content-security-policy: upgrade-insecure-requests;",
+      "date: Wed, 28 Oct 2026 05:22:06 GMT",
+      "content-type: image/jpeg",
+      "content-length: 21595",
+      "last-modified: Tue, 09 Sep 2025 21:15:27 GMT",
+      "etag: \"68c098ef-545b\"",
+      "accept-ranges: bytes",
+      "age: 5067",
+      "ddg-cache-status: HIT"
+    ],
+    "setCookie": [
+      "__ddg8_=iJYiVvGdLhxd08W9; Domain=.coomer.st; Path=/; Expires=Wed, 28-Oct-2026 07:06:32 GMT",
+      "__ddg10_=1793169992; Domain=.coomer.st; Path=/; Expires=Wed, 28-Oct-2026 07:06:32 GMT",
+      "__ddg9_=106.51.211.187; Domain=.coomer.st; Path=/; Expires=Wed, 28-Oct-2026 07:06:32 GMT"
+    ]
+  },
+  "cookies": [
+    "__ddg8_=iJYiVvGdLhxd08W9; domain=coomer.st; path=/; expiresAt=1793171192000",
+    "__ddg10_=1793169992; domain=coomer.st; path=/; expiresAt=1793171192000",
+    "__ddg9_=106.51.211.187; domain=coomer.st; path=/; expiresAt=1793171192000",
+    "__ddg1_=b0yv054C0gmIj3IPhP1T; domain=coomer.st; path=/; expiresAt=1824705940000"
+  ],
+  "durationMs": 53859
+}

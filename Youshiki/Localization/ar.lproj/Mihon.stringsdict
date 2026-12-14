@@ -1,0 +1,558 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>day</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ أيام</string>
+			<key>many</key>
+			<string>%2$@ يومًا</string>
+			<key>one</key>
+			<string>يوم واحد</string>
+			<key>other</key>
+			<string>%2$@ يوم</string>
+			<key>two</key>
+			<string>يومان</string>
+			<key>zero</key>
+			<string>أقل من يوم</string>
+		</dict>
+	</dict>
+	<key>download_amount</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ فصول تالية</string>
+			<key>many</key>
+			<string>%2$@ فصل تالي</string>
+			<key>one</key>
+			<string>الفصل التالي</string>
+			<key>other</key>
+			<string>%2$@ فصل تالي</string>
+			<key>two</key>
+			<string>%2$@ فصول تالية</string>
+			<key>zero</key>
+			<string>نهاية الفصول</string>
+		</dict>
+	</dict>
+	<key>download_queue_summary</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ عناصر متبقية</string>
+			<key>many</key>
+			<string>%2$@ عنصر متبقي</string>
+			<key>one</key>
+			<string>عنصر واحد متبقي</string>
+			<key>other</key>
+			<string>%2$@ عنصر متبقي</string>
+			<key>two</key>
+			<string>عنصران متبقيان</string>
+			<key>zero</key>
+			<string>لا عناصر متبقية</string>
+		</dict>
+	</dict>
+	<key>lock_after_mins</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>بعد %2$@ دقائق</string>
+			<key>many</key>
+			<string>بعد %2$@ دقيقة</string>
+			<key>one</key>
+			<string>بعد دقيقة</string>
+			<key>other</key>
+			<string>بعد %2$@ دقيقية</string>
+			<key>two</key>
+			<string>بعد دقيقتين</string>
+			<key>zero</key>
+			<string>بعد أقل من دقيقة</string>
+		</dict>
+	</dict>
+	<key>manga_num_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ فصول</string>
+			<key>many</key>
+			<string>%2$@ فصل</string>
+			<key>one</key>
+			<string>فصل واحد</string>
+			<key>other</key>
+			<string>%2$@ فصل</string>
+			<key>two</key>
+			<string>فصلين</string>
+			<key>zero</key>
+			<string>لا فصول</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.copyTitle</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>نسخ %2$@ مداخل؟</string>
+			<key>many</key>
+			<string>نسخ %2$@ مدخل؟</string>
+			<key>one</key>
+			<string>نسخ مدخل؟</string>
+			<key>other</key>
+			<string>نسخ %2$@ مدخل؟</string>
+			<key>two</key>
+			<string>نسخ مدخلان؟</string>
+			<key>zero</key>
+			<string>نسخ %2$@ مدخل؟</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.migrateTitle</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>نقل %2$@ مداخل؟</string>
+			<key>many</key>
+			<string>نقل %2$@ مدخل؟</string>
+			<key>one</key>
+			<string>نقل مدخل؟</string>
+			<key>other</key>
+			<string>نقل %2$@ مدخل؟</string>
+			<key>two</key>
+			<string>نقل مدخلان؟</string>
+			<key>zero</key>
+			<string>نقل %2$@ مدخل؟</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.skipText</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ مدخل ثم تجاوزه</string>
+			<key>many</key>
+			<string>%2$@ مدخل ثم تجاوزه</string>
+			<key>one</key>
+			<string>مدخل ثم تجاوزه</string>
+			<key>other</key>
+			<string>%2$@ مدخل ثم تجاوزه</string>
+			<key>two</key>
+			<string>مدخلان ثم تجاوزه</string>
+			<key>zero</key>
+			<string>لا مدخل ثم تجاوزه</string>
+		</dict>
+	</dict>
+	<key>missing_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ فصول مفقودة</string>
+			<key>many</key>
+			<string>%2$@ فصلًا مفقودًا</string>
+			<key>one</key>
+			<string>فصل واحد مفقود</string>
+			<key>other</key>
+			<string>%2$@ فصل مفقود</string>
+			<key>two</key>
+			<string>فصلان مفقودان</string>
+			<key>zero</key>
+			<string>لا يوجد أيُّ فصل مفقود</string>
+		</dict>
+	</dict>
+	<key>missing_chapters_warning</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>تُتخطَّى %2$@ فصول، وذلك إما لأن المصدر مفقود أو لأنهم مصفَّون</string>
+			<key>many</key>
+			<string>يُتخطَّى %2$@ فصلًا، وذلك إما لأن المصدر مفقود أو لأنهم مصفَّون</string>
+			<key>one</key>
+			<string>يُتخطَّى فصل، وذلك إما لأن المصدر مفقود أو لأنه مصفًّى</string>
+			<key>other</key>
+			<string>يُتخطَّى %2$@ فصل، وذلك إما لأن المصدر مفقود أو لأنهم مصفَّون</string>
+			<key>two</key>
+			<string>يُتخطَّى فصلان، وذلك إما لأن المصدر مفقود أو لأنهما مصفَّان</string>
+			<key>zero</key>
+			<string>لا يُتخطَّى أيُّ فصل</string>
+		</dict>
+	</dict>
+	<key>next_unread_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ فصول تالية لم تُقرأ</string>
+			<key>many</key>
+			<string>%2$@ فصلًا تاليًا لم يُقرأ</string>
+			<key>one</key>
+			<string>الفصل غير المقروء التالي</string>
+			<key>other</key>
+			<string>%2$@ فصل تالٍ لم يُقرأ</string>
+			<key>two</key>
+			<string>الفصلان غير المقروءين التاليان</string>
+			<key>zero</key>
+			<string>لا يوجد فصل تالٍ لم يُقرأ</string>
+		</dict>
+	</dict>
+	<key>notification_chapters_generic</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ فصول جديدة</string>
+			<key>many</key>
+			<string>%2$@ فصل جديد</string>
+			<key>one</key>
+			<string>فصل جديد</string>
+			<key>other</key>
+			<string>%2$@ فصل جديد</string>
+			<key>two</key>
+			<string>فصلان جديدان</string>
+			<key>zero</key>
+			<string>لا توجد فصول جديدة</string>
+		</dict>
+	</dict>
+	<key>notification_chapters_multiple_and_more</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>الفصول %2$@ و%3$@ فصول أخرى</string>
+			<key>many</key>
+			<string>الفصول %2$@ و%3$@ فصول أخرى</string>
+			<key>one</key>
+			<string>الفصول %2$@ وفصل آخر</string>
+			<key>other</key>
+			<string>الفصول %2$@ و%3$@ فصول أخرى</string>
+			<key>two</key>
+			<string>الفصول %2$@ و%3$@ فصول أخرى</string>
+			<key>zero</key>
+			<string>الفصول %2$@</string>
+		</dict>
+	</dict>
+	<key>notification_new_chapters_summary</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>ادخالات %2$@ ل</string>
+			<key>many</key>
+			<string>ادخالات %2$@ ل</string>
+			<key>one</key>
+			<string>إدخال واحد</string>
+			<key>other</key>
+			<string>ادخالات %2$@ ل</string>
+			<key>two</key>
+			<string>إدخالين</string>
+			<key>zero</key>
+			<string>لا شيء</string>
+		</dict>
+	</dict>
+	<key>notification_update_error</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>فشل %2$@ تحديثات</string>
+			<key>many</key>
+			<string>فشل %2$@ تحديث</string>
+			<key>one</key>
+			<string>فشل تحديث</string>
+			<key>other</key>
+			<string>فشل %2$@ تحديث</string>
+			<key>two</key>
+			<string>فشل تحديثان</string>
+			<key>zero</key>
+			<string>لم تفشل اي تحديثات</string>
+		</dict>
+	</dict>
+	<key>num_categories</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ فئات</string>
+			<key>many</key>
+			<string>%2$@ فئة</string>
+			<key>one</key>
+			<string>فئة</string>
+			<key>other</key>
+			<string>%2$@ فئة</string>
+			<key>two</key>
+			<string>فئتان</string>
+			<key>zero</key>
+			<string>لا يوجد فئات</string>
+		</dict>
+	</dict>
+	<key>num_repos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ مستودعات</string>
+			<key>many</key>
+			<string>%2$@ مستودعات</string>
+			<key>one</key>
+			<string>مستودع</string>
+			<key>other</key>
+			<string>%2$@ مستودعات</string>
+			<key>two</key>
+			<string>مستودعان</string>
+			<key>zero</key>
+			<string>لا مستودعات</string>
+		</dict>
+	</dict>
+	<key>num_trackers</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>بضعة متتبّعين (%2$@)</string>
+			<key>many</key>
+			<string>عدّة متتبّعين (%2$@)</string>
+			<key>one</key>
+			<string>متتبّع واحد</string>
+			<key>other</key>
+			<string>%2$@ متتبّعاً</string>
+			<key>two</key>
+			<string>متتبعان</string>
+			<key>zero</key>
+			<string>لا متتبّع</string>
+		</dict>
+	</dict>
+	<key>pref_pages</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ صفحات</string>
+			<key>many</key>
+			<string>%2$@ صفحة</string>
+			<key>one</key>
+			<string>صفحة</string>
+			<key>other</key>
+			<string>%2$@ صفحة</string>
+			<key>two</key>
+			<string>صفحتان</string>
+			<key>zero</key>
+			<string>بدون صفحات</string>
+		</dict>
+	</dict>
+	<key>relative_time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>منذ %2$@ أيام</string>
+			<key>many</key>
+			<string>منذ %2$@ يوم</string>
+			<key>one</key>
+			<string>منذ يوم</string>
+			<key>other</key>
+			<string>منذ %2$@ يوم</string>
+			<key>two</key>
+			<string>منذ يومين</string>
+			<key>zero</key>
+			<string>الأمس</string>
+		</dict>
+	</dict>
+	<key>restore_completed_message</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>تمَّ في %2$@ وبه %3$@ أخطاء</string>
+			<key>many</key>
+			<string>تمَّ في %2$@ وبه %3$@ خطأً</string>
+			<key>one</key>
+			<string>تمَّ في %2$@ بخطأ واحد</string>
+			<key>other</key>
+			<string>تمَّ في %2$@ وبه %3$@ خطأ</string>
+			<key>two</key>
+			<string>تمَّ في %2$@ بخطأين</string>
+			<key>zero</key>
+			<string>تمَّ في %2$@ وبدون أخطاء</string>
+		</dict>
+	</dict>
+	<key>upcoming_relative_time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>بعد %2$@ أيام</string>
+			<key>many</key>
+			<string>بعد %2$@ يوم</string>
+			<key>one</key>
+			<string>غداً</string>
+			<key>other</key>
+			<string>بعد %2$@ يوم</string>
+			<key>two</key>
+			<string>بعد غد</string>
+			<key>zero</key>
+			<string>اليوم</string>
+		</dict>
+	</dict>
+	<key>update_check_notification_ext_updates</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>يتوفر تحديث %2$@ إضافات</string>
+			<key>many</key>
+			<string>يتوفر تحديث %2$@ إضافات</string>
+			<key>one</key>
+			<string>يتوفر تحديث لإضافة</string>
+			<key>other</key>
+			<string>يتوفر تحديث %2$@ إضافات</string>
+			<key>two</key>
+			<string>يتوفر تحديث لإضافتان</string>
+			<key>zero</key>
+			<string>لايوجد تحديث للإضافة</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

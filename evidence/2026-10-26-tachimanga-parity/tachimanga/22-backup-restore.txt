@@ -1,0 +1,25 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 16 nodes
+@e1 [application] "Tachimanga"
+@e2 [navigation-bar] "Back"
+@e3 [button] "Back"
+@e4 [button] "Help"
+@e5 [other] "Backup & Restore"
+@e6 [other] "Create Backup
+Can be used to restore current library."
+@e7 [scroll-area] [scrollable]
+@e8 [scroll-area] [scrollable]
+@e9 [button] [same label as parent]
+@e10 [button] "Restore Backup
+Restore library from backup file"
+@e11 [button] "Create Mihon-compatible backup
+Create a backup compatible with Mihon and forks."
+@e12 [button] "Import Mihon backup
+Import library from the backup of Mihon and forks."
+@e13 [text] "Automatic backups"
+@e14 [button] "Backup frequency
+Off"
+@e15 [text] "iCloud"
+@e16 [switch] "Backup to iCloud Drive
+Upload and download backup files from iCloud Drive"

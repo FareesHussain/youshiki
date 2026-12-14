@@ -1,0 +1,43 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.xasiatalbums/106000/install-16915421036419018838/extension.apk",
+    "sha256": "1ef12d5d15fed3d8e42ae5f3f34fbfb8117fc0800661bd63bd16bc771cc8912b",
+    "bytes": 62563,
+    "package": "eu.kanade.tachiyomi.extension.all.xasiatalbums",
+    "versionName": "1.6.0",
+    "versionCode": 106000,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "1ef12d5d15fed3d8e42ae5f3f34fbfb8117fc0800661bd63bd16bc771cc8912b"
+  },
+  "conversion": {
+    "dexClasses": 14,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=59 patchedSites=2 patchedClasses=1 ctorsAdded=2",
+    "jarSha256": "ff2eea0d3203d3b19480cf32dffead6017f2c1fa2dabe23f71ad3bf2abfa9ffb",
+    "jarBytes": 61976
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "XAsiat Albums",
+      "lang": "all",
+      "id": 7187893778775685546,
+      "baseUrl": "https://www.xasiat.com"
+    }
+  ],
+  "error": "eu.kanade.tachiyomi.network.HttpException: HTTP error 404",
+  "durationMs": 1362
+}

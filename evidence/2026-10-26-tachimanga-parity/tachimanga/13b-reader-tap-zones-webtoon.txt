@@ -1,0 +1,27 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 18 nodes
+@e1 [application] "Tachimanga"
+@e2 [navigation-bar] "Back"
+@e3 [button] "Back"
+@e4 [other] "Tap zones"
+@e5 [scroll-area] [scrollable]
+@e6 [other] "Paged"
+@e7 [button] "Paged"
+@e8 [button] "Webtoon"
+@e9 [other] "Disabled
+Disabled"
+@e10 [scroll-area] [scrollable]
+@e11 [button] "Disabled
+Disabled" [selected]
+@e12 [button] "L Shaped
+L Shaped"
+@e13 [button] "Right And Left
+Right And Left"
+@e14 [button] "Edge
+Edge"
+@e15 [button] "Kindle-ish
+Kindle-ish"
+@e16 [switch] "Animate page transitions" [disabled]
+@e17 [switch] "Invert tap zones" [disabled]
+@e18 [switch] "Show tap zones when starting reading." [disabled]

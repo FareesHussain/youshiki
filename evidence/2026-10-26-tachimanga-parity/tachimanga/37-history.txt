@@ -1,0 +1,28 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 21 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Tab Bar"
+@e3 [other] "Incognito mode"
+@e4 [navigation-bar] "Incognito mode"
+@e5 [button] "Incognito mode"
+@e6 [button] "Search"
+@e7 [button] "Remove"
+@e8 [other] "History"
+@e9 [button] "Sync Settings"
+@e10 [other] "Byoru - Nami - Mitaku
+Page 4
+Today"
+@e11 [scroll-area] [scrollable]
+@e12 [button]
+@e13 [other] "Byoru - Cinderella Crystal Wave (NIKKE) - Mitaku
+Page 3
+Today"
+@e14 [button]
+@e15 [tab-bar] "Tab Bar"
+@e16 [other] "Library"
+@e17 [button] "Library"
+@e18 [button] "Updates"
+@e19 [button] "Browse"
+@e20 [button] "History" [selected]
+@e21 [button] "More"

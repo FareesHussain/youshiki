@@ -1,0 +1,80 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/all.mitaku.apk",
+    "sha256": "ed195b35ce9548d5f240be8f8805b1f150e60ab272a6604f2899f076a7971633",
+    "bytes": 85850,
+    "package": "eu.kanade.tachiyomi.extension.all.mitaku",
+    "versionName": "1.4.4",
+    "versionCode": 4,
+    "minSdk": 21,
+    "targetSdk": 34,
+    "factory": ".Mitaku",
+    "extensionLib": null,
+    "contentWarning": null,
+    "signatureSchemes": [
+      "v1",
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "ed195b35ce9548d5f240be8f8805b1f150e60ab272a6604f2899f076a7971633"
+  },
+  "conversion": {
+    "dexClasses": 14,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=37 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "cda2816b07a66f8f6818d2a71bc5d96f5358892ac28a445fdf7aeb8d0083fe91",
+    "jarBytes": 81643
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.mitaku.Mitaku",
+      "name": "Mitaku",
+      "lang": "all",
+      "id": 7541045796029140694,
+      "baseUrl": "https://mitaku.net"
+    }
+  ],
+  "search": {
+    "query": "elf",
+    "count": 9,
+    "hasNextPage": true,
+    "first": [
+      "Luna Aoki – Elf (Video) | /sexy-set/luna-aoki-elf/",
+      "Nina Nishimura – Elfuda (Video) | /ero-cosplay/nina-nishimura-elfuda/",
+      "Neppu ネップ – Lincia (Elf Mura) | /ero-cosplay/neppu-lincia-elf-mura/",
+      "Yuriko Tiger – Elfuda | /ero-cosplay/yuriko-tiger-elfuda/",
+      "Hidori Rose – Belfast (Azur Lane) | /ero-cosplay/hidori-rose-belfast-azur-lane/",
+      "Umeko J – Lincia (Elf Mura) | /ero-cosplay/umeko-j-lincia-elf-mura/",
+      "Andrasta – Blood Elf (WoW) | /ero-cosplay/andrasta-blood-elf-wow/",
+      "Arty Huang – Tsundere Elf Lingerie | /ero-cosplay/arty-huang-tsundere-elf-lingerie/",
+      "Yuriko Tiger – Bondage Elf | /sexy-set/yuriko-tiger-bondage-elf/"
+    ]
+  },
+  "details": {
+    "title": "Luna Aoki – Elf (Video)",
+    "url": "/sexy-set/luna-aoki-elf/",
+    "author": "",
+    "artist": "",
+    "status": 2,
+    "genres": "Nude, Online Video, Sexy Set, Luna Aoki",
+    "description": ""
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "This post is video-only, watch it in WebView",
+        "url": "/sexy-set/luna-aoki-elf/",
+        "number": 1.0,
+        "dateUpload": 0
+      }
+    ]
+  },
+  "error": "java.lang.IllegalStateException: no chapter returned pages: java.lang.Exception: Page list not found",
+  "durationMs": 2582
+}

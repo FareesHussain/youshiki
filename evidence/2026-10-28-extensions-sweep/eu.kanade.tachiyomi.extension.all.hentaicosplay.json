@@ -1,0 +1,355 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.hentaicosplay/106000/install-4776111256520727138/extension.apk",
+    "sha256": "38cb8c087f5011f610f4daafa8907f81ae64c0f973528215c9a2488c71fcd65f",
+    "bytes": 39551,
+    "package": "eu.kanade.tachiyomi.extension.all.hentaicosplay",
+    "versionName": "1.6.0",
+    "versionCode": 106000,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "38cb8c087f5011f610f4daafa8907f81ae64c0f973528215c9a2488c71fcd65f"
+  },
+  "conversion": {
+    "dexClasses": 23,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=82 patchedSites=1 patchedClasses=1 ctorsAdded=1",
+    "jarSha256": "4c3f173a606f1e47d9167f40b4474f67171d63e626f6fff55add0df7bd4ad8ec",
+    "jarBytes": 44011
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "Hentai Cosplay",
+      "lang": "all",
+      "id": 3422463439145930309,
+      "baseUrl": "https://hentai-cosplay-xxx.com"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 12,
+    "hasNextPage": false,
+    "first": [
+      "Korpsekitten - Futaba | /image/korpsekitten-futaba/",
+      "[Patreon] itsukichan 齋齋 いつ (532 photos + 10 videos) | /image/patreon-itsukichan-532-photos-10-videos/",
+      "Coser@KuukoW: クー子 – Yae Miko (38 photos) | /image/coserkuukow-yae-miko-38-photos/",
+      "Coser@ Yuyu - Goddess of Victory, Nikki, Viper (87P) | /image/coser-yuyu-goddess-of-victory-nikki-viper-87p/",
+      "Aqua Birthday Bunny (AI Generated) | /image/aqua-birthday-bunny-ai-generated/",
+      "[Recommendation Beauty]@buckwheat77777 (Added) (30P) | /image/recommendation-beautybuckwheat77777-added-30p/",
+      "KittiLittl - Warhammer 40K Drukhari | /image/kittilittl-warhammer-40k-drukhari/",
+      "Coser@星之迟迟Hoshilily: 鸣潮 尤诺 (115 photos) | /image/coserhoshilily-115-photos/",
+      "网红Coser@柒柒要乖哦 黄昏 321 | /image/coser-321/",
+      "Coser@ Paper Yue Etsu_ko: Azure Archive Kinugawa Kasumi Swimsuit (44 photos) | /image/coser-paper-yue-etsu_ko-azure-archive-kinugawa-kasumi-swimsuit-44-photos/"
+    ]
+  },
+  "details": {
+    "title": "Korpsekitten - Futaba",
+    "url": "/image/korpsekitten-futaba/",
+    "author": "",
+    "artist": "",
+    "status": 2,
+    "genres": "stockings, glasses, hotpants, lingerie, piercing, Makeup, Headphones, crotch tattoo, Persona 5, futaba sakura, large tattoo, very long hair, stockings, glasses, hotpants, lingerie, piercing, Makeup, Headphones, crotch tattoo, Persona 5, futaba sakura, large tattoo, very long hair",
+    "description": ""
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "Gallery",
+        "url": "/story/korpsekitten-futaba/",
+        "number": -1.0,
+        "dateUpload": 1668018600000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Gallery",
+    "count": 47,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/1.jpg"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/2.jpg"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/3.jpg"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/4.jpg"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/5.jpg"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/6.jpg"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/7.jpg"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/8.jpg"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/9.jpg"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/10.jpg"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/11.jpg"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/12.jpg"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/13.jpg"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/14.jpg"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/15.jpg"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/16.jpg"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/17.jpg"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/18.jpg"
+      },
+      {
+        "index": 18,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/19.jpg"
+      },
+      {
+        "index": 19,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/20.jpg"
+      },
+      {
+        "index": 20,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/21.jpg"
+      },
+      {
+        "index": 21,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/22.jpg"
+      },
+      {
+        "index": 22,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/23.jpg"
+      },
+      {
+        "index": 23,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/24.jpg"
+      },
+      {
+        "index": 24,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/25.jpg"
+      },
+      {
+        "index": 25,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/26.jpg"
+      },
+      {
+        "index": 26,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/27.jpg"
+      },
+      {
+        "index": 27,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/28.jpg"
+      },
+      {
+        "index": 28,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/29.jpg"
+      },
+      {
+        "index": 29,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/30.jpg"
+      },
+      {
+        "index": 30,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/31.jpg"
+      },
+      {
+        "index": 31,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/32.jpg"
+      },
+      {
+        "index": 32,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/33.jpg"
+      },
+      {
+        "index": 33,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/34.jpg"
+      },
+      {
+        "index": 34,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/35.jpg"
+      },
+      {
+        "index": 35,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/36.jpg"
+      },
+      {
+        "index": 36,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/37.jpg"
+      },
+      {
+        "index": 37,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/38.jpg"
+      },
+      {
+        "index": 38,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/39.jpg"
+      },
+      {
+        "index": 39,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/40.jpg"
+      },
+      {
+        "index": 40,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/41.jpg"
+      },
+      {
+        "index": 41,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/42.jpg"
+      },
+      {
+        "index": 42,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/43.jpg"
+      },
+      {
+        "index": 43,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/44.jpg"
+      },
+      {
+        "index": 44,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/45.jpg"
+      },
+      {
+        "index": 45,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/46.jpg"
+      },
+      {
+        "index": 46,
+        "url": "",
+        "imageUrl": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/47.jpg"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://static11.hentai-cosplay-xxx.com/upload/20221110/319/326432/1.jpg",
+    "bytes": 306143,
+    "sha256": "988ae5e3dc298095930028567ef732b3ce4df3dafa6f0fbfe158812a00e21e44",
+    "path": "/tmp/extwork/eu.kanade.tachiyomi.extension.all.hentaicosplay/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://hentai-cosplay-xxx.com/",
+      "Origin: https://hentai-cosplay-xxx.com",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 06:47:37 GMT",
+      "content-type: image/jpeg",
+      "content-length: 306143",
+      "server: cloudflare",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "last-modified: Wed, 09 Nov 2022 16:10:41 GMT",
+      "etag: \"636bd101-4abdf\"",
+      "expires: Thu, 31 Dec 2037 23:55:55 GMT",
+      "cache-control: max-age=315360000",
+      "x-cache: MISS",
+      "accept-ranges: bytes",
+      "cf-cache-status: HIT",
+      "speculation-rules: \"/cdn-cgi/speculation\"",
+      "server-timing: cfCacheStatus;desc=\"HIT\"",
+      "server-timing: cfEdge;dur=273,cfOrigin;dur=0",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=xfpo52kXf%2Fb7Pl2LMtdsTf6i60v7qUzlJadHEzaxaxbCeYqZiE8RPDbaXAsi4m0qaK5GE4n9oc8oJkC2c3QlN%2B9zS6Ts5GL4KS367kdN7W9LKhR3qkvQ9a4q%2B1e1Du4j048wu7Ufyy%2FvyRllzPq5qt8w4OWexNJEpTV3OU7t\"}]}",
+      "cf-ray: a517fd7bd9fdc8d8-NRT",
+      "alt-svc: h3=\":443\"; ma=86400"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 4752
+}

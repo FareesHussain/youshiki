@@ -1,0 +1,34 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 23 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Gestures"
+@e3 [navigation-bar] "Back"
+@e4 [button] "Back"
+@e5 [button] "Reset"
+@e6 [other] "Advanced"
+@e7 [scroll-area] [scrollable]
+@e8 [button] "Swipe right to go back
+Always"
+@e9 [switch] "Double tap to zoom in"
+@e10 [other] "Press and hold to scroll
+Only available in Webtoon and Continuous Reading modes."
+@e11 [switch] "0"
+@e12 [switch] "Long press action menu
+Disabled when "Press and hold to scroll" is on."
+@e13 [switch] "Limit zoom range
+Restrict zoom to a fixed range and disable edge bounce."
+@e14 [text] "Display"
+@e15 [switch] "Keep screen on"
+@e16 [switch] "Show status bar"
+@e17 [switch] "Scroll indicator
+Show scroll position in Webtoon and Continuous Reading modes."
+@e18 [switch] "Show page progress
+Show the current page and total pages at the bottom."
+@e19 [text] "General"
+@e20 [switch] "Classic start button
+Show a floating Start Reading button on the manga details screen."
+@e21 [other] "Mouse wheel speed
+1.00"
+@e22 [other] "1.00"
+@e23 [button]

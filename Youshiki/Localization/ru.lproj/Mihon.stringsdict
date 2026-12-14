@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>day</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ дня</string>
+			<key>many</key>
+			<string>%2$@ дней</string>
+			<key>one</key>
+			<string>1 день</string>
+			<key>other</key>
+			<string>%2$@ дней</string>
+		</dict>
+	</dict>
+	<key>download_amount</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Следующие %2$@ главы</string>
+			<key>many</key>
+			<string>Следующие %2$@ глав</string>
+			<key>one</key>
+			<string>Следующая глава</string>
+			<key>other</key>
+			<string>Следующие %2$@ глав</string>
+		</dict>
+	</dict>
+	<key>download_queue_summary</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Осталось %2$@ главы</string>
+			<key>many</key>
+			<string>Осталось %2$@ глав</string>
+			<key>one</key>
+			<string>Осталась %2$@ глава</string>
+			<key>other</key>
+			<string>Осталось %2$@ глав</string>
+		</dict>
+	</dict>
+	<key>lock_after_mins</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>После %2$@ минут</string>
+			<key>many</key>
+			<string>После %2$@ минут</string>
+			<key>one</key>
+			<string>После %2$@ минуты</string>
+			<key>other</key>
+			<string>После %2$@ минут</string>
+		</dict>
+	</dict>
+	<key>manga_num_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ главы</string>
+			<key>many</key>
+			<string>%2$@ глав</string>
+			<key>one</key>
+			<string>%2$@ глава</string>
+			<key>other</key>
+			<string>%2$@ глав</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.copyTitle</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Копировать %2$@ серии?</string>
+			<key>many</key>
+			<string>Копировать %2$@ серий?</string>
+			<key>one</key>
+			<string>Копировать %2$@ серию?</string>
+			<key>other</key>
+			<string>Копировать %2$@ серий?</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.migrateTitle</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Перенести %2$@ серии?</string>
+			<key>many</key>
+			<string>Перенести %2$@ серий?</string>
+			<key>one</key>
+			<string>Перенести %2$@ серию?</string>
+			<key>other</key>
+			<string>Перенести %2$@ серий?</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.skipText</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ серии было прощено</string>
+			<key>many</key>
+			<string>%2$@ серий было прощено</string>
+			<key>one</key>
+			<string>Серия была пропущена</string>
+			<key>other</key>
+			<string>%2$@ серий было прощено</string>
+		</dict>
+	</dict>
+	<key>missing_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Отсутствуют %2$@ главы</string>
+			<key>many</key>
+			<string>Отсутствуют %2$@ глав</string>
+			<key>one</key>
+			<string>Отсутствует %2$@ глава</string>
+			<key>other</key>
+			<string>Отсутствуют %2$@ глав</string>
+		</dict>
+	</dict>
+	<key>missing_chapters_warning</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Были пропущены %2$@ главы, поскольку они отсутствуют в источнике или были отфильтрованы</string>
+			<key>many</key>
+			<string>Было пропущено %2$@ глав, поскольку они отсутствуют в источнике или были отфильтрованы</string>
+			<key>one</key>
+			<string>Была пропущена %2$@ глава, поскольку она отсутствует в источнике или была отфильтрована</string>
+			<key>other</key>
+			<string>Было пропущено %2$@ глав, поскольку они отсутствуют в источнике или были отфильтрованы</string>
+		</dict>
+	</dict>
+	<key>next_unread_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Следующие %2$@ непрочитанные главы</string>
+			<key>many</key>
+			<string>Следующие %2$@ непрочитанных глав</string>
+			<key>one</key>
+			<string>Следующая непрочитанная глава</string>
+			<key>other</key>
+			<string>Следующие %2$@ непрочитанных глав</string>
+		</dict>
+	</dict>
+	<key>notification_chapters_generic</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ новые главы</string>
+			<key>many</key>
+			<string>%2$@ новых глав</string>
+			<key>one</key>
+			<string>%2$@ новая глава</string>
+			<key>other</key>
+			<string>%2$@ новых глав</string>
+		</dict>
+	</dict>
+	<key>notification_chapters_multiple_and_more</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Главы %2$@ и ещё %3$@</string>
+			<key>many</key>
+			<string>Главы %2$@ и ещё %3$@</string>
+			<key>one</key>
+			<string>Главы %2$@ и ещё одна</string>
+			<key>other</key>
+			<string>Главы %2$@ и ещё %3$@</string>
+		</dict>
+	</dict>
+	<key>notification_new_chapters_summary</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Для %2$@ серий</string>
+			<key>many</key>
+			<string>Для %2$@ серий</string>
+			<key>one</key>
+			<string>Для %2$@ серии</string>
+			<key>other</key>
+			<string>Для %2$@ серий</string>
+		</dict>
+	</dict>
+	<key>notification_update_error</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ ошибки обновлений</string>
+			<key>many</key>
+			<string>%2$@ ошибок обновлений</string>
+			<key>one</key>
+			<string>%2$@ ошибка обновления</string>
+			<key>other</key>
+			<string>%2$@ ошибок обновлений</string>
+		</dict>
+	</dict>
+	<key>num_categories</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ категории</string>
+			<key>many</key>
+			<string>%2$@ категорий</string>
+			<key>one</key>
+			<string>%2$@ категория</string>
+			<key>other</key>
+			<string>%2$@ категорий</string>
+		</dict>
+	</dict>
+	<key>num_repos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ хранилища</string>
+			<key>many</key>
+			<string>%2$@ хранилищ</string>
+			<key>one</key>
+			<string>%2$@ хранилище</string>
+			<key>other</key>
+			<string>%2$@ хранилищ</string>
+		</dict>
+	</dict>
+	<key>num_trackers</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ сервиса отслеживания</string>
+			<key>many</key>
+			<string>%2$@ сервисов отслеживания</string>
+			<key>one</key>
+			<string>%2$@ сервис отслеживания</string>
+			<key>other</key>
+			<string>%2$@ сервисов отслеживания</string>
+		</dict>
+	</dict>
+	<key>pref_pages</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ страницы</string>
+			<key>many</key>
+			<string>%2$@ страниц</string>
+			<key>one</key>
+			<string>1 страница</string>
+			<key>other</key>
+			<string>%2$@ страниц</string>
+		</dict>
+	</dict>
+	<key>relative_time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ дня назад</string>
+			<key>many</key>
+			<string>%2$@ дней назад</string>
+			<key>one</key>
+			<string>Вчера</string>
+			<key>other</key>
+			<string>%2$@ дней назад</string>
+		</dict>
+	</dict>
+	<key>restore_completed_message</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Выполнено за %2$@ с %3$@ ошибками</string>
+			<key>many</key>
+			<string>Выполнено за %2$@ с %3$@ ошибками</string>
+			<key>one</key>
+			<string>Выполнено за %2$@ с %3$@ ошибкой</string>
+			<key>other</key>
+			<string>Выполнено за %2$@ с %3$@ ошибками</string>
+		</dict>
+	</dict>
+	<key>upcoming_relative_time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>В течении %2$@ дней</string>
+			<key>many</key>
+			<string>В течении %2$@ дней</string>
+			<key>one</key>
+			<string>Завтра</string>
+			<key>other</key>
+			<string>В течении %2$@ дней</string>
+		</dict>
+	</dict>
+	<key>update_check_notification_ext_updates</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Доступны обновления для %2$@ расширений</string>
+			<key>many</key>
+			<string>Доступны обновления для %2$@ расширений</string>
+			<key>one</key>
+			<string>Доступно обновление для %2$@ расширения</string>
+			<key>other</key>
+			<string>Доступны обновления для %2$@ расширений</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

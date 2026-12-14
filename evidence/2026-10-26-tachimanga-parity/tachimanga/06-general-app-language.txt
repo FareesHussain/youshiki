@@ -1,0 +1,54 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 28 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Dismiss"
+@e3 [other] "App Language"
+@e4 [other] "العربية
+Arabic"
+@e5 [scroll-area] [scrollable]
+@e6 [button] "العربية
+Arabic"
+@e7 [button] "беларуская
+Belarusian"
+@e8 [button] "Deutsch
+German"
+@e9 [button] "English
+English" [selected]
+@e10 [button] "Español
+Spanish; Castilian"
+@e11 [button] "Français
+French"
+@e12 [button] "Magyar
+Hungarian"
+@e13 [button] "Indonesia
+Indonesian"
+@e14 [button] "Italiano
+Italian"
+@e15 [button] "lietuvių kalba
+Lithuanian"
+@e16 [button] "Монгол
+Mongolian"
+@e17 [button] "Malaysia
+Malay"
+@e18 [button] "Nederlands
+Dutch"
+@e19 [button] "Português
+Portuguese"
+@e20 [button] "Português (Portugal)
+Portuguese"
+@e21 [button] "русский
+Russian"
+@e22 [button] "ไทย
+Thai"
+@e23 [button] "Türkçe
+Turkish"
+@e24 [button] "Українська
+Ukrainian"
+@e25 [button] "Tiếng Việt
+Vietnamese"
+@e26 [button] "中文
+Chinese"
+@e27 [button] "繁體中文
+Chinese"
+@e28 [button] "Cancel"

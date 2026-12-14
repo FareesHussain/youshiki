@@ -1,0 +1,24 @@
+{
+  "success": false,
+  "error": {
+    "code": "COMMAND_FAILED",
+    "message": "regular iOS snapshot presentation requires a valid viewport",
+    "hint": "No snapshot backend could read this screen (XCTest-backed snapshot tiers are running with a short recovery probe after recent slow accessibility work on this screen). Its refs and selectors are invalid. Use screenshot as visual truth and coordinate taps; retry snapshot after navigating.",
+    "diagnosticId": "mvoucex2-d5838c36",
+    "logPath": "/Users/farees/.agent-device/sessions/cwd_b26bcfcc1518c8cc_ios/requests/acf5878e9b4ec738.ndjson",
+    "diagnosticsRecord": {
+      "session": "cwd:b26bcfcc1518c8cc:ios",
+      "requestId": "acf5878e9b4ec738"
+    },
+    "details": {
+      "reason": "invalid-viewport",
+      "field": "viewport",
+      "snapshotQuality": {
+        "state": "sparse",
+        "backend": "queries",
+        "reason": "XCTest-backed snapshot tiers are running with a short recovery probe after recent slow accessibility work on this screen",
+        "reasonCode": "budget"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+2026-12-14 09:16:18.725 xcodebuild[46181:14687166] [MT] IDEDistribution: -[IDEDistributionLogging _createLoggingBundleAtPath:]: Created bundle at path "/var/folders/p4/fk9_2n694h7_2pyshzb5ls040000gn/T/Youshiki_2026-12-14_09-16-18.714.xcdistributionlogs".
+2026-12-14 09:16:19.010 xcodebuild[46181:14687247]  DVTDeveloperAccountManager: Failed to load credentials for 9DE3E4B3-8B7F-4B2B-9636-5DAA53E167A9: Error Domain=DVTDeveloperAccountCredentialsError Code=0 "Invalid credentials in keychain for 9DE3E4B3-8B7F-4B2B-9636-5DAA53E167A9, missing Xcode-Username" UserInfo={NSLocalizedDescription=Invalid credentials in keychain for 9DE3E4B3-8B7F-4B2B-9636-5DAA53E167A9, missing Xcode-Username}
+Exported Youshiki to: /Users/farees/dev/indie/youshiki/.asc/artifacts/export11
+** EXPORT SUCCEEDED **
+

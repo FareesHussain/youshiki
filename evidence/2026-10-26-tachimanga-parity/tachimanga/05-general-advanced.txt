@@ -1,0 +1,34 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 25 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Data usage"
+@e3 [navigation-bar] "Back"
+@e4 [button] "Back"
+@e5 [button] "Reset"
+@e6 [other] "Advanced"
+@e7 [scroll-area] [scrollable]
+@e8 [button] "Clear Cache"
+@e9 [text] "Network"
+@e10 [button] "Clear Cookies"
+@e11 [switch] "Bypassing Cloudflare automatically"
+@e12 [button] "Clear Cloudflare pop-up mutes"
+@e13 [button] "User Agent
+Default"
+@e14 [button] "Receive timeout interval
+20s"
+@e15 [text] "Tabs"
+@e16 [other] "Keep tab state
+Remember the selected section and scroll position when switching bottom tabs."
+@e17 [switch] "1"
+@e18 [switch] "Keep category scroll position
+Remember scroll positions when switching categories."
+@e19 [text] "Troubleshoot"
+@e20 [button] "Repair Database
+Use when app database is corrupted"
+@e21 [text] "Logs"
+@e22 [switch] "Enable log"
+@e23 [button] "Export log"
+@e24 [button] "View Dump Files"
+@e25 [switch] "HTTP Request Dump
+Disabled"

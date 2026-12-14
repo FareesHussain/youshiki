@@ -1,0 +1,7 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "error": "java.lang.SecurityException: APK signer mismatch: expected 9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2 got [7ce04da7773d41b489f4693a366c36bcd0a11fc39b547168553c285bd7348e23]",
+  "durationMs": 254
+}

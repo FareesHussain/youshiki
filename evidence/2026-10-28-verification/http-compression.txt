@@ -1,0 +1,3 @@
+[check] jar=Java/YoushikiEngine.jar
+      zstd native library unavailable: java.lang.IllegalStateException: Unsupported OS: darwin (arch=aarch64)
+PASS http compression: gzip decoded, br decoded, zstd not offered, repeated calls ok, caller headers kept

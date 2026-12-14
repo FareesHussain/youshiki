@@ -1,0 +1,138 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.en.collectedcurios/106000/install-14834986792039531375/extension.apk",
+    "sha256": "df6e75a4416808e403f34966f6c0cd100e264f34545199825c1d6fe4a28142db",
+    "bytes": 25463,
+    "package": "eu.kanade.tachiyomi.extension.en.collectedcurios",
+    "versionName": "1.6.0",
+    "versionCode": 106000,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "0",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "df6e75a4416808e403f34966f6c0cd100e264f34545199825c1d6fe4a28142db"
+  },
+  "conversion": {
+    "dexClasses": 10,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=44 patchedSites=1 patchedClasses=1 ctorsAdded=1",
+    "jarSha256": "a6a1b9666b315440f90233d1215e133e9d61497ab204eddddf5e56689f519a16",
+    "jarBytes": 23144
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "Collected Curios",
+      "lang": "en",
+      "id": 1896428900030795228,
+      "baseUrl": "https://www.collectedcurios.com"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 3,
+    "hasNextPage": false,
+    "first": [
+      "Sequential Art | /sequentialart.php",
+      "Battle Bunnies | /battlebunnies.php",
+      "Spider and Scorpion | /spiderandscorpion.php"
+    ]
+  },
+  "details": {
+    "title": "Sequential Art",
+    "url": "/sequentialart.php",
+    "author": "Jolly Jack aka Phillip M Jackson",
+    "artist": "Jolly Jack aka Phillip M Jackson",
+    "status": 1,
+    "genres": "",
+    "description": "Sequential Art webcomic."
+  },
+  "chapters": {
+    "count": 1289,
+    "first": [
+      {
+        "name": "Chapter - 1289",
+        "url": "/sequentialart.php?s=1289",
+        "number": 1289.0,
+        "dateUpload": 0
+      },
+      {
+        "name": "Chapter - 1288",
+        "url": "/sequentialart.php?s=1288",
+        "number": 1288.0,
+        "dateUpload": 0
+      },
+      {
+        "name": "Chapter - 1287",
+        "url": "/sequentialart.php?s=1287",
+        "number": 1287.0,
+        "dateUpload": 0
+      },
+      {
+        "name": "Chapter - 1286",
+        "url": "/sequentialart.php?s=1286",
+        "number": 1286.0,
+        "dateUpload": 0
+      },
+      {
+        "name": "Chapter - 1285",
+        "url": "/sequentialart.php?s=1285",
+        "number": 1285.0,
+        "dateUpload": 0
+      },
+      {
+        "name": "Chapter - 1284",
+        "url": "/sequentialart.php?s=1284",
+        "number": 1284.0,
+        "dateUpload": 0
+      },
+      {
+        "name": "Chapter - 1283",
+        "url": "/sequentialart.php?s=1283",
+        "number": 1283.0,
+        "dateUpload": 0
+      },
+      {
+        "name": "Chapter - 1282",
+        "url": "/sequentialart.php?s=1282",
+        "number": 1282.0,
+        "dateUpload": 0
+      },
+      {
+        "name": "Chapter - 1281",
+        "url": "/sequentialart.php?s=1281",
+        "number": 1281.0,
+        "dateUpload": 0
+      },
+      {
+        "name": "Chapter - 1280",
+        "url": "/sequentialart.php?s=1280",
+        "number": 1280.0,
+        "dateUpload": 0
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Chapter - 1289",
+    "count": 1,
+    "first": [
+      {
+        "index": 0,
+        "url": "https://www.collectedcurios.com/sequentialart.php?s=1289",
+        "imageUrl": null
+      }
+    ]
+  },
+  "error": "java.lang.NullPointerException: Cannot invoke \"Object.getClass()\" because \"<local1>\" is null",
+  "durationMs": 2366
+}

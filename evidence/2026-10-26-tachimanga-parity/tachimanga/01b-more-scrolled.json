@@ -1,0 +1,472 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "hittable": false,
+        "enabled": true,
+        "depth": 0,
+        "index": 0,
+        "label": "Tachimanga",
+        "rect": {
+          "y": 0,
+          "height": 896,
+          "x": 0,
+          "width": 414
+        },
+        "type": "Application",
+        "ref": "e1"
+      },
+      {
+        "enabled": true,
+        "label": "Tab Bar",
+        "hittable": true,
+        "type": "Other",
+        "depth": 1,
+        "parentIndex": 0,
+        "rect": {
+          "y": 0,
+          "height": 896,
+          "x": 0,
+          "width": 414
+        },
+        "index": 1,
+        "ref": "e2"
+      },
+      {
+        "enabled": true,
+        "label": "More",
+        "hittable": true,
+        "type": "Other",
+        "depth": 2,
+        "parentIndex": 1,
+        "index": 2,
+        "rect": {
+          "height": 104,
+          "y": 0,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e3"
+      },
+      {
+        "enabled": true,
+        "label": "More",
+        "hittable": true,
+        "type": "Button",
+        "depth": 5,
+        "parentIndex": 2,
+        "index": 3,
+        "rect": {
+          "height": 44,
+          "y": 48,
+          "width": 366,
+          "x": 24
+        },
+        "ref": "e4"
+      },
+      {
+        "enabled": true,
+        "hittable": true,
+        "type": "ScrollView",
+        "depth": 3,
+        "parentIndex": 1,
+        "index": 4,
+        "rect": {
+          "height": 896,
+          "y": 0,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e5"
+      },
+      {
+        "enabled": true,
+        "label": "Premium Subscribed",
+        "hittable": false,
+        "type": "Button",
+        "depth": 3,
+        "parentIndex": 1,
+        "index": 5,
+        "rect": {
+          "height": 0,
+          "y": 0,
+          "width": 0,
+          "x": 0
+        },
+        "ref": "e6"
+      },
+      {
+        "enabled": true,
+        "label": "General",
+        "hittable": true,
+        "type": "Button",
+        "depth": 3,
+        "parentIndex": 1,
+        "index": 6,
+        "rect": {
+          "height": 44,
+          "y": 0,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e7"
+      },
+      {
+        "enabled": true,
+        "label": "Appearance",
+        "hittable": true,
+        "type": "Button",
+        "depth": 3,
+        "parentIndex": 1,
+        "index": 7,
+        "rect": {
+          "height": 56,
+          "y": 44,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e8"
+      },
+      {
+        "enabled": true,
+        "label": "Library",
+        "hittable": true,
+        "type": "Button",
+        "depth": 3,
+        "parentIndex": 1,
+        "index": 8,
+        "rect": {
+          "height": 56,
+          "y": 100,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e9"
+      },
+      {
+        "enabled": true,
+        "label": "Reader",
+        "hittable": true,
+        "type": "Button",
+        "depth": 3,
+        "parentIndex": 1,
+        "index": 9,
+        "rect": {
+          "height": 56,
+          "y": 156,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e10"
+      },
+      {
+        "enabled": true,
+        "label": "Sync",
+        "hittable": true,
+        "type": "Button",
+        "depth": 3,
+        "parentIndex": 1,
+        "index": 10,
+        "rect": {
+          "height": 56,
+          "y": 212,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e11"
+      },
+      {
+        "depth": 3,
+        "index": 11,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Tracking",
+        "rect": {
+          "height": 56,
+          "y": 268,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e12"
+      },
+      {
+        "depth": 3,
+        "index": 12,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Extensions",
+        "rect": {
+          "height": 56,
+          "y": 324,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e13"
+      },
+      {
+        "depth": 3,
+        "index": 13,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Backup & Restore",
+        "rect": {
+          "height": 56,
+          "y": 380,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e14"
+      },
+      {
+        "depth": 3,
+        "index": 14,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Security",
+        "rect": {
+          "height": 56,
+          "y": 436,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e15"
+      },
+      {
+        "depth": 3,
+        "index": 15,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Reading Insights",
+        "rect": {
+          "height": 56,
+          "y": 492,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e16"
+      },
+      {
+        "depth": 3,
+        "index": 16,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Downloads",
+        "rect": {
+          "height": 56,
+          "y": 548,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e17"
+      },
+      {
+        "depth": 3,
+        "index": 17,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Share",
+        "rect": {
+          "height": 56,
+          "y": 620,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e18"
+      },
+      {
+        "depth": 3,
+        "index": 18,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Help",
+        "rect": {
+          "height": 56,
+          "y": 676,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e19"
+      },
+      {
+        "depth": 3,
+        "index": 19,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "About",
+        "rect": {
+          "height": 56,
+          "y": 732,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e20"
+      },
+      {
+        "depth": 4,
+        "index": 20,
+        "hittable": true,
+        "type": "TabBar",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Tab Bar",
+        "rect": {
+          "height": 83,
+          "y": 813,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e21"
+      },
+      {
+        "depth": 5,
+        "index": 21,
+        "hittable": true,
+        "type": "Other",
+        "enabled": true,
+        "parentIndex": 20,
+        "label": "Library",
+        "rect": {
+          "height": 62,
+          "y": 813,
+          "width": 372,
+          "x": 21
+        },
+        "ref": "e22"
+      },
+      {
+        "depth": 6,
+        "index": 22,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 21,
+        "label": "Library",
+        "rect": {
+          "height": 54,
+          "y": 817,
+          "width": 79.4,
+          "x": 25
+        },
+        "ref": "e23"
+      },
+      {
+        "depth": 6,
+        "index": 23,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 21,
+        "label": "Updates",
+        "rect": {
+          "height": 54,
+          "y": 817,
+          "width": 79.4,
+          "x": 96.15
+        },
+        "ref": "e24"
+      },
+      {
+        "depth": 6,
+        "index": 24,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 21,
+        "label": "Browse",
+        "rect": {
+          "height": 54,
+          "y": 817,
+          "width": 79.4,
+          "x": 167.3
+        },
+        "ref": "e25"
+      },
+      {
+        "depth": 6,
+        "index": 25,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 21,
+        "label": "History",
+        "rect": {
+          "height": 54,
+          "y": 817,
+          "width": 79.39999999999998,
+          "x": 238.45000000000005
+        },
+        "ref": "e26"
+      },
+      {
+        "label": "More",
+        "rect": {
+          "height": 54,
+          "y": 817,
+          "width": 79.39999999999998,
+          "x": 309.6
+        },
+        "selected": true,
+        "parentIndex": 21,
+        "index": 26,
+        "enabled": true,
+        "depth": 6,
+        "type": "Button",
+        "hittable": true,
+        "ref": "e27"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 27,
+      "totalNodeCount": 27,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 275.3629684448242,
+        "presentationMs": 0.28192996978759766
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 200,
+        "p50Ms": 423,
+        "p95Ms": 511,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 200
+        }
+      }
+    },
+    "refsGeneration": 626458
+  }
+}

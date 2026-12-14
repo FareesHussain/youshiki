@@ -1,0 +1,278 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.en.armageddon/106002/install-13211975289432612882/extension.apk",
+    "sha256": "59ec6162ebfe9a6960ef8319e6af4c763541764ca8694440c8d03457e61cc0c2",
+    "bytes": 52199,
+    "package": "eu.kanade.tachiyomi.extension.en.armageddon",
+    "versionName": "1.6.2",
+    "versionCode": 106002,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "1",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "59ec6162ebfe9a6960ef8319e6af4c763541764ca8694440c8d03457e61cc0c2"
+  },
+  "conversion": {
+    "dexClasses": 35,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=131 patchedSites=11 patchedClasses=7 ctorsAdded=11",
+    "jarSha256": "0ab75c5b166bb625ad63b2bd1eefcea41d8ee8bd98cbe1455c0f946b7d0476ad",
+    "jarBytes": 63592
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "SilentQuill",
+      "lang": "en",
+      "id": 3696994059835859589,
+      "baseUrl": "https://silentquill.net"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 24,
+    "hasNextPage": true,
+    "first": [
+      "A Bottom-Tier Ojou-Sama Dungeon Streamer Beats Up a Nuisance Streamer, Goes Viral, and Becomes a Legend?! | a-bottom-tier-ojou-sama-dungeon-streamer-beats-up-a-nuisance-streamer-goes-viral-and-becomes-a-legend",
+      "After Helping the \"Ice Princess\" From Another School, I Decided to Start as a Friend | after-helping-the-ice-princess-from-another-school-i-decided-to-start-as-a-friend",
+      "A Love Manual You can Use from Today | a-love-manual-you-can-use-from-today",
+      "A Story of a Cannon Fodder Who Firmly Believed He Was the Protagonist, Misunderstood the Actual Protagonist as the Cannon Fodder, and Ended Up Victorious | a-story-of-a-cannon-fodder-who-firmly-believed-he-was-the-protagonist-misunderstood-the-actual-protagonist-as-the-cannon-fodder-and-ended-up-victorious",
+      "An S-class Adventurer, Banished as the Tank of the Party, Uses His \"Slave Release\" Skill to Build the Strongest Country in History! | an-s-class-adventurer-banished-as-the-tank-of-the-party-uses-his-slave-release-skill-to-build-the-strongest-country-in-history",
+      "A Reincarnated Former Slave Forms the Ultimate Harem with the Cheat Skill \"Myriad Forms\" | a-reincarnated-former-slave-forms-the-ultimate-harem-with-the-cheat-skill-myriad-forms",
+      "Ashes of the Debutante | ashes-of-the-debutante",
+      "An Avenger's Second Chance at Life in Another World | an-avengers-second-chance-at-life-in-another-world",
+      "A Parallel World With a 1:39 Male to Female Ratio Is Unexpectedly Normal R18 | a-parallel-world-with-a-139-male-to-female-ratio-is-unexpectedly-normal-r18",
+      "A Reincarnation Romantic Comedy of a Hero and a Witch | a-reincarnation-romantic-comedy-of-a-hero-and-a-witch"
+    ]
+  },
+  "details": {
+    "title": "A Bottom-Tier Ojou-Sama Dungeon Streamer Beats Up a Nuisance Streamer, Goes Viral, and Becomes a Legend?!",
+    "url": "a-bottom-tier-ojou-sama-dungeon-streamer-beats-up-a-nuisance-streamer-goes-viral-and-becomes-a-legend",
+    "author": "",
+    "artist": "",
+    "status": 1,
+    "genres": "Action, Adventure, Comedy, Fantasy",
+    "description": "\"Delinquent Lady, Explosive Debut!\" \"Haa… another day with zero viewers, three subscribers… Maybe streaming just isn’t for me…\" Meet Karin Yamada (16), a noble young lady streamer who tackles dungeons in full dress attire. Yet her videos never take off, and even after a year she’s stuck at the very bottom. One day, deep in the dungeon, Karin stumbles upon a strange man. \"Alright, I’m about to blow this place up~\" In his hand—dangerous materials banned by the state. \"What the hell are you doing, you bastard?! Oraaahhh!\" \"Guhhhhaaahhh!?\" After beating down the nuisance streamer, Karin suddenly skyrockets in popularity as the Delinquent Lady…!? Thus begins her over-the-top dungeon rampage buzz, in full bloom!"
+  },
+  "chapters": {
+    "count": 29,
+    "first": [
+      {
+        "name": "Chapter 29",
+        "url": "11249",
+        "number": 29.0,
+        "dateUpload": 1792393050976
+      },
+      {
+        "name": "Chapter 28",
+        "url": "11248",
+        "number": 28.0,
+        "dateUpload": 1792393050976
+      },
+      {
+        "name": "Chapter 27",
+        "url": "11247",
+        "number": 27.0,
+        "dateUpload": 1792393050976
+      },
+      {
+        "name": "Chapter 26",
+        "url": "11018",
+        "number": 26.0,
+        "dateUpload": 1790578650976
+      },
+      {
+        "name": "Chapter 25",
+        "url": "10809",
+        "number": 25.0,
+        "dateUpload": 1787900250976
+      },
+      {
+        "name": "Chapter 24",
+        "url": "10504",
+        "number": 24.0,
+        "dateUpload": 1785221850976
+      },
+      {
+        "name": "Chapter 23",
+        "url": "10203",
+        "number": 23.0,
+        "dateUpload": 1782629850976
+      },
+      {
+        "name": "Chapter 22",
+        "url": "10155",
+        "number": 22.0,
+        "dateUpload": 1782629850976
+      },
+      {
+        "name": "Chapter 21",
+        "url": "9982",
+        "number": 21.0,
+        "dateUpload": 1782629850976
+      },
+      {
+        "name": "Chapter 20",
+        "url": "9781",
+        "number": 20.0,
+        "dateUpload": 1782629850976
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Chapter 29",
+    "count": 20,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104292-fepft0cCrSZ_IC32"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104293-fNi2VaJLEV9tn__K"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104294-5BDlsEdJpYISnOsW"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104295-tm4JKtfjqGQI9zzv"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104296-IT2VYaxpjny3ZBHO"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104297-o7MbheeLoMB1WNDt"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104298-35J0JgCgzUFFetTD"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104299-QnRiI9ByWS5QHb7t"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104300-wcikrffpa3xmE5Qs"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104301-SCfXWCLAYTh1mYK-"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104302-JMPtMidHfRHCH1Ds"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104303-ro-oDoWXW423EWfl"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104304-KgPclO4JfWMm-tjp"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104305-OAuhI_EinObsZDWi"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104306-9_vieIcldtikBfSj"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104307-b1Vo0JWjIr3wmnd5"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104308-wYrzeb7fkEauYLDZ"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104309-yikrks2SGuBo4LzV"
+      },
+      {
+        "index": 18,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104310-MxgnKddFpZGweKhq"
+      },
+      {
+        "index": 19,
+        "url": "",
+        "imageUrl": "https://silentquill.net/img/p/104311-CThA-b6OcR57RTh4"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://silentquill.net/img/p/104292-fepft0cCrSZ_IC32",
+    "bytes": 739894,
+    "sha256": "527b7aa7bac92ed0fe901d2646a6f9f360005b9f9b0b830923a2a220a681b907",
+    "path": "/tmp/extwork/eu.kanade.tachiyomi.extension.en.armageddon/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://silentquill.net/",
+      "Origin: https://silentquill.net",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 06:57:32 GMT",
+      "content-type: image/jpeg",
+      "content-length: 739894",
+      "server: cloudflare",
+      "vary: Origin",
+      "access-control-allow-origin: https://silentquill.net",
+      "cache-control: public, max-age=31536000, immutable",
+      "strict-transport-security: max-age=31536000",
+      "x-content-type-options: nosniff",
+      "referrer-policy: strict-origin-when-cross-origin",
+      "content-security-policy: frame-ancestors 'self'",
+      "x-cache-status: MISS",
+      "x-robots-tag: noindex, nofollow, noarchive, noimageindex",
+      "accept-ranges: bytes",
+      "last-modified: Wed, 28 Oct 2026 06:57:32 GMT",
+      "cf-cache-status: MISS",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "server-timing: cfCacheStatus;desc=\"MISS\"",
+      "server-timing: cfEdge;dur=34,cfOrigin;dur=755",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=CL50PPoZJ341ugRfpUDy4V00gfmNxFzu3tpF51cRFgMGODvuukEgG7HF4erJUCaYzfpMiG9oq2YE6cKlG%2FUoRhA8n1h0%2Fxqz6GoK4X8N9DETu%2Bjm49OM3Atxij%2F%2FlIrYtokOgQbFF9OEv4OInIA%3D\"}]}",
+      "cf-ray: a5180bfd9a217f77-MAA",
+      "alt-svc: h3=\":443\"; ma=86400"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 5680
+}

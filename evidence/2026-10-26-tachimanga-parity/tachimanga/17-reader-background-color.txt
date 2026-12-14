@@ -1,0 +1,15 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 12 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Dismiss"
+@e3 [other] "Background color"
+@e4 [other] "Black"
+@e5 [button] "Black"
+@e6 [button] [selected]
+@e7 [button] "White"
+@e8 [button]
+@e9 [button] "Automatic"
+@e10 [button]
+@e11 [button]
+@e12 [button] "Cancel"

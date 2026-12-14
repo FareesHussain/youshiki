@@ -1,0 +1,329 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.hentai3/106006/install-4287139962841413612/extension.apk",
+    "sha256": "1d5fe0495b82097b7f2c63e6327a3940d10a72b3151ab63881ece43893455b97",
+    "bytes": 41639,
+    "package": "eu.kanade.tachiyomi.extension.all.hentai3",
+    "versionName": "1.6.6",
+    "versionCode": 106006,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "1d5fe0495b82097b7f2c63e6327a3940d10a72b3151ab63881ece43893455b97"
+  },
+  "conversion": {
+    "dexClasses": 27,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=123 patchedSites=3 patchedClasses=3 ctorsAdded=3",
+    "jarSha256": "a27ae07d3429e9f81e836c9aa4a39c2a7ab7747463baaa78fdacb5deea7ca370",
+    "jarBytes": 46261
+  },
+  "sources": [
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "all",
+      "id": 6915411826598362561,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "en",
+      "id": 7819216870104067677,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "ja",
+      "id": 2859097949969075077,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "ko",
+      "id": 1633661983859923604,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "zh",
+      "id": 6260479722543828095,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "es",
+      "id": 373755159908438683,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "pt",
+      "id": 1132983959765816866,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "id",
+      "id": 49558592523574241,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "jv",
+      "id": 7615826761003926053,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "tl",
+      "id": 3940534831604021485,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "vi",
+      "id": 6096870058125388335,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "th",
+      "id": 3039466073711396152,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "my",
+      "id": 3523364768003208635,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "tr",
+      "id": 359674482170560410,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "ru",
+      "id": 4917651850397277037,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "uk",
+      "id": 3501213105339612791,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "pl",
+      "id": 7940950215101782907,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "de",
+      "id": 7057309244033446342,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "it",
+      "id": 419728421305339582,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "fr",
+      "id": 4290439286788644779,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "nl",
+      "id": 7640863230103182507,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "cs",
+      "id": 3862668659803323645,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "hu",
+      "id": 8643172240389130297,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "bg",
+      "id": 2158865776377405902,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "is",
+      "id": 8884989104958593922,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "la",
+      "id": 5003216810967182175,
+      "baseUrl": "https://3hentai.net"
+    },
+    {
+      "class": "d",
+      "name": "3Hentai",
+      "lang": "ar",
+      "id": 1533969146563051444,
+      "baseUrl": "https://3hentai.net"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 25,
+    "hasNextPage": true,
+    "first": [
+      "A story about a childhood friend who was bullied and had her virginity taken by a delinquent after being threatened | /d/776480",
+      "The Shoplifting High School Girl Puts Herself in a Cage 3 | /d/776105",
+      "Kimi no Sonzai Shoumei | Proof that you exist | /d/775955",
+      "Hitozuma ga Classmate ni!? | A MILF Became a Classmate!? 2 | /d/775430",
+      "My Kind Cousin Seduces Me in a Lewd Swimsuit, Having Real Sex Until She Becomes a Breeder | /d/776000",
+      "A Sweet Wife. Case/Ayumi, Case/REMI, Case/NAOKO | /d/776120",
+      "Aoi-senpai Can’t Say No♡ — Replenishing Salt with Underarm Sweat!? A Consensual Cuckold-Rape Scenario Starting with the Intense Licking of a Young Married Tour Guide’s Armpits — | /d/775690",
+      "A girl’s original character in the real world and cyberspace. | /d/774710",
+      "Harem House Ecchi: What If Wise's House Was a Gyaru Hangout Spot | /d/774640",
+      "Lillie getting her pussy thoroughly stuffed during an \"Alolan-style\" massage | /d/774410"
+    ]
+  },
+  "details": {
+    "title": "A story about a childhood friend who was bullied and had her virginity taken by a delinquent after being threatened",
+    "url": "/d/776480",
+    "author": "",
+    "artist": "",
+    "status": 2,
+    "genres": "Blackmail ♀, Defloration ◊, Filming ♀, Nakadashi ♀, Netorare ♀, Rape ♀, Sole Female, X-ray ♀",
+    "description": "Languages: English, Translated\n\nPages: 7\n"
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "Chapter",
+        "url": "/d/776480",
+        "number": -1.0,
+        "dateUpload": 0
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Chapter",
+    "count": 7,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://s1.3hentai.net/d2495043/1.jpg"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://s1.3hentai.net/d2495043/2.jpg"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://s1.3hentai.net/d2495043/3.jpg"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://s1.3hentai.net/d2495043/4.jpg"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://s1.3hentai.net/d2495043/5.jpg"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://s1.3hentai.net/d2495043/6.jpg"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://s1.3hentai.net/d2495043/7.jpg"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://s1.3hentai.net/d2495043/1.jpg",
+    "bytes": 528169,
+    "sha256": "2abe6cc79b9e9d8fd2950b7f9ca6e5b01b009dc1e644cea8185eab500fdf46e6",
+    "path": "/tmp/extwork/eu.kanade.tachiyomi.extension.all.hentai3/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://3hentai.net/",
+      "Origin: https://3hentai.net",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "server: nginx",
+      "date: Wed, 28 Oct 2026 06:48:40 GMT",
+      "content-type: image/jpeg",
+      "content-length: 528169",
+      "last-modified: Tue, 27 Oct 2026 15:02:54 GMT",
+      "vary: Accept",
+      "accept-ranges: bytes"
+    ],
+    "setCookie": []
+  },
+  "cookies": [
+    "XSRF-TOKEN=eyJpdiI6Ik9jdkNFaHpETjUzNkx5TmQ4aXpWQXc9PSIsInZhbHVlIjoiWWZvTCtWR2l4TEtkS1FjTGh2a3JVTEZSbVp0aFBpMXN4NnV0VVlwSkhpT0VWQ25Yc1A4U2hoL3pvSEZpZDc2R2N2c241Qk9mb2ZBdmlIY0pXbnVQVERqYmZDeFgvNU5qZnNsbUNlbDFmd0ZhdDBqN2FOdzdhY0lIWnZjWXlBM2siLCJtYWMiOiI2NDgyZWMzYjU2M2E4NzMxNzNhMjZmODMzOTcxZWI4ZjRiZDFjZjk1MmI5NWZiN2E0NTA3OTlmZWZjYzVjZmY3IiwidGFnIjoiIn0%3D; domain=3hentai.net; path=/; expiresAt=1829458120113",
+    "hornysess2=eyJpdiI6IlFqRlRtUHRWaVZzZ2NXRXBuSXdmR0E9PSIsInZhbHVlIjoid1BpdTcycVd3S0dFZDJXQ05CV2Fuc1FFOGVpL2dZK0JYWTJEVWw1Vnd5M3BObmh5NE9jQ2ljS3QxYjk3TjloSW13cHhKR1pIQTBYUlR0OXhwZ3Jwc21FLzNqUlBzcHRmN0M5SnNLS1lHREI5UCtpU2VnL0tCVStmWVhhWjEweEgiLCJtYWMiOiJlZmRjMzUwZmE5NjA2Nzg0NDQ3MTViNDk0MDQzOTZiOTg2NGE3YWFkMjQ0OThhYzM1MDcyZmQ2NmU2MmM0OWEzIiwidGFnIjoiIn0%3D; domain=3hentai.net; path=/; expiresAt=1829458120113"
+  ],
+  "durationMs": 3682
+}

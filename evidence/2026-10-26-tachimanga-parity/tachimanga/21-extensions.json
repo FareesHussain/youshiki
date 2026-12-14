@@ -1,0 +1,216 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "enabled": true,
+        "hittable": false,
+        "depth": 0,
+        "index": 0,
+        "label": "Tachimanga",
+        "rect": {
+          "height": 896,
+          "x": 0,
+          "y": 0,
+          "width": 414
+        },
+        "type": "Application",
+        "ref": "e1"
+      },
+      {
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "depth": 1,
+        "index": 1,
+        "label": "Extension repositories\n1 repository",
+        "rect": {
+          "height": 896,
+          "x": 0,
+          "y": 0,
+          "width": 414
+        },
+        "type": "Other",
+        "ref": "e2"
+      },
+      {
+        "index": 2,
+        "parentIndex": 1,
+        "depth": 4,
+        "type": "NavigationBar",
+        "enabled": true,
+        "label": "Back",
+        "hittable": true,
+        "rect": {
+          "height": 56,
+          "x": 0,
+          "y": 48,
+          "width": 414
+        },
+        "ref": "e3"
+      },
+      {
+        "index": 3,
+        "parentIndex": 2,
+        "depth": 5,
+        "type": "Button",
+        "enabled": true,
+        "label": "Back",
+        "hittable": true,
+        "rect": {
+          "height": 36,
+          "x": 24,
+          "y": 52,
+          "width": 36
+        },
+        "ref": "e4"
+      },
+      {
+        "index": 4,
+        "parentIndex": 2,
+        "depth": 5,
+        "type": "Button",
+        "enabled": true,
+        "label": "Help",
+        "hittable": true,
+        "rect": {
+          "height": 36,
+          "x": 354,
+          "y": 52,
+          "width": 36
+        },
+        "ref": "e5"
+      },
+      {
+        "index": 5,
+        "parentIndex": 1,
+        "depth": 4,
+        "type": "Other",
+        "enabled": true,
+        "label": "Extensions",
+        "hittable": true,
+        "rect": {
+          "height": 56,
+          "x": 0,
+          "y": 48,
+          "width": 414
+        },
+        "ref": "e6"
+      },
+      {
+        "index": 6,
+        "parentIndex": 1,
+        "depth": 2,
+        "type": "ScrollView",
+        "enabled": true,
+        "hittable": true,
+        "rect": {
+          "height": 896,
+          "y": 0,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e7"
+      },
+      {
+        "index": 7,
+        "parentIndex": 1,
+        "depth": 2,
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "rect": {
+          "height": 72,
+          "y": 104,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e8",
+        "inheritsLabel": true
+      },
+      {
+        "index": 8,
+        "value": "1",
+        "depth": 3,
+        "type": "Switch",
+        "enabled": true,
+        "label": "Show NSFW extensions and sources",
+        "parentIndex": 1,
+        "hittable": true,
+        "rect": {
+          "height": 64,
+          "y": 192,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e9"
+      },
+      {
+        "index": 9,
+        "parentIndex": 1,
+        "depth": 2,
+        "type": "StaticText",
+        "enabled": true,
+        "label": "This does not prevent unofficial or potentially incorrectly flagged extensions from surfacing NSFW(18+) content within app",
+        "hittable": true,
+        "rect": {
+          "height": 64,
+          "y": 256,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e10"
+      },
+      {
+        "depth": 2,
+        "index": 10,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Source Settings",
+        "rect": {
+          "height": 56,
+          "y": 336,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e11"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 11,
+      "totalNodeCount": 11,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 272.9940414428711,
+        "presentationMs": 0.4030466079711914
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 166,
+        "p50Ms": 429,
+        "p95Ms": 513,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 166
+        }
+      }
+    },
+    "refsGeneration": 626425
+  }
+}

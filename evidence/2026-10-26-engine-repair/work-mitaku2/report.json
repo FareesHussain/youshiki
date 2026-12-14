@@ -1,0 +1,34 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/ext/mitaku-1.6.4.apk",
+    "sha256": "d9ea22bc1a9d413afcfbcb2d9acc259a3b9a008156192676a19da0fef37b602d",
+    "bytes": 86835,
+    "package": "eu.kanade.tachiyomi.extension.all.mitaku",
+    "versionName": "1.6.4",
+    "versionCode": 106004,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "d9ea22bc1a9d413afcfbcb2d9acc259a3b9a008156192676a19da0fef37b602d"
+  },
+  "conversion": {
+    "dexClasses": 19,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=70 patchedSites=5 patchedClasses=3 ctorsAdded=3",
+    "jarSha256": "afae5d5c511cf5f594abc41730745de7e4ff14711a53811bec8718ed2931c605",
+    "jarBytes": 89157
+  },
+  "error": "java.lang.VerifyError: Call to wrong <init> method\nException Details:\n  Location:\n    h.<init>()V @9: invokespecial\n  Reason:\n    Type 'e' (constant pool 14) is not assignable to 'eu/kanade/tachiyomi/source/online/HttpSource' (constant pool 17)\n  Bytecode:\n    0000000: 2ab7 000c bb00 0e59 2ab7 0011 4d12 0412\n    0000010: 13b6 0019 4c2b 04b6 001f 2b2a 2cb6 0025\n    0000020: 2abb 0027 592a b700 11b8 002d b500 2fbb\n    0000030: 0031 5903 b700 3357 bb00 3559 03b7 0038\n    0000040: 572a bb00 3a59 b700 3bb5 003d b1       \n",
+  "durationMs": 510
+}

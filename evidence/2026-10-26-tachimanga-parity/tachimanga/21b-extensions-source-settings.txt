@@ -1,0 +1,21 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 14 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Last used"
+@e3 [navigation-bar] "Back"
+@e4 [button] "Back"
+@e5 [button] "Search"
+@e6 [button] "Languages"
+@e7 [other] "Source Settings"
+@e8 [scroll-area] [scrollable]
+@e9 [button] "Kiutaku
+Multi"
+@e10 [text] "Multi"
+@e11 [button] "Kemono
+Multi"
+@e12 [button] "Kiutaku
+Multi"
+@e13 [text] "Local source"
+@e14 [button] "Local source
+Other"

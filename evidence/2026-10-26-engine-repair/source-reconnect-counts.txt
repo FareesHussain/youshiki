@@ -1,0 +1,3 @@
+library before: 7 source ids, 112 rows
+library after: 2 source ids, 43 rows
+manifests: 529 files, 19 stub before; 529 files, 3 stub after

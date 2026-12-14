@@ -1,0 +1,21 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 17 visible nodes
+@e1 [application] "Youshiki"
+@e2 [button] "Back"
+@e3 [text] "Library"
+@e4 [scroll-area] "CATEGORIES" [scrollable]
+  [content below scroll-area hidden]
+@e5 [other] "CATEGORIES"
+@e6 [other] "Edit categories"
+@e7 [button] "Edit categories"
+@e8 [button] "Default category, The category for a new library entry"
+@e9 [button] "Categorized display settings, Show each category with its own sort and filters"
+@e10 [other] "GLOBAL UPDATE"
+@e11 [other] "Update interval, Automatic library update"
+@e12 [button] "Never"
+@e13 [button] "Categories, Choose which categories the global update visits"
+@e14 [button] "Refresh metadata, Update details and covers during a library update"
+@e15 [button] "Smart update, Only update entries that match"
+@e16 [button] "Show updates count badge, A badge on the Updates destination"
+@e17 [button] "Update library now, Start one manual update"

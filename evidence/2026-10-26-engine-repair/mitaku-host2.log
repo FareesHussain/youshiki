@@ -1,0 +1,43 @@
+Note: /Users/farees/dev/indie/youshiki/engine/src/main/java/app/youshiki/Engine.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+[compat] apk=/tmp/ext/mitaku-1.6.4.apk
+[compat] apkSha256=d9ea22bc1a9d413afcfbcb2d9acc259a3b9a008156192676a19da0fef37b602d bytes=86835
+[compat] package=eu.kanade.tachiyomi.extension.all.mitaku version=1.6.4 code=106004 minSdk=26 targetSdk=37 factory=keiyoushi.source.Generated extensionLib={4:1070386381} contentWarning=2
+[compat] signature verified schemes=[v2] signerSha256=9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2
+[compat] repair: missing class eu/kanade/tachiyomi/source/online/HttpSource
+[compat] repair: missing class eu/kanade/tachiyomi/source/online/HttpSource
+[compat] apkSha256After=d9ea22bc1a9d413afcfbcb2d9acc259a3b9a008156192676a19da0fef37b602d
+[compat] dexClasses=19 dex2jar=/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work-mitaku2/dex2jar.jar extensionJar=/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work-mitaku2/extension.jar jarSha256=afae5d5c511cf5f594abc41730745de7e4ff14711a53811bec8718ed2931c605
+[compat] repair dexSites=70 patchedSites=5 patchedClasses=3 ctorsAdded=3
+[compat] FAILED: java.lang.VerifyError: Call to wrong <init> method
+Exception Details:
+  Location:
+    h.<init>()V @9: invokespecial
+  Reason:
+    Type 'e' (constant pool 14) is not assignable to 'eu/kanade/tachiyomi/source/online/HttpSource' (constant pool 17)
+  Bytecode:
+    0000000: 2ab7 000c bb00 0e59 2ab7 0011 4d12 0412
+    0000010: 13b6 0019 4c2b 04b6 001f 2b2a 2cb6 0025
+    0000020: 2abb 0027 592a b700 11b8 002d b500 2fbb
+    0000030: 0031 5903 b700 3357 bb00 3559 03b7 0038
+    0000040: 572a bb00 3a59 b700 3bb5 003d b1       
+
+java.lang.VerifyError: Call to wrong <init> method
+Exception Details:
+  Location:
+    h.<init>()V @9: invokespecial
+  Reason:
+    Type 'e' (constant pool 14) is not assignable to 'eu/kanade/tachiyomi/source/online/HttpSource' (constant pool 17)
+  Bytecode:
+    0000000: 2ab7 000c bb00 0e59 2ab7 0011 4d12 0412
+    0000010: 13b6 0019 4c2b 04b6 001f 2b2a 2cb6 0025
+    0000020: 2abb 0027 592a b700 11b8 002d b500 2fbb
+    0000030: 0031 5903 b700 3357 bb00 3559 03b7 0038
+    0000040: 572a bb00 3a59 b700 3bb5 003d b1       
+
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:561)
+	at dev.youshiki.compat.CompatHarness.runFixture(CompatHarness.java:320)
+	at dev.youshiki.compat.CompatHarness.run(CompatHarness.java:125)
+	at dev.youshiki.compat.CompatHarness.main(CompatHarness.java:96)
+[compat] report=/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work-mitaku2/report.json

@@ -1,0 +1,15 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 12 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Dismiss"
+@e3 [other] "Default tab"
+@e4 [other] "Last opened tab"
+@e5 [scroll-area] [scrollable]
+@e6 [button] "Last opened tab" [selected]
+@e7 [button] "Library"
+@e8 [button] "Updates"
+@e9 [button] "Browse"
+@e10 [button] "History"
+@e11 [button] "More"
+@e12 [button] "Cancel"

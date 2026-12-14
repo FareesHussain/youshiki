@@ -1,0 +1,352 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "label": "Youshiki",
+        "type": "Application",
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "height": 896,
+          "y": 0
+        },
+        "hittable": false,
+        "index": 0,
+        "depth": 0,
+        "enabled": true,
+        "ref": "e1"
+      },
+      {
+        "identifier": "topbar.back",
+        "label": "Back",
+        "type": "Button",
+        "rect": {
+          "width": 44,
+          "x": 20,
+          "height": 44,
+          "y": 48
+        },
+        "hittable": true,
+        "index": 1,
+        "depth": 4,
+        "parentIndex": 0,
+        "enabled": true,
+        "ref": "e2"
+      },
+      {
+        "label": "Reader",
+        "type": "StaticText",
+        "rect": {
+          "width": 63.5,
+          "x": 175.5,
+          "height": 44,
+          "y": 48
+        },
+        "hittable": true,
+        "index": 2,
+        "depth": 4,
+        "parentIndex": 0,
+        "enabled": true,
+        "ref": "e3"
+      },
+      {
+        "label": "READER",
+        "type": "ScrollView",
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "height": 896,
+          "y": 0
+        },
+        "hittable": true,
+        "index": 3,
+        "depth": 3,
+        "parentIndex": 0,
+        "hiddenContentBelow": true,
+        "enabled": true,
+        "ref": "e4"
+      },
+      {
+        "label": "READER",
+        "type": "Other",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 792,
+          "y": 104
+        },
+        "hittable": false,
+        "index": 4,
+        "depth": 4,
+        "parentIndex": 3,
+        "enabled": true,
+        "ref": "e5"
+      },
+      {
+        "label": "Reading mode, Default for every series",
+        "type": "Other",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 553.5,
+          "y": 126.5
+        },
+        "hittable": true,
+        "index": 5,
+        "depth": 6,
+        "parentIndex": 4,
+        "enabled": true,
+        "ref": "e6"
+      },
+      {
+        "identifier": "settings.reader.mode",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 72,
+          "y": 126.5
+        },
+        "type": "Button",
+        "hittable": true,
+        "index": 6,
+        "depth": 7,
+        "parentIndex": 5,
+        "enabled": true,
+        "value": "Right to left",
+        "ref": "e7",
+        "inheritsLabel": true
+      },
+      {
+        "identifier": "settings.reader.doubleTapSpeed",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 72,
+          "y": 206.5
+        },
+        "type": "Button",
+        "label": "Double tap animation",
+        "hittable": true,
+        "index": 7,
+        "depth": 7,
+        "parentIndex": 5,
+        "enabled": true,
+        "value": "Normal",
+        "ref": "e8"
+      },
+      {
+        "identifier": "settings.reader.showModeToast",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 72,
+          "y": 286.5
+        },
+        "type": "Button",
+        "label": "Show reading mode, Show a toast when the mode changes",
+        "hittable": true,
+        "index": 8,
+        "depth": 7,
+        "parentIndex": 5,
+        "enabled": true,
+        "value": "On",
+        "ref": "e9"
+      },
+      {
+        "identifier": "settings.reader.navigationOverlay",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 72,
+          "y": 366.5
+        },
+        "type": "Button",
+        "label": "Show navigation overlay, Show the tap zones when the reader opens",
+        "hittable": true,
+        "index": 9,
+        "depth": 7,
+        "parentIndex": 5,
+        "enabled": true,
+        "value": "Off",
+        "ref": "e10"
+      },
+      {
+        "identifier": "settings.reader.classicStart",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 73.5,
+          "y": 446.5
+        },
+        "type": "Button",
+        "label": "Classic start button, Show a floating Start Reading button on the manga details screen.",
+        "hittable": true,
+        "index": 10,
+        "depth": 7,
+        "parentIndex": 5,
+        "enabled": true,
+        "value": "Off",
+        "ref": "e11"
+      },
+      {
+        "identifier": "settings.reader.pageTransitions",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 72,
+          "y": 528
+        },
+        "type": "Button",
+        "label": "Page transitions",
+        "hittable": true,
+        "index": 11,
+        "depth": 7,
+        "parentIndex": 5,
+        "enabled": true,
+        "value": "On",
+        "ref": "e12"
+      },
+      {
+        "identifier": "settings.reader.loadAheadWiFi",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 72,
+          "y": 608
+        },
+        "type": "Button",
+        "label": "Load ahead only on Wi-Fi, Save mobile data while reading",
+        "hittable": true,
+        "index": 12,
+        "depth": 7,
+        "parentIndex": 5,
+        "enabled": true,
+        "value": "On",
+        "ref": "e13"
+      },
+      {
+        "label": "DISPLAY",
+        "type": "Other",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 192,
+          "y": 704
+        },
+        "hittable": false,
+        "index": 13,
+        "depth": 5,
+        "parentIndex": 4,
+        "enabled": true,
+        "ref": "e14"
+      },
+      {
+        "label": "Rotation",
+        "type": "Other",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 169.5,
+          "y": 726.5
+        },
+        "hittable": false,
+        "index": 14,
+        "depth": 6,
+        "parentIndex": 13,
+        "enabled": true,
+        "ref": "e15"
+      },
+      {
+        "identifier": "settings.reader.orientation",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 72,
+          "y": 726.5
+        },
+        "type": "Button",
+        "label": "Rotation",
+        "hittable": true,
+        "index": 15,
+        "depth": 7,
+        "parentIndex": 14,
+        "enabled": true,
+        "value": "Free",
+        "ref": "e16"
+      },
+      {
+        "identifier": "settings.reader.background",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 72,
+          "y": 806.5
+        },
+        "type": "Button",
+        "label": "Reader theme",
+        "hittable": true,
+        "index": 16,
+        "depth": 7,
+        "parentIndex": 14,
+        "enabled": true,
+        "value": "Black",
+        "ref": "e17"
+      },
+      {
+        "identifier": "settings.reader.fullscreen",
+        "rect": {
+          "width": 374,
+          "x": 20,
+          "height": 9.5,
+          "y": 886.5
+        },
+        "type": "Button",
+        "label": "Fullscreen, Hide the status bar while reading",
+        "hittable": false,
+        "index": 17,
+        "depth": 7,
+        "parentIndex": 14,
+        "enabled": true,
+        "value": "On",
+        "ref": "e18"
+      }
+    ],
+    "truncated": false,
+    "appName": "app.farees.youshiki",
+    "appBundleId": "app.farees.youshiki",
+    "visibility": {
+      "partial": true,
+      "visibleNodeCount": 18,
+      "totalNodeCount": 18,
+      "reasons": [
+        "scroll-hidden-below"
+      ]
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 329.87499237060547,
+        "presentationMs": 0.4030466079711914
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 28,
+        "p50Ms": 502,
+        "p95Ms": 520,
+        "maxMs": 6688,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 28
+        }
+      }
+    },
+    "refsGeneration": 841273
+  }
+}

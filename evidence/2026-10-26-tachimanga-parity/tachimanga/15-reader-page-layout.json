@@ -1,0 +1,218 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "height": 896,
+          "width": 414,
+          "x": 0,
+          "y": 0
+        },
+        "index": 0,
+        "label": "Tachimanga",
+        "ref": "e1"
+      },
+      {
+        "depth": 1,
+        "enabled": true,
+        "type": "Other",
+        "hittable": true,
+        "rect": {
+          "height": 896,
+          "width": 414,
+          "x": 0,
+          "y": 0
+        },
+        "parentIndex": 0,
+        "index": 1,
+        "label": "Dismiss",
+        "ref": "e2"
+      },
+      {
+        "index": 2,
+        "parentIndex": 1,
+        "depth": 2,
+        "type": "Other",
+        "enabled": true,
+        "label": "Page Layout",
+        "hittable": true,
+        "rect": {
+          "height": 896,
+          "width": 414,
+          "x": 0,
+          "y": 0
+        },
+        "ref": "e3"
+      },
+      {
+        "index": 3,
+        "parentIndex": 2,
+        "depth": 4,
+        "type": "Other",
+        "enabled": true,
+        "label": "Page Layout only takes effect in paging reading mode.",
+        "hittable": true,
+        "rect": {
+          "height": 332,
+          "width": 334,
+          "x": 40,
+          "y": 281
+        },
+        "ref": "e4"
+      },
+      {
+        "index": 4,
+        "parentIndex": 3,
+        "depth": 5,
+        "type": "ScrollView",
+        "enabled": true,
+        "hittable": true,
+        "rect": {
+          "height": 332,
+          "width": 334,
+          "x": 40,
+          "y": 281
+        },
+        "ref": "e5"
+      },
+      {
+        "index": 5,
+        "parentIndex": 3,
+        "depth": 5,
+        "type": "Button",
+        "enabled": true,
+        "label": "Single Page",
+        "selected": true,
+        "hittable": true,
+        "rect": {
+          "height": 56,
+          "y": 323,
+          "width": 334,
+          "x": 40
+        },
+        "ref": "e6"
+      },
+      {
+        "index": 6,
+        "parentIndex": 3,
+        "depth": 5,
+        "type": "Button",
+        "enabled": true,
+        "label": "Double Page",
+        "hittable": true,
+        "rect": {
+          "height": 56,
+          "y": 379,
+          "width": 334,
+          "x": 40
+        },
+        "ref": "e7"
+      },
+      {
+        "index": 7,
+        "parentIndex": 3,
+        "depth": 5,
+        "type": "Button",
+        "enabled": true,
+        "label": "Automatic",
+        "hittable": true,
+        "rect": {
+          "height": 56,
+          "y": 435,
+          "width": 334,
+          "x": 40
+        },
+        "ref": "e8"
+      },
+      {
+        "index": 8,
+        "value": "0",
+        "depth": 5,
+        "type": "Switch",
+        "enabled": false,
+        "label": "Separate first page",
+        "parentIndex": 3,
+        "hittable": false,
+        "rect": {
+          "height": 56,
+          "y": 501,
+          "width": 314,
+          "x": 50
+        },
+        "ref": "e9"
+      },
+      {
+        "index": 9,
+        "value": "0",
+        "depth": 5,
+        "type": "Switch",
+        "enabled": false,
+        "label": "Invert double pages",
+        "parentIndex": 3,
+        "hittable": false,
+        "rect": {
+          "height": 56,
+          "y": 557,
+          "width": 314,
+          "x": 50
+        },
+        "ref": "e10"
+      },
+      {
+        "index": 10,
+        "parentIndex": 2,
+        "depth": 4,
+        "type": "Button",
+        "enabled": true,
+        "label": "Cancel",
+        "hittable": true,
+        "rect": {
+          "height": 48,
+          "y": 621,
+          "width": 70.94717407226562,
+          "x": 279.0528259277344
+        },
+        "ref": "e11"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 11,
+      "totalNodeCount": 11,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 203.11009883880615,
+        "presentationMs": 0.45692920684814453
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 124,
+        "p50Ms": 435,
+        "p95Ms": 515,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 124
+        }
+      }
+    },
+    "refsGeneration": 626381
+  }
+}

@@ -1,0 +1,676 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.webtoons/106002/extension.apk",
+    "sha256": "8a9842dc5db97f9d3939a35eb819b154d5805a5338f5e35706d62bd3f0476079",
+    "bytes": 62811,
+    "package": "eu.kanade.tachiyomi.extension.all.webtoons",
+    "versionName": "1.6.2",
+    "versionCode": 106002,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "0",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "8a9842dc5db97f9d3939a35eb819b154d5805a5338f5e35706d62bd3f0476079"
+  },
+  "conversion": {
+    "dexClasses": 51,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=168 patchedSites=11 patchedClasses=11 ctorsAdded=11",
+    "jarSha256": "b3722c0ae258335552b9669d6f3f646df35f40d940fe2053c23fcad0e4ec69da",
+    "jarBytes": 82549
+  },
+  "sources": [
+    {
+      "class": "l",
+      "name": "Webtoons.com",
+      "lang": "en",
+      "id": 2522335540328470744,
+      "baseUrl": "https://www.webtoons.com"
+    },
+    {
+      "class": "l",
+      "name": "Webtoons.com",
+      "lang": "id",
+      "id": 8749627068478740298,
+      "baseUrl": "https://www.webtoons.com"
+    },
+    {
+      "class": "l",
+      "name": "Webtoons.com",
+      "lang": "th",
+      "id": 3330861233813615504,
+      "baseUrl": "https://www.webtoons.com"
+    },
+    {
+      "class": "l",
+      "name": "Webtoons.com",
+      "lang": "es",
+      "id": 8664735734660636295,
+      "baseUrl": "https://www.webtoons.com"
+    },
+    {
+      "class": "l",
+      "name": "Webtoons.com",
+      "lang": "fr",
+      "id": 8251758253314457060,
+      "baseUrl": "https://www.webtoons.com"
+    },
+    {
+      "class": "l",
+      "name": "Webtoons.com",
+      "lang": "zh-Hant",
+      "id": 2959982438613576472,
+      "baseUrl": "https://www.webtoons.com"
+    },
+    {
+      "class": "l",
+      "name": "Webtoons.com",
+      "lang": "de",
+      "id": 1486822823904297379,
+      "baseUrl": "https://www.webtoons.com"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 24,
+    "hasNextPage": false,
+    "first": [
+      "Osora | /en/fantasy/osora/list?title_no=6202",
+      "Tears on a Withered Flower | /en/romance/tears-on-a-withered-flower/list?title_no=8135",
+      "Sea of Thieves: The Last Bite | /en/action/sea-of-thieves/list?title_no=9374",
+      "Love 4 a Walk | /en/romance/love-4-a-walk/list?title_no=6278",
+      "A Spell for a Smith | /en/fantasy/a-spell-for-a-smith/list?title_no=6078",
+      "A Wimp’s Tower Strategy Guide | /en/action/a-wimps-tower-strategy-guide/list?title_no=9701",
+      "The Mafia Nanny | /en/romance/the-mafia-nanny/list?title_no=5879",
+      "Surviving the Game as a Barbarian | /en/fantasy/surviving-the-game-as-a-barbarian/list?title_no=5515",
+      "The Regressed Mercenary Has a Plan | /en/action/the-regressed-mercenary-has-a-plan/list?title_no=7261",
+      "unOrdinary | /en/super-hero/unordinary/list?title_no=679"
+    ]
+  },
+  "details": {
+    "title": "Osora",
+    "url": "/en/fantasy/osora/list?title_no=6202",
+    "author": "ToniRenea",
+    "artist": "",
+    "status": 1,
+    "genres": "Fantasy",
+    "description": "Prince Osora is destined to rule over the Calaveras Kingdom in a life planned out by his family since birth, when his father presented him to the kingdom as male. However, the magic-wielding race called Sergos has a different plan for Osora: to use him as collateral in war with the humans. Bound by what others force him to be and trapped in a love triangle between a promised fiancée and his childhood best friend, Osora must recreate his own story. This series contains themes regarding sexuality, gender identity, homophobia, transphobia, and other prejudices."
+  },
+  "chapters": {
+    "count": 123,
+    "first": [
+      {
+        "name": "(S2) Chapter 123 (ch. 123)",
+        "url": "/en/fantasy/osora/s2-chapter-123/viewer?title_no=6202&episode_no=123",
+        "number": 123.0,
+        "dateUpload": 1792630818000
+      },
+      {
+        "name": "(S2) Chapter 122 (ch. 122)",
+        "url": "/en/fantasy/osora/s2-chapter-122/viewer?title_no=6202&episode_no=122",
+        "number": 122.0,
+        "dateUpload": 1792026016000
+      },
+      {
+        "name": "(S2) Chapter 121 (ch. 121)",
+        "url": "/en/fantasy/osora/s2-chapter-121/viewer?title_no=6202&episode_no=121",
+        "number": 121.0,
+        "dateUpload": 1791421218000
+      },
+      {
+        "name": "(S2) Chapter 120 (ch. 120)",
+        "url": "/en/fantasy/osora/s2-chapter-120/viewer?title_no=6202&episode_no=120",
+        "number": 120.0,
+        "dateUpload": 1790816418000
+      },
+      {
+        "name": "(S2) Chapter 119 (ch. 119)",
+        "url": "/en/fantasy/osora/s2-chapter-119/viewer?title_no=6202&episode_no=119",
+        "number": 119.0,
+        "dateUpload": 1790211618000
+      },
+      {
+        "name": "(S2) Chapter 118 (ch. 118)",
+        "url": "/en/fantasy/osora/s2-chapter-118/viewer?title_no=6202&episode_no=118",
+        "number": 118.0,
+        "dateUpload": 1789606821000
+      },
+      {
+        "name": "(S2) Chapter 117 (ch. 117)",
+        "url": "/en/fantasy/osora/s2-chapter-117/viewer?title_no=6202&episode_no=117",
+        "number": 117.0,
+        "dateUpload": 1789002020000
+      },
+      {
+        "name": "(S2) Chapter 116 (ch. 116)",
+        "url": "/en/fantasy/osora/s2-chapter-116/viewer?title_no=6202&episode_no=116",
+        "number": 116.0,
+        "dateUpload": 1788397218000
+      },
+      {
+        "name": "(S2) Chapter 115 (ch. 115)",
+        "url": "/en/fantasy/osora/s2-chapter-115/viewer?title_no=6202&episode_no=115",
+        "number": 115.0,
+        "dateUpload": 1786586160000
+      },
+      {
+        "name": "(S2) Chapter 114 (ch. 114)",
+        "url": "/en/fantasy/osora/s2-chapter-114/viewer?title_no=6202&episode_no=114",
+        "number": 114.0,
+        "dateUpload": 1785978018000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "(S2) Chapter 123 (ch. 123)",
+    "count": 92,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_79/1789599450780UtpHx_JPEG/17895994507463539_Osora_Chapter_123_0001.jpg?type=q90"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_65/1789599450977we3h5_JPEG/1789599450958668_Osora_Chapter_123_0002.jpg?type=q90"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_262/1789599450047xuB2m_JPEG/1789599450022433_Osora_Chapter_123_0003.jpg?type=q90"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_205/1789599450330vVshl_JPEG/17895994502915781_Osora_Chapter_123_0004.jpg?type=q90"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_158/1789599450565vrk1x_JPEG/17895994505374132_Osora_Chapter_123_0005.jpg?type=q90"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_102/1789599449971UG5m3_JPEG/17895994499486998_Osora_Chapter_123_0006.jpg?type=q90"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_86/1789599450274hgPQF_JPEG/17895994502535694_Osora_Chapter_123_0007.jpg?type=q90"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_98/17895994504765fUrp_JPEG/17895994504609574_Osora_Chapter_123_0008.jpg?type=q90"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_117/1789599450390rS01G_JPEG/17895994503734435_Osora_Chapter_123_0009.jpg?type=q90"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_68/17895994505812laOj_JPEG/17895994505567236_Osora_Chapter_123_0010.jpg?type=q90"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_97/1789599450965fbqdx_JPEG/17895994509265234_Osora_Chapter_123_0011.jpg?type=q90"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_14/1789599450561GFCMJ_JPEG/17895994505411390_Osora_Chapter_123_0012.jpg?type=q90"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_177/1789599450937p6sff_JPEG/17895994509101980_Osora_Chapter_123_0013.jpg?type=q90"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_43/1789599451200GKjEr_JPEG/17895994511712988_Osora_Chapter_123_0014.jpg?type=q90"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_158/1789599449858l7F9g_JPEG/17895994498347172_Osora_Chapter_123_0015.jpg?type=q90"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_136/1789599450086Uhsp3_JPEG/17895994500565538_Osora_Chapter_123_0016.jpg?type=q90"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_222/1789599450345M2mtw_JPEG/17895994503281570_Osora_Chapter_123_0017.jpg?type=q90"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_152/1789599451205IV64A_JPEG/17895994511747754_Osora_Chapter_123_0018.jpg?type=q90"
+      },
+      {
+        "index": 18,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_49/17895994514863cFRK_JPEG/17895994514617813_Osora_Chapter_123_0019.jpg?type=q90"
+      },
+      {
+        "index": 19,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_131/17895994516899pMUS_JPEG/17895994516632368_Osora_Chapter_123_0020.jpg?type=q90"
+      },
+      {
+        "index": 20,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_65/1789599450697Q0V2v_JPEG/17895994506689859_Osora_Chapter_123_0021.jpg?type=q90"
+      },
+      {
+        "index": 21,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_285/1789599451036JRE4Y_JPEG/17895994510173734_Osora_Chapter_123_0022.jpg?type=q90"
+      },
+      {
+        "index": 22,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_291/1789599451245oX9JV_JPEG/17895994512392434_Osora_Chapter_123_0023.jpg?type=q90"
+      },
+      {
+        "index": 23,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_152/17895994513868UFEd_JPEG/1789599451362340_Osora_Chapter_123_0024.jpg?type=q90"
+      },
+      {
+        "index": 24,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_294/1789599451620qL05m_JPEG/17895994515919627_Osora_Chapter_123_0025.jpg?type=q90"
+      },
+      {
+        "index": 25,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_243/1789599450697BNFhy_JPEG/17895994506693047_Osora_Chapter_123_0026.jpg?type=q90"
+      },
+      {
+        "index": 26,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_143/1789599450979GCFu4_JPEG/17895994509565452_Osora_Chapter_123_0027.jpg?type=q90"
+      },
+      {
+        "index": 27,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_45/1789599451225DayS3_JPEG/17895994511862712_Osora_Chapter_123_0028.jpg?type=q90"
+      },
+      {
+        "index": 28,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_294/1789599449090bx1Dv_JPEG/17895994490559420_Osora_Chapter_123_0029.jpg?type=q90"
+      },
+      {
+        "index": 29,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_116/17895994493625fHn3_JPEG/17895994493167732_Osora_Chapter_123_0030.jpg?type=q90"
+      },
+      {
+        "index": 30,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_178/17895994496238HNww_JPEG/17895994495869127_Osora_Chapter_123_0031.jpg?type=q90"
+      },
+      {
+        "index": 31,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_173/1789599450014mUjNR_JPEG/17895994499881461_Osora_Chapter_123_0032.jpg?type=q90"
+      },
+      {
+        "index": 32,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_47/1789599450216LimlM_JPEG/17895994502006897_Osora_Chapter_123_0033.jpg?type=q90"
+      },
+      {
+        "index": 33,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_251/1789599450463k30On_JPEG/17895994504251524_Osora_Chapter_123_0034.jpg?type=q90"
+      },
+      {
+        "index": 34,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_73/17895994519184EVHf_JPEG/17895994518937427_Osora_Chapter_123_0035.jpg?type=q90"
+      },
+      {
+        "index": 35,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_99/1789599452278zLzNe_JPEG/17895994522387306_Osora_Chapter_123_0036.jpg?type=q90"
+      },
+      {
+        "index": 36,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_162/17895994525610kqIr_JPEG/17895994525312267_Osora_Chapter_123_0037.jpg?type=q90"
+      },
+      {
+        "index": 37,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_95/1789599451452pUwkE_JPEG/17895994514266911_Osora_Chapter_123_0038.jpg?type=q90"
+      },
+      {
+        "index": 38,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_300/17895994516557O9ik_JPEG/17895994516229888_Osora_Chapter_123_0039.jpg?type=q90"
+      },
+      {
+        "index": 39,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_76/1789599451886YJ4tk_JPEG/17895994518562497_Osora_Chapter_123_0040.jpg?type=q90"
+      },
+      {
+        "index": 40,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_143/1789599451458AcX0y_JPEG/17895994514292309_Osora_Chapter_123_0041.jpg?type=q90"
+      },
+      {
+        "index": 41,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_187/17895994516711HejA_JPEG/1789599451644561_Osora_Chapter_123_0042.jpg?type=q90"
+      },
+      {
+        "index": 42,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_252/17895994519133e4Oc_JPEG/17895994518934280_Osora_Chapter_123_0043.jpg?type=q90"
+      },
+      {
+        "index": 43,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_2/1789599451914xDV4f_JPEG/17895994518686379_Osora_Chapter_123_0044.jpg?type=q90"
+      },
+      {
+        "index": 44,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_96/1789599452274FbbMg_JPEG/17895994522456209_Osora_Chapter_123_0045.jpg?type=q90"
+      },
+      {
+        "index": 45,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_97/17895994525632dNzR_JPEG/17895994525328840_Osora_Chapter_123_0046.jpg?type=q90"
+      },
+      {
+        "index": 46,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_37/1789599449875jCKk3_JPEG/17895994498397224_Osora_Chapter_123_0047.jpg?type=q90"
+      },
+      {
+        "index": 47,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_300/17895994501925pbr3_JPEG/17895994501631457_Osora_Chapter_123_0048.jpg?type=q90"
+      },
+      {
+        "index": 48,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_243/1789599449169tzgGC_JPEG/17895994491268421_Osora_Chapter_123_0049.jpg?type=q90"
+      },
+      {
+        "index": 49,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_257/1789599449384hCtH8_JPEG/17895994493439817_Osora_Chapter_123_0050.jpg?type=q90"
+      },
+      {
+        "index": 50,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_218/1789599449652CXHQA_JPEG/17895994496201513_Osora_Chapter_123_0051.jpg?type=q90"
+      },
+      {
+        "index": 51,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_88/1789599449092crP2M_JPEG/17895994490595029_Osora_Chapter_123_0052.jpg?type=q90"
+      },
+      {
+        "index": 52,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_282/17895994493101ddrg_JPEG/17895994492815214_Osora_Chapter_123_0053.jpg?type=q90"
+      },
+      {
+        "index": 53,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_201/1789599449633VJibn_JPEG/17895994496054507_Osora_Chapter_123_0054.jpg?type=q90"
+      },
+      {
+        "index": 54,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_22/178959944987719c5K_JPEG/17895994498441729_Osora_Chapter_123_0055.jpg?type=q90"
+      },
+      {
+        "index": 55,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_96/1789599450296JXRK7_JPEG/17895994502168242_Osora_Chapter_123_0056.jpg?type=q90"
+      },
+      {
+        "index": 56,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_1/1789599450679a5qnD_JPEG/17895994506529_Osora_Chapter_123_0057.jpg?type=q90"
+      },
+      {
+        "index": 57,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_288/1789599449102QUcO7_JPEG/17895994490698706_Osora_Chapter_123_0058.jpg?type=q90"
+      },
+      {
+        "index": 58,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_183/17895994493288jpwl_JPEG/17895994492855753_Osora_Chapter_123_0059.jpg?type=q90"
+      },
+      {
+        "index": 59,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_95/1789599449562nErVs_JPEG/17895994495536177_Osora_Chapter_123_0060.jpg?type=q90"
+      },
+      {
+        "index": 60,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_76/1789599449092ULPsY_JPEG/17895994490649895_Osora_Chapter_123_0061.jpg?type=q90"
+      },
+      {
+        "index": 61,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_124/1789599449332E07RG_JPEG/17895994493026155_Osora_Chapter_123_0062.jpg?type=q90"
+      },
+      {
+        "index": 62,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_273/1789599449622Lgs1d_JPEG/17895994495315507_Osora_Chapter_123_0063.jpg?type=q90"
+      },
+      {
+        "index": 63,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_150/1789599449131zR7Nf_JPEG/17895994490883824_Osora_Chapter_123_0064.jpg?type=q90"
+      },
+      {
+        "index": 64,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_108/1789599449555B6gQu_JPEG/17895994495218751_Osora_Chapter_123_0065.jpg?type=q90"
+      },
+      {
+        "index": 65,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_299/1789599449776vLqG8_JPEG/17895994497592560_Osora_Chapter_123_0066.jpg?type=q90"
+      },
+      {
+        "index": 66,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_29/178959944910948hI2_JPEG/17895994490768729_Osora_Chapter_123_0067.jpg?type=q90"
+      },
+      {
+        "index": 67,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_295/17895994494768Gl5F_JPEG/17895994494411909_Osora_Chapter_123_0068.jpg?type=q90"
+      },
+      {
+        "index": 68,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_170/1789599449745ly4om_JPEG/17895994497262306_Osora_Chapter_123_0069.jpg?type=q90"
+      },
+      {
+        "index": 69,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_259/1789599451880F0Vzo_JPEG/17895994518603614_Osora_Chapter_123_0070.jpg?type=q90"
+      },
+      {
+        "index": 70,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_175/1789599452161GB808_JPEG/17895994521282355_Osora_Chapter_123_0071.jpg?type=q90"
+      },
+      {
+        "index": 71,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_85/1789599451253udn9u_JPEG/17895994512163978_Osora_Chapter_123_0072.jpg?type=q90"
+      },
+      {
+        "index": 72,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_129/1789599451498xtom2_JPEG/17895994514682341_Osora_Chapter_123_0073.jpg?type=q90"
+      },
+      {
+        "index": 73,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_165/17895994516767iJh8_JPEG/17895994516463753_Osora_Chapter_123_0074.jpg?type=q90"
+      },
+      {
+        "index": 74,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_216/1789599450878sMKHv_JPEG/17895994508634994_Osora_Chapter_123_0075.jpg?type=q90"
+      },
+      {
+        "index": 75,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_285/1789599451079pQVCV_JPEG/17895994510424541_Osora_Chapter_123_0076.jpg?type=q90"
+      },
+      {
+        "index": 76,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_287/1789599451283vOW6r_JPEG/17895994512663542_Osora_Chapter_123_0077.jpg?type=q90"
+      },
+      {
+        "index": 77,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_280/1789599451625qD5jS_JPEG/17895994516062447_Osora_Chapter_123_0078.jpg?type=q90"
+      },
+      {
+        "index": 78,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_60/1789599451872nRXQe_JPEG/17895994518459529_Osora_Chapter_123_0079.jpg?type=q90"
+      },
+      {
+        "index": 79,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_32/1789599452121d16Eq_JPEG/17895994520945256_Osora_Chapter_123_0080.jpg?type=q90"
+      },
+      {
+        "index": 80,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_56/17895994497963EM0F_JPEG/17895994497676318_Osora_Chapter_123_0081.jpg?type=q90"
+      },
+      {
+        "index": 81,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_29/1789599450002qE1WK_JPEG/17895994499868379_Osora_Chapter_123_0082.jpg?type=q90"
+      },
+      {
+        "index": 82,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_268/17895994503020vJxi_JPEG/17895994502668813_Osora_Chapter_123_0083.jpg?type=q90"
+      },
+      {
+        "index": 83,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_61/1789599449096mmTPb_JPEG/1789599449064548_Osora_Chapter_123_0084.jpg?type=q90"
+      },
+      {
+        "index": 84,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_19/1789599449302j0sAk_JPEG/17895994492835444_Osora_Chapter_123_0085.jpg?type=q90"
+      },
+      {
+        "index": 85,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_266/1789599449597ivDPz_JPEG/17895994495638630_Osora_Chapter_123_0086.jpg?type=q90"
+      },
+      {
+        "index": 86,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_94/1789599451401uGyB3_JPEG/17895994513824013_Osora_Chapter_123_0087.jpg?type=q90"
+      },
+      {
+        "index": 87,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_98/17895994517246n4F3_JPEG/17895994517142163_Osora_Chapter_123_0088.jpg?type=q90"
+      },
+      {
+        "index": 88,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_62/17895994519187zdAG_JPEG/17895994518782439_Osora_Chapter_123_0089.jpg?type=q90"
+      },
+      {
+        "index": 89,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_292/1789599450494hUqGP_JPEG/17895994504883527_Osora_Chapter_123_0090.jpg?type=q90"
+      },
+      {
+        "index": 90,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_282/1789599450631Yinph_JPEG/17895994506269609_Osora_Chapter_123_0091.jpg?type=q90"
+      },
+      {
+        "index": 91,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260917_132/1789599451070Ujw4N_JPEG/17895994510597090_Osora_Chapter_123_0092.jpg?type=q90"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://webtoon-phinf.pstatic.net/20260917_79/1789599450780UtpHx_JPEG/17895994507463539_Osora_Chapter_123_0001.jpg?type=q90",
+    "bytes": 98723,
+    "sha256": "0027e5bc3d42c9674d5d29484f4e783495d59e9cd62eb051c2d8b65b585579e5",
+    "path": "/tmp/extwork2/all.webtoons/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://www.webtoons.com/",
+      "Origin: https://www.webtoons.com",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "accept-ranges: bytes",
+      "cache-control: max-age=2592000",
+      "content-length: 98723",
+      "content-type: image/jpeg",
+      "expires: Sat, 21 Nov 2026 01:00:25 GMT",
+      "last-modified: Thu, 22 Oct 2026 01:00:25 GMT",
+      "p3p: CP=\"ALL CURa ADMa DEVa TAIa OUR BUS IND PHY ONL UNI PUR FIN COM NAV INT DEM CNT STA POL HEA PRE LOC OTC\"",
+      "referrer-policy: unsafe-url",
+      "server: nfront",
+      "date: Wed, 28 Oct 2026 07:13:01 GMT",
+      "akamai-request-bc: [a=23.62.12.93,b=624620,c=g,n=IN_KA_BANGALORE,o=24309]",
+      "access-control-expose-headers: Content-Length, Server, Cache-Control, Date, Accept-Ranges,Akamai-Request-BC",
+      "access-control-allow-origin: *"
+    ],
+    "setCookie": []
+  },
+  "cookies": [
+    "needGDPR=false; domain=webtoons.com; path=/; expiresAt=1793193179000",
+    "needCCPA=false; domain=webtoons.com; path=/; expiresAt=1793193179000",
+    "needCOPPA=false; domain=webtoons.com; path=/; expiresAt=1793193179000",
+    "countryCode=IN; domain=webtoons.com; path=/; expiresAt=1793193179000"
+  ],
+  "durationMs": 2836
+}

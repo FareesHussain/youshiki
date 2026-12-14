@@ -1,0 +1,31 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 28 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Tab Bar"
+@e3 [other] "More"
+@e4 [button] "More"
+@e5 [other] "Premium Subscribed"
+@e6 [scroll-area] [scrollable]
+@e7 [button] "Premium Subscribed"
+@e8 [button] "General"
+@e9 [button] "Appearance"
+@e10 [button] "Library"
+@e11 [button] "Reader"
+@e12 [button] "Sync"
+@e13 [button] "Tracking"
+@e14 [button] "Extensions"
+@e15 [button] "Backup & Restore"
+@e16 [button] "Security"
+@e17 [button] "Reading Insights"
+@e18 [button] "Downloads"
+@e19 [button] "Share" [covered]
+@e20 [button] "Help" [covered]
+@e21 [button] "About"
+@e22 [tab-bar] "Tab Bar"
+@e23 [other] "Library"
+@e24 [button] "Library"
+@e25 [button] "Updates"
+@e26 [button] "Browse"
+@e27 [button] "History"
+@e28 [button] "More" [selected]

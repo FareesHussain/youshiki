@@ -1,0 +1,15 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 11 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Extension repositories
+1 repository"
+@e3 [navigation-bar] "Back"
+@e4 [button] "Back"
+@e5 [button] "Help"
+@e6 [other] "Extensions"
+@e7 [scroll-area] [scrollable]
+@e8 [button] [same label as parent]
+@e9 [switch] "Show NSFW extensions and sources"
+@e10 [text] "This does not prevent unofficial or potentially incorrectly flagged extensions from surfacing NSFW(18+) content within app"
+@e11 [button] "Source Settings"

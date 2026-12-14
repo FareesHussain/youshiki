@@ -1,0 +1,44 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/all.playmatehunter.apk",
+    "sha256": "581de02d179ed369ba3aba5a14754b2967d509bfacaccab56e31e49b23bd68bd",
+    "bytes": 38532,
+    "package": "eu.kanade.tachiyomi.extension.all.playmatehunter",
+    "versionName": "1.4.1",
+    "versionCode": 1,
+    "minSdk": 21,
+    "targetSdk": 34,
+    "factory": ".PlaymateHunter",
+    "extensionLib": null,
+    "contentWarning": null,
+    "signatureSchemes": [
+      "v1",
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "581de02d179ed369ba3aba5a14754b2967d509bfacaccab56e31e49b23bd68bd"
+  },
+  "conversion": {
+    "dexClasses": 9,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=31 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "8433255d85d362aa08f5b32195683f2585f1eed0351bab638e7317153214fe55",
+    "jarBytes": 32967
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.playmatehunter.PlaymateHunter",
+      "name": "Playmate Hunter",
+      "lang": "all",
+      "id": 1082062847119890629,
+      "baseUrl": "https://pmatehunter.com"
+    }
+  ],
+  "error": "eu.kanade.tachiyomi.network.interceptor.CloudflareChallengeException: https://pmatehunter.com/search/post/elf/mpage/1/",
+  "durationMs": 804
+}

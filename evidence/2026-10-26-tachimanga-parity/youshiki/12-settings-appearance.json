@@ -1,0 +1,330 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "hittable": false,
+        "type": "Application",
+        "label": "Youshiki",
+        "rect": {
+          "width": 414,
+          "y": 0,
+          "x": 0,
+          "height": 896
+        },
+        "index": 0,
+        "depth": 0,
+        "enabled": true,
+        "ref": "e1"
+      },
+      {
+        "identifier": "topbar.back",
+        "label": "Back",
+        "type": "Button",
+        "rect": {
+          "width": 44,
+          "y": 48,
+          "x": 20,
+          "height": 44
+        },
+        "hittable": true,
+        "index": 1,
+        "depth": 4,
+        "parentIndex": 0,
+        "enabled": true,
+        "ref": "e2"
+      },
+      {
+        "hittable": true,
+        "type": "StaticText",
+        "label": "Appearance",
+        "rect": {
+          "width": 107.5,
+          "y": 48,
+          "x": 153.5,
+          "height": 44
+        },
+        "index": 2,
+        "depth": 4,
+        "parentIndex": 0,
+        "enabled": true,
+        "ref": "e3"
+      },
+      {
+        "hittable": true,
+        "type": "ScrollView",
+        "label": "THEME",
+        "rect": {
+          "width": 414,
+          "y": 0,
+          "x": 0,
+          "height": 896
+        },
+        "index": 3,
+        "depth": 3,
+        "parentIndex": 0,
+        "enabled": true,
+        "ref": "e4"
+      },
+      {
+        "hittable": true,
+        "type": "Other",
+        "label": "THEME",
+        "rect": {
+          "width": 374,
+          "y": 104,
+          "x": 20,
+          "height": 775.5
+        },
+        "index": 4,
+        "depth": 4,
+        "parentIndex": 3,
+        "enabled": true,
+        "ref": "e5"
+      },
+      {
+        "hittable": true,
+        "type": "Other",
+        "label": "Theme, The colour palette",
+        "rect": {
+          "width": 374,
+          "y": 126.5,
+          "x": 20,
+          "height": 296
+        },
+        "index": 5,
+        "depth": 6,
+        "parentIndex": 4,
+        "enabled": true,
+        "ref": "e6"
+      },
+      {
+        "identifier": "settings.appearance.theme",
+        "rect": {
+          "width": 374,
+          "y": 126.5,
+          "x": 20,
+          "height": 72
+        },
+        "type": "Button",
+        "hittable": true,
+        "index": 6,
+        "depth": 7,
+        "parentIndex": 5,
+        "enabled": true,
+        "value": "Catppuccin",
+        "ref": "e7",
+        "inheritsLabel": true
+      },
+      {
+        "identifier": "settings.appearance.mode",
+        "rect": {
+          "width": 374,
+          "y": 206.5,
+          "x": 20,
+          "height": 72
+        },
+        "type": "Button",
+        "label": "Theme mode, System, light or dark",
+        "hittable": true,
+        "index": 7,
+        "depth": 7,
+        "parentIndex": 5,
+        "enabled": true,
+        "value": "Dark",
+        "ref": "e8"
+      },
+      {
+        "identifier": "settings.appearance.trueBlack",
+        "rect": {
+          "width": 374,
+          "y": 286.5,
+          "x": 20,
+          "height": 73.5
+        },
+        "type": "Button",
+        "label": "Pure black dark mode, Black background and white text in the dark scheme",
+        "hittable": true,
+        "index": 8,
+        "depth": 7,
+        "parentIndex": 5,
+        "enabled": true,
+        "value": "Off",
+        "ref": "e9"
+      },
+      {
+        "identifier": "settings.info.appearance.themeInfo",
+        "label": "All Mihon palettes are available. Dynamic uses the system colours. The owner default is Catppuccin dark.",
+        "type": "Cell",
+        "rect": {
+          "width": 374,
+          "y": 368,
+          "x": 20,
+          "height": 54.5
+        },
+        "hittable": true,
+        "index": 9,
+        "depth": 7,
+        "parentIndex": 5,
+        "enabled": true,
+        "ref": "e10"
+      },
+      {
+        "hittable": true,
+        "type": "Other",
+        "label": "DISPLAY",
+        "rect": {
+          "width": 374,
+          "y": 446.5,
+          "x": 20,
+          "height": 433
+        },
+        "index": 10,
+        "depth": 5,
+        "parentIndex": 4,
+        "enabled": true,
+        "ref": "e11"
+      },
+      {
+        "hittable": true,
+        "type": "Other",
+        "label": "App language, Native Mihon translations. Restart-free rebuild.",
+        "rect": {
+          "width": 374,
+          "y": 469,
+          "x": 20,
+          "height": 410.5
+        },
+        "index": 11,
+        "depth": 6,
+        "parentIndex": 10,
+        "enabled": true,
+        "ref": "e12"
+      },
+      {
+        "identifier": "settings.appearance.language",
+        "rect": {
+          "width": 374,
+          "y": 469,
+          "x": 20,
+          "height": 87.5
+        },
+        "type": "Button",
+        "hittable": true,
+        "index": 12,
+        "depth": 7,
+        "parentIndex": 11,
+        "enabled": true,
+        "value": "System",
+        "ref": "e13",
+        "inheritsLabel": true
+      },
+      {
+        "identifier": "settings.appearance.tablet",
+        "rect": {
+          "width": 374,
+          "y": 564.5,
+          "x": 20,
+          "height": 73.5
+        },
+        "type": "Button",
+        "label": "Tablet UI, Automatic follows the window size",
+        "hittable": true,
+        "index": 13,
+        "depth": 7,
+        "parentIndex": 11,
+        "enabled": true,
+        "value": "Auto",
+        "ref": "e14"
+      },
+      {
+        "identifier": "settings.appearance.dateFormat",
+        "rect": {
+          "width": 374,
+          "y": 646,
+          "x": 20,
+          "height": 73.5
+        },
+        "type": "Button",
+        "label": "Date format, Used by history, updates and manga details",
+        "hittable": true,
+        "index": 14,
+        "depth": 7,
+        "parentIndex": 11,
+        "enabled": true,
+        "value": "Default (26/10/26)",
+        "ref": "e15"
+      },
+      {
+        "identifier": "settings.appearance.relativeTime",
+        "rect": {
+          "width": 374,
+          "y": 727.5,
+          "x": 20,
+          "height": 72
+        },
+        "type": "Button",
+        "label": "Relative timestamps, Show “Today” instead of the date",
+        "hittable": true,
+        "index": 15,
+        "depth": 7,
+        "parentIndex": 11,
+        "enabled": true,
+        "value": "On",
+        "ref": "e16"
+      },
+      {
+        "identifier": "settings.appearance.imagesInDescription",
+        "rect": {
+          "width": 374,
+          "y": 807.5,
+          "x": 20,
+          "height": 72
+        },
+        "type": "Button",
+        "label": "Images in description, Render images inside a manga description",
+        "hittable": true,
+        "index": 16,
+        "depth": 7,
+        "parentIndex": 11,
+        "enabled": true,
+        "value": "On",
+        "ref": "e17"
+      }
+    ],
+    "truncated": false,
+    "appName": "app.farees.youshiki",
+    "appBundleId": "app.farees.youshiki",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 17,
+      "totalNodeCount": 17,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 243.57497692108154,
+        "presentationMs": 0.34797191619873047
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 3,
+        "p50Ms": 397,
+        "p95Ms": 6688,
+        "maxMs": 6688,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 3
+        }
+      }
+    },
+    "refsGeneration": 841248
+  }
+}

@@ -1,0 +1,65 @@
+2026-12-14 combined 10000x UX pass verification (workers Reader/Library/Browse/Detail/Settings)
+
+Steps run in order:
+1. xcodegen generate — OK.
+2. xcodebuild Debug generic/platform=iOS, derivedDataPath build/dd-verify2.
+   Build 1 FAILED: 6 errors, all invented/nonexistent API names from workers:
+     - UIView.AnimationOptions.transitionCrossFade (x4 sites: YKDetailComponents x2,
+       YKDownloadsViewController x2; real API is .transitionCrossDissolve, already used
+       elsewhere in repo) and .transitionCrossfade (YKReaderSettingsSheet x1)
+     - UIAccessibility.Notification.pageChanged (YKGalleryPreviewController, YKReaderViewController)
+     - CGContext.fill(CGPath) no exact match (YKReaderChromeView tap-zone overlay draw)
+   Plus 3 NEW warnings: contentEdgeInsets deprecated x2 (YKEmptyStateView, YKReaderPageView),
+   main-actor transform mutation in Sendable completion (YKBrowseCells pin pop).
+   Fixes (minimal, verifier):
+     - transitionCrossFade/transitionCrossfade -> transitionCrossDissolve (5 sites, 3 files)
+     - .pageChanged -> .announcement (2 sites)
+     - context.fill(path) -> context.addPath(path); context.fillPath()
+     - contentEdgeInsets -> configuration.contentInsets applied only if a configuration exists
+       (the deprecated property is ignored under UIButtonConfiguration, so no visual change
+       where configuration is nil)
+     - YKBrowseCells: dropped redundant animate completion (final keyframe already identity)
+     - YKSettingsDetailViewController: UITraitCollection(traitsFrom:) deprecated -> 
+       traitCollection.modifyingTraits { $0.userInterfaceStyle = ... } (1 new warning, found build 2)
+   Clean rebuild (clean build, build-generic-clean.log): BUILD SUCCEEDED.
+   Warnings: 993 primary = 992 libdevice.a baseline + 1 AppIntents metadata note. Delta vs
+   993 baseline: 0 new warnings.
+3. ui-lint: clean, exit 0, BOTH harness paths (Downloads/ios-harness and .omp node_modules).
+4. Host ReaderBehaviorCheck (command from file header): BUILD_EXIT 0, RUN_EXIT 0,
+   "ReaderBehaviorCheck: 235 checks passed" — matches expectation.
+
+Device (iPhone 11, UDID 00008030-001524113E51402E):
+- devicectl list devices: "available (paired)"; device info details: Device State: connected,
+  wired, paired. So it WAS connected.
+- Build for UDID (build/dd-verify2): BUILD SUCCEEDED.
+- devicectl install over existing app (data preserved, no wipe): OK. Owner library intact
+  on launch (Default 12, categories, covers) — see 01-library-launch.png.
+- agent-device runner initially failed signing ("No Accounts"/no profile); fixed by restarting
+  its daemon with AGENT_DEVICE_IOS_TEAM_ID=JVVUN7BSSF. Then semantic taps worked.
+Checks:
+- Library: renders with owner data; tap Frieren cell -> detail opens (press path works,
+  02-detail-frieren.png). Long-press -> selection mode ("1 Selected", 10-library-press.png).
+  Transient press highlight / cover crossfade animation is not capturable in stills — not
+  visually verified (code present, builds; host checks pass).
+- Detail: Frieren detail renders fully (147 chapters, Resume pill); a relaunch also restored
+  a Byoru detail which renders fully (06-relaunch-library.png).
+- Reader: Resume opened Frieren at 35/39. Saved mode is the gallery/strip mode, so paged
+  swipe-left did nothing; fling-up advanced through pages and crossed THREE chapter
+  boundaries (39 -> 36 -> 34 -> 18 pages) — next-chapter advance works in strip mode
+  (03/04/05 screenshots). Strict *paged-mode* swipe-to-next-chapter was NOT re-proven on
+  device (mode not switched); host ReaderBehaviorCheck 235 covers paged logic.
+  Gallery Frieren opens/renders ✓. Note: exiting the reader via synthetic Close/back taps
+  did not dismiss under agent-device (automation artifact suspected; relaunch worked) —
+  worth a manual finger check. Reading spot-check updated Frieren progress as any read does.
+- Settings: More tab renders; row anatomy (icon tile, title, subtitle, chevron/toggle)
+  visible (07-more-tab.png). All settings list renders (08-settings.png). Appearance opens
+  and renders theme grid + Dark pills + toggles (09-appearance.png) — exercises the
+  UITraitCollection fix.
+  DEFECT spotted in 08-settings.png: some All-settings row titles are truncated to stubs
+  ("D", "Tr...", "Data and s...", "Security and priv...", "Ad...") — title looks squeezed
+  by the subtitle in YKSettingsDetailViewController rows. Not fixed (out of compile/warning
+  scope); settings worker should look.
+
+No TestFlight upload. No commit. Data not wiped.
+Remaining risks: paged-mode next-chapter on device; press/crossfade animation visual;
+reader exit under synthetic taps; settings title truncation; Release config not built.

@@ -1,0 +1,1677 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00C5C24FFB3AA4406C185BA3 /* YKReaderPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D834C6CF374C311BBBF3FF /* YKReaderPageView.swift */; };
+		012147F9C817A1C2C8E559A3 /* YKLibraryQuery.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC925B0C4C0F7343808A9E9C /* YKLibraryQuery.swift */; };
+		01293FBB0533A27175A1B737 /* YKAppLockController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39F0BA5140BCE25B5B7049A4 /* YKAppLockController.swift */; };
+		022CDE668A9C756A4EC303E6 /* YKControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 713CD83F7179C6257D25F676 /* YKControls.swift */; };
+		039AB231B844212099128ADB /* YKAppIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF4333A972E27BD36DCA32CD /* YKAppIcon.swift */; };
+		0556D01549F7BCFCBBF50E97 /* YKTrackerBangumiProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79EAC52558D92B9E4B2771DD /* YKTrackerBangumiProvider.swift */; };
+		05B0B048E0C09F4EA5E02453 /* YKReaderChromeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80768DC7FF430BE61E574819 /* YKReaderChromeView.swift */; };
+		062D6721497DE99E76C741C3 /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC7A2E3987782BB54BC607BA /* LibraryStore.swift */; };
+		06CAB8C342041083D16CDC6B /* Roboto-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 86D3A4845857C51B85DC37BE /* Roboto-Regular.ttf */; };
+		092A0AA7F395B7531B4B514D /* YKFeedViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1265BF5EC1FA7FAB606B0EB4 /* YKFeedViewController.swift */; };
+		09856593C79E671E220C1E6C /* YKTrackingModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC3AD565095754C619FD2355 /* YKTrackingModels.swift */; };
+		098969304BA78435DABABA8A /* JSONFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ECCDE2FBBEE7EB1B495A4AF /* JSONFile.swift */; };
+		0C3A47CF2784C674F38A991C /* YKAppLockSecretStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9961F87F6AE92E7DA0EDAD84 /* YKAppLockSecretStore.swift */; };
+		0C5618E36686265912CBE305 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F820E06A097F9A80AEB85237 /* PrivacyInfo.xcprivacy */; };
+		0CF94E50214346289D889825 /* YKMangaDetailModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE7B0567E510FA2F435DC3E1 /* YKMangaDetailModel.swift */; };
+		0CF95DCCDE205B627314CED0 /* YKTabShell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CD0B5AB5057CB5865E59E50 /* YKTabShell.swift */; };
+		0E9DB24D37151A991C720AAD /* YKBackupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AB92BD4748F934EF3BD5297 /* YKBackupViewController.swift */; };
+		102A9E24E08D69DBA501BFBD /* YKMigrationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7143844593DAF2D71CDA00F /* YKMigrationViewController.swift */; };
+		10D2B0364FA5BC447E678A0A /* YKSourceReconnect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D8A117287314006ACE0C700 /* YKSourceReconnect.swift */; };
+		11922A0B5B9D2544865116FE /* YKLicensesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B710944DD62F18FA629A8FEF /* YKLicensesViewController.swift */; };
+		11A613F277BFE9C692FACF3D /* YKBatchAddViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 323FFD6E8D2360989EBEB10F /* YKBatchAddViewController.swift */; };
+		12F62B4C89958BFD66C809EC /* YKAppLockViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1D33AA31E21D9C388F32D5D /* YKAppLockViews.swift */; };
+		1362E6CD6243289E5E5FFEE7 /* YKTrackerAniListProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 360B31BDA6B3A93312E0A7F0 /* YKTrackerAniListProvider.swift */; };
+		13C8252E0CC7FCD3C2A59068 /* YKTrackerKitsuProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCB4600D3015CEB0CD681E3C /* YKTrackerKitsuProvider.swift */; };
+		1433AAF2AFC99F7A73BF1963 /* YKUpdateRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCAE53E431B1968B3AEDBDA9 /* YKUpdateRules.swift */; };
+		1561CB61AC2D4C92397D7242 /* YKCoverPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E5E873A4A70FD3E15A047A /* YKCoverPalette.swift */; };
+		15FEE29F35AE135E864A2003 /* YoushikiEngine.jar in Resources */ = {isa = PBXBuildFile; fileRef = 5EC634449D44970649DC45BE /* YoushikiEngine.jar */; };
+		16D5A804733E8AAFD44C5AB8 /* YKDownloadsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 687571E4217C178EE275078C /* YKDownloadsViewController.swift */; };
+		17388DE26961E06FD622AE0D /* YKLibraryFilterCheck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66D51D012F53D7945438B1C9 /* YKLibraryFilterCheck.swift */; };
+		17CBC4517601AFF8F764A4BF /* YKReadingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D06C17FC8AA1DE7D70CB17A /* YKReadingStore.swift */; };
+		18029FE37BDFA84BAC8F4D0D /* EngineClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 611963B9BBBEA00442C2F89E /* EngineClient.swift */; };
+		181E4A12E05CC04E29081AD0 /* YKExtensionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300E9172FDD525AF23E0D4CB /* YKExtensionEngine.swift */; };
+		194940C62FFAB69105818BD1 /* YKReaderPagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C5718C76F49BE3906C76880 /* YKReaderPagerView.swift */; };
+		1F61BCCCB96CB3A1A8FD59F3 /* YKSourceCategories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87EA76D35CA7484E8449E5E9 /* YKSourceCategories.swift */; };
+		22D44F340B4E49751D94C73A /* YKChapterDiff.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA8B406FFFCDB7316B4482C8 /* YKChapterDiff.swift */; };
+		247CB745536A87AB0E64660C /* YKBulkSelectionBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BFC37FABBE6087299E08C95 /* YKBulkSelectionBar.swift */; };
+		271C0AFB891A2F9647185BD2 /* cacerts in Resources */ = {isa = PBXBuildFile; fileRef = 401F8371528D50C58C8119D3 /* cacerts */; };
+		2878061C5A284B1549E2D085 /* YKTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17D980DF6196C4781F35BE47 /* YKTheme.swift */; };
+		2970096A2BEEBCD936A8D06D /* YKLibraryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64204C33027D025EB653A8C2 /* YKLibraryViewController.swift */; };
+		2D183D6CCC1DB02EAF358702 /* Roboto-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = C8C8DFE13F993CFB23E54541 /* Roboto-LICENSE.txt */; };
+		2D2A566B5C6E36A33319B552 /* MMKV in Frameworks */ = {isa = PBXBuildFile; productRef = C2D0151C57A62F4763392BA1 /* MMKV */; };
+		2D57B9E6FDF3765470313447 /* YKSourceReconnectLaunch.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5056E7354C786456D1D483A /* YKSourceReconnectLaunch.swift */; };
+		2F95373F2228C0873FD45F94 /* YKFiltersSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 186BD2B151C5C8B4931CB9B6 /* YKFiltersSheet.swift */; };
+		2FAAEE24123DEC852A2A1ABC /* YKPagePreviewsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F14405DD0D5F875F59738954 /* YKPagePreviewsSheet.swift */; };
+		32363CD4D634242FE9B98FF9 /* YKHistoryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63452287ABE7B22A488B0E0B /* YKHistoryViewController.swift */; };
+		33BF8634678D344277641E52 /* YKStatisticsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B929DB9C8DD5F3F1845BC71 /* YKStatisticsViewController.swift */; };
+		3432C3401A40CB5CFB93E510 /* YKMangaCells.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CCA6A12E7FA92A377B529B9 /* YKMangaCells.swift */; };
+		35F949874956E51DD87757E2 /* YKDetailComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB8ABD36B7AAD4C522E94EBC /* YKDetailComponents.swift */; };
+		36CD4B4BD1D794C068D06ADC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 65071DF19D77C129D34C88BB /* Assets.xcassets */; };
+		36D4A7F39E86B5A5BFE9E22E /* YKSuggestions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71D08AD7EFC383A4FC7DD9EF /* YKSuggestions.swift */; };
+		38B3F0A756CF5CAB9DA2DFD3 /* YKUpcomingUpdatesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBDF9DD1F74518213BBCC9D7 /* YKUpcomingUpdatesViewController.swift */; };
+		3D83FF3EED1FA90C1D98A73B /* YKExtensionAddStoreSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44B136F92BCC5864C8939974 /* YKExtensionAddStoreSheet.swift */; };
+		4086D0E8390608EAD7075679 /* YKTrackingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A467B827B8BBA99DB19E2146 /* YKTrackingViewController.swift */; };
+		42DADC70C05DB03AD0BD4479 /* YKAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C9D435C5F8A0F123326661A /* YKAlert.swift */; };
+		4338FBC8410E9C039AEC8D00 /* YKStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08F063F2455127D62C332DEC /* YKStyle.swift */; };
+		45645C01D0B6FBE3C7F16AA2 /* YKOnboardingFlowViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22BB80DFF887E2DE605299DB /* YKOnboardingFlowViewController.swift */; };
+		4650D6C3FCB5ABCFBD32BEC1 /* YKReaderPageSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11CB4B7CA0DDC402A93ED3A /* YKReaderPageSource.swift */; };
+		48E168C7C28E16D82FB83CED /* YKTrackerEnhancedProviders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CC6CAC770A35EF93EA714BB /* YKTrackerEnhancedProviders.swift */; };
+		49DBD2797FD29DC0CF58590A /* YKTrackingPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BAD0E581588AB989306C965 /* YKTrackingPolicy.swift */; };
+		4AB488514A79F6D22E81B1FF /* YKTagsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD70591001BF89EB38404DC7 /* YKTagsSheet.swift */; };
+		4BFE0B174CCF7B38F4D12B7F /* YKReservedRegions.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7263F6779F140CA7E344CCC /* YKReservedRegions.swift */; };
+		4E5951973E8250DDCA43CAB0 /* OpenJDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3FC0E8A2F2C9A74A83B7D3FC /* OpenJDK.xcframework */; };
+		517AC9524F4A5DCE90EE6D72 /* YKTrackingHTTP.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40D8343896522308FAE5B98 /* YKTrackingHTTP.swift */; };
+		52ECF30D73C5C7C9F005A8E5 /* YKTrackerSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4750734519616DCF8C3D9EA4 /* YKTrackerSession.swift */; };
+		56A979679812B9CB6A909C26 /* YKMigrationModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4AFF7AA7E94D6742AF7B3B3 /* YKMigrationModel.swift */; };
+		58DB118589586FF216AB225F /* YKDownloadReconcile.swift in Sources */ = {isa = PBXBuildFile; fileRef = F905DF173ECEE4C5C05AB0CE /* YKDownloadReconcile.swift */; };
+		590A08EE90A7054917562439 /* YKDownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF8FF4F3A0B9FFFAF36DA2F4 /* YKDownloadManager.swift */; };
+		596C93A2710CF595C0CF0353 /* YKTrackerShikimoriProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34B87FA3F2DFE6309CBD4D8B /* YKTrackerShikimoriProvider.swift */; };
+		59BE61CF8F4B63E9F68F374A /* YKTrackerHikkaProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = F95A35B027CDAE841F1D0A55 /* YKTrackerHikkaProvider.swift */; };
+		5BA9B45C59E685E827ADAF80 /* YKExtensionStoresViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D59B5FE48CE74CAD279DDF4 /* YKExtensionStoresViewController.swift */; };
+		5E1B0047CD696038EE75E743 /* YKTrackerMangaBakaProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 084E830FEA0886D240F07AFD /* YKTrackerMangaBakaProvider.swift */; };
+		61A4062E77B490D168DE8204 /* ProbeEngine.jar in Resources */ = {isa = PBXBuildFile; fileRef = 43AE183461B73ADDA6DDD9F1 /* ProbeEngine.jar */; };
+		61CBDDC3F5ECB9628C0BDE54 /* YKLocalSourceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B6C2E7824C1E5C14435273C /* YKLocalSourceService.swift */; };
+		61FFE89B870CD172B63D4BBA /* YKScroll.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E9075C05081917D9AD4914C /* YKScroll.swift */; };
+		63BA6D7A55C9CBFAA56821D4 /* YKExtensionTrustSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 098D881F792D6D5EF1F58BEF /* YKExtensionTrustSheet.swift */; };
+		640113AB41C6AE410BDDB1AC /* YKMangaDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED809ACD62B7E979F9557E8C /* YKMangaDetailViewController.swift */; };
+		668E76BF012689278DF48198 /* YKSourceWebViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99335C6AD903C3D011A7503B /* YKSourceWebViewController.swift */; };
+		68799E6E4E614309F12FEDDD /* YKBackgroundTasks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 409CC98FC7E9BB8326128A77 /* YKBackgroundTasks.swift */; };
+		6B2EA825AC264E0C523F4C9A /* YKBackupWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC9919C2BA899D15A7CEAB40 /* YKBackupWire.swift */; };
+		6BD04BE743C5B543E994AA79 /* YKCoverCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC044347F0ADF6630D6A237E /* YKCoverCell.swift */; };
+		6C7549E55CA4FB01D723323B /* ProbePayload.jar in Resources */ = {isa = PBXBuildFile; fileRef = 78179DD70FAB56CB639C64E5 /* ProbePayload.jar */; };
+		6D895AE7A6D92C4B0C7C27C6 /* YKExtensionSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0580EEEA637796DA0323E9 /* YKExtensionSettings.swift */; };
+		6E4C5A94ACE27BC63B1E53E0 /* YKTrackingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0862B3FD420F188C9B46918D /* YKTrackingService.swift */; };
+		7015B7983C7FC4E12C7237DA /* YKCoverViewerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33B76EE0357E4B4A6F827D8 /* YKCoverViewerController.swift */; };
+		70F0C2497EAF8BF84F4E2874 /* YKBackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 913AADABA7DA60ED6BE1D8ED /* YKBackupService.swift */; };
+		721155A4E71E78A966B82FC1 /* YKExtensionDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C946D91CF28FB08BB2A21496 /* YKExtensionDetailViewController.swift */; };
+		72B5023D8BC9749F6EA5DEC5 /* YKUpdatesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D4630B2D1C389218F8C0BD8 /* YKUpdatesViewController.swift */; };
+		7732BF0256D0DDA3A8DB6201 /* YKSourcesFilterViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 706FECB24E8B64600593B164 /* YKSourcesFilterViewController.swift */; };
+		7766A080EC1DA073A63ACC34 /* YKEngineAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = E17FB37D07E88250D3EB7B38 /* YKEngineAPI.swift */; };
+		7806962B3EFB9DDC93AE01A7 /* YKExtensionIcons.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD1FFE6CAEACF4BA969D486E /* YKExtensionIcons.swift */; };
+		78C9CEB8A287598FC00FCEB7 /* YKExtensionStrings.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF56F8B033C97458462747A8 /* YKExtensionStrings.swift */; };
+		79ADD26417472FD208440E85 /* YKBiometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = B87A403F55651A75B4647E99 /* YKBiometry.swift */; };
+		7B566807B4CC8CA260CC391A /* YKSettingsCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A559A4E99B11F56002D7F69 /* YKSettingsCatalog.swift */; };
+		7BB4456AA6F0C03E3ECF32EF /* YKExtensionComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E483064D1C93EBB0CC351C6 /* YKExtensionComponents.swift */; };
+		7E116A1E1D53AEC535DF745D /* YKReaderAnimation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4D2459A05F702DF5692ECE9 /* YKReaderAnimation.swift */; };
+		7E9D78AD2A18345C19A9F7F2 /* YKGalleryPreviewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C71841165420C4532CDE5840 /* YKGalleryPreviewController.swift */; };
+		7FB00429A9DFEB9247C60996 /* YKExtensionsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B816AAEC6C71B9C4AFF68755 /* YKExtensionsViewController.swift */; };
+		8098F275CC99848BB8C1E351 /* YKCrashNoteViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2EE872F8C9B8EE9FEB59E40 /* YKCrashNoteViewController.swift */; };
+		81610D17D5AAD58CA19BFB85 /* YKTrackerProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A2C0F6A785A2BBB9910DF3B /* YKTrackerProvider.swift */; };
+		820352F67FA664341E6215E5 /* YKClearDatabaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA511F739DAEEC1564103F4 /* YKClearDatabaseViewController.swift */; };
+		8313FD130C959ADA9E7742AF /* YKLocalSourceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11E15B0DC2907AC68E92B6E6 /* YKLocalSourceViewController.swift */; };
+		844F617AB568E1769C261DA1 /* YKTrackingSettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53C893C4DFBB5826DE9A407F /* YKTrackingSettingsViewController.swift */; };
+		84FC92D8E6D35A5D6A539C50 /* YKAppShellViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C254AAF65EFF0CB1620D033F /* YKAppShellViewController.swift */; };
+		858C1A60875CFC1DA3F1D406 /* YKReaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4EC2F66D85460E3CB7C0C94 /* YKReaderViewController.swift */; };
+		86F5F72AB7EB0768CA29CEF3 /* YKLocalization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BAEFF821855A07E9C5292F5 /* YKLocalization.swift */; };
+		87E7CDC7B51A31A1EB67D844 /* YKTrackingSearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4448056C0E157E8DEFC8808C /* YKTrackingSearchViewController.swift */; };
+		8D6C89692CAA6C14C81DA3A3 /* YKSecurityViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 939DE6C4428024CFD62780E9 /* YKSecurityViewController.swift */; };
+		8FF89613FC16D134C1108DFE /* ExtensionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FC51C29C824891FFA57AB7E /* ExtensionStore.swift */; };
+		92E41C6F04A6D3FBCF4EB417 /* YKSettingsNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6547CCC8D3EC58E73C190248 /* YKSettingsNavigation.swift */; };
+		93D55C589E09118D821A4A33 /* AppPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EF68F25D27D3FDC3EB3288D /* AppPaths.swift */; };
+		94A8600803C48D074F29A842 /* YKSecurityPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B1CFB3E4617EF6F84B0C344 /* YKSecurityPolicy.swift */; };
+		9552D96634A89B9A00E9148D /* MihonPluralArguments.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8A4A69368EB36CED24D62DEB /* MihonPluralArguments.plist */; };
+		9783BF74B23DFDD0920AA378 /* YKGlobalSearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC183ABCE7678E6D1D84F5B3 /* YKGlobalSearchViewController.swift */; };
+		99053039929486FBE9B1FA49 /* YKImageLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA3B25DF5BBED5D2D32CB2CE /* YKImageLoader.swift */; };
+		9FC160343108D393AA086251 /* YKReaderSettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82350B12FD86203E3164A89B /* YKReaderSettingsSheet.swift */; };
+		A00631BC2B04C80DBB082231 /* YKReaderStripView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F1489B6BD43D5563F38B23C /* YKReaderStripView.swift */; };
+		A08E06479DD7943445ECF6DF /* YKLibrarySheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AEC3F5924C3BD03DF2CE526 /* YKLibrarySheets.swift */; };
+		A2BA5BFBCF67F8FD1C5C30A5 /* YKReaderFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8173CA324267256CD612E9C4 /* YKReaderFeed.swift */; };
+		A4F15BB319627776A49C0669 /* RuntimeBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = 90905BB4E77FB53A352EE1F3 /* RuntimeBridge.m */; };
+		A65680D96C176CDCF7C7B655 /* YKSecuritySettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373A0784425C6A5D4CB7B983 /* YKSecuritySettings.swift */; };
+		A889E003F38570F1DE63FE00 /* YKMigrationSearchSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 709B553FBBDFF0827CED0DF8 /* YKMigrationSearchSheet.swift */; };
+		AA39E3D1525B5A94EA730ECB /* YKSettingsSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1169DAD455E2A945C77E2AA /* YKSettingsSheets.swift */; };
+		AC10039A5FA678BFE2AAA3D7 /* YKTrackerComickProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = C150E3F848F7D669AAA3C99A /* YKTrackerComickProvider.swift */; };
+		AD86BE2B7BEB66F50BDA37CB /* YKTrackingAuth.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0BAD9CA576D6230CAFC3C30 /* YKTrackingAuth.swift */; };
+		AE417A7D77BA561EE9A108C4 /* YKMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7318E8F1F07FD6FB4EB43BE /* YKMenu.swift */; };
+		B083B92EEF0EBA4E2508C080 /* YKParityProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4BE561E0ACE04E1D5CD2128 /* YKParityProbe.swift */; };
+		B22F9A951B6DD81607282EF5 /* lib in Resources */ = {isa = PBXBuildFile; fileRef = AB38FF97141A77F5173416F2 /* lib */; };
+		B2CBAF007D893B03DAFDFD17 /* YKAboutSupportViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5129194FEDCABA8438B003A6 /* YKAboutSupportViewController.swift */; };
+		B3B5D707DF20442EFAE96D45 /* YKSourceReconnectDownloads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86E94FFFE986574960171827 /* YKSourceReconnectDownloads.swift */; };
+		B5C390865DF902F1C3C9FBED /* YKReaderTransitionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D8C638B2C4B2E6DB9A9CEC8 /* YKReaderTransitionView.swift */; };
+		B5D2C68FC72B12854B80B0B9 /* YKBrowseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83C863F95B126DBD6540E925 /* YKBrowseViewController.swift */; };
+		B6B647223F1C893EE1FC94FF /* YKLibraryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C7AB2AC611723322F8F60D8 /* YKLibraryModel.swift */; };
+		B8539B77C398CBFFD16CB2B9 /* YKTrackerMangaUpdatesProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19BE8D43F032127CAC778CC6 /* YKTrackerMangaUpdatesProvider.swift */; };
+		BAC5EB02B12AADA349F707BD /* YKSourcePreferencesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9708B3FD248F15B976551AF /* YKSourcePreferencesViewController.swift */; };
+		BB864927ED8CCCB93CE61320 /* YKSourceSearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21469E407C01A39E28E290C5 /* YKSourceSearchViewController.swift */; };
+		BEB03992204DDC75D42559DA /* YKSettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B703F360BDAB930F478862B8 /* YKSettingsViewController.swift */; };
+		C11A287D5C35666F159CFB40 /* YKUpdatesSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3AE953FE8C0D671D165A2D5 /* YKUpdatesSupport.swift */; };
+		C168BEED00CEDDC1DCA94923 /* YKNotesAndMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = A799AE0C301FA8A802692F20 /* YKNotesAndMetadata.swift */; };
+		C1BC585C4043B8C75641642F /* YKReaderEffects.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0776AA50B3DCD619D792C8D /* YKReaderEffects.swift */; };
+		C3D2C85921EC8CECDC0B4AF1 /* YKReaderNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF3DDF0188D7DE6821F8340F /* YKReaderNavigation.swift */; };
+		C52B71D54D356DA1C15878DA /* YKSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D210A6D518689C137434344 /* YKSheet.swift */; };
+		C553875FFF0519FB26195D24 /* YKScreenTiming.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFB6B2B291CD5E7F6E04C7B5 /* YKScreenTiming.swift */; };
+		C6D2FAAF1FC619D1B6062FFC /* YKAppContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8FB1A7E68ED23365A8EB929 /* YKAppContext.swift */; };
+		C6EF7A405E21C0BCB43AAEDE /* YKReaderSettingsSections.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCACA99B829CCF6EAF19402D /* YKReaderSettingsSections.swift */; };
+		C8587031D4C8007EE59EBC7A /* YKTrackingLoginSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 949F5FEE3F71DD1B4CED3F78 /* YKTrackingLoginSheet.swift */; };
+		C86E9E48E4473D7D1899F19B /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3B31D97C63471FA44724211 /* App.swift */; };
+		C8ECD33127F2B5715A39CFDF /* YKMoreViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A81B514F3AAC7221A3BFE0C /* YKMoreViewController.swift */; };
+		C92C4216BB74BC4DCEC2BD75 /* YoushikiPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8FF80F89F64D5398DE04E54 /* YoushikiPolicy.swift */; };
+		CA3ABAF994B029B56BBFE1E2 /* EngineProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 305777FB72A93FB50F4D8674 /* EngineProbe.swift */; };
+		CAE25CA94791DF3F1FDDA1DD /* YKBrowseCells.swift in Sources */ = {isa = PBXBuildFile; fileRef = 547927C6FB2E0B4278B37F97 /* YKBrowseCells.swift */; };
+		CBCCC4CC42F224DE3882A182 /* YKTrackingUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30CC069E541DD2D78865811B /* YKTrackingUI.swift */; };
+		CDBF6E1862142199EC62F468 /* YKReaderSettings+App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 902622C5126C11506E50D7B4 /* YKReaderSettings+App.swift */; };
+		CE1F2D0EB31A27A66D8C4F59 /* YKNotificationPrivacy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 877845DE4AA9B0E1998CD369 /* YKNotificationPrivacy.swift */; };
+		CEF5852238856870DE099287 /* YKDiagnosticsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB592796C9E5616C77BD9364 /* YKDiagnosticsViewController.swift */; };
+		D44295830F956601D1887345 /* YKSavedSearchSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A463736F46000F6C512B83B9 /* YKSavedSearchSheet.swift */; };
+		D86C8AF77ADCC2BE72A73C81 /* YKDetailSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 253552D23F192C99F8CE9080 /* YKDetailSheets.swift */; };
+		DA36C5B83C4B7765C549817F /* YKCategoriesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5609E732CC18AF281D914025 /* YKCategoriesViewController.swift */; };
+		DAF55DC2828DF4862AEEE089 /* Mihon.stringsdict in Resources */ = {isa = PBXBuildFile; fileRef = 2EC56983F7531D5668094CC2 /* Mihon.stringsdict */; };
+		DCDF60C51A3137C16EF27E94 /* YKReaderText.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFE81A3E78106AB67DEB84FA /* YKReaderText.swift */; };
+		DF58FD9728A381D7C23BDBC5 /* YKCloudflare.swift in Sources */ = {isa = PBXBuildFile; fileRef = A56CE18B5FA3AE4DEB0061B1 /* YKCloudflare.swift */; };
+		DF8F0D5B3E1FC60AA2ACD170 /* ExtensionInstaller.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6252BB19E5B0171F6A8EC37 /* ExtensionInstaller.swift */; };
+		E0CF59D4B1C90293C5CEF499 /* YKReaderChapterNavigator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 837902680AEAFD5F85CD3071 /* YKReaderChapterNavigator.swift */; };
+		E1A6B7A1D3BBE52E88A6621A /* YKFeedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3B2ECFB478CE42428F01AAF /* YKFeedStore.swift */; };
+		E31B237B32F34FB8BD3C2ABC /* YKLanguageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E8B43C9C37D7A7A6983ECAE /* YKLanguageViewController.swift */; };
+		E37C0E2D94BD962A26683EBC /* YKExtensionDeepLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 970469312A29BC6551AEED35 /* YKExtensionDeepLink.swift */; };
+		E7F10EDAD802ECCDD2A1DAFA /* YKStatisticsSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ABD11434C124071841DEFD9 /* YKStatisticsSummary.swift */; };
+		E90E039B900B1803C8C4392F /* YKSettingsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8793393E3A98D636A3B87CA9 /* YKSettingsModel.swift */; };
+		E956B05F23D7E795FC0530A1 /* YKCredentialStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BA1986C9DF4B965E9E6F2F0 /* YKCredentialStore.swift */; };
+		EA48FA54BA0933B4531D7DFA /* YKTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B4F412312688BF407EBC214 /* YKTokens.swift */; };
+		EAEAD96B5665DB8AAA1E1450 /* ExtensionIndex.swift in Sources */ = {isa = PBXBuildFile; fileRef = F24A7FEFC46DF8343541603F /* ExtensionIndex.swift */; };
+		EBCED69487185E68DBE5738B /* YKTrackerSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABE6250D12359033E57797D3 /* YKTrackerSupport.swift */; };
+		ECE5E330BEAF5B009996311E /* YKReaderSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF17ED9A494E066D68D88E6F /* YKReaderSettings.swift */; };
+		EDE27CB010A1CB22567444E6 /* YKSourcesCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53D2A9F9F293E998F0E0408A /* YKSourcesCache.swift */; };
+		EF65953648C459B10FF2B18C /* YKSavedSearches.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E9A4D87EB8B0C59A0C04959 /* YKSavedSearches.swift */; };
+		F319643A31C821B6C5CADD6D /* YKLibraryUpdater.swift in Sources */ = {isa = PBXBuildFile; fileRef = 239664682151321DFB32A403 /* YKLibraryUpdater.swift */; };
+		F31A067FE95B3F169F83CE6F /* YKUpdateErrorsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F952BFF97E77EC5A92C375BB /* YKUpdateErrorsViewController.swift */; };
+		F4B04F7DAE3FE9F20C472FC0 /* YKCustomizeTabsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 195B99A61D390CEDAFBC3BD7 /* YKCustomizeTabsSheet.swift */; };
+		F5EF0B82AF1FE7F398D950E0 /* YKTrackerMyAnimeListProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97177EE4D95B88FB30AC9854 /* YKTrackerMyAnimeListProvider.swift */; };
+		F847305301FFB268D2897818 /* YKSettingsComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936BA9DFCB5E0373EE4CA682 /* YKSettingsComponents.swift */; };
+		F964312F150CECCF794A530D /* YKEmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AE270D81FC1381FA54C8557 /* YKEmptyStateView.swift */; };
+		FA56CD442089AE18AE7253A0 /* YKBrowseSelfCheck.swift in Sources */ = {isa = PBXBuildFile; fileRef = F64201D64E1225675CBA8FA2 /* YKBrowseSelfCheck.swift */; };
+		FD8A1084F17EFE1CB5DA0DB7 /* YKExtensionItemCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = D196013BE0D2CD3F2CE5A075 /* YKExtensionItemCell.swift */; };
+		FF3F07B11F09102CA03CCCE9 /* YKSettingsDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9AFD43CA46FE58155CCFAD5 /* YKSettingsDetailViewController.swift */; };
+		FF9262C5EA5A752856F8C5A9 /* Mihon.strings in Resources */ = {isa = PBXBuildFile; fileRef = 3B3375E5B0F3A8F3B615D0EE /* Mihon.strings */; };
+		FF9C94DBBD30E8F982FAC869 /* YKTopBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0007780296BBC6088107129 /* YKTopBar.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		002CDADAFBA344397C0CA81B /* ka-GE */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "ka-GE"; path = "ka-GE.lproj/Mihon.strings"; sourceTree = "<group>"; };
+		02F096677F3CDB73B0DCC470 /* gl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = gl; path = gl.lproj/Mihon.strings; sourceTree = "<group>"; };
+		084E830FEA0886D240F07AFD /* YKTrackerMangaBakaProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackerMangaBakaProvider.swift; sourceTree = "<group>"; };
+		0862B3FD420F188C9B46918D /* YKTrackingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackingService.swift; sourceTree = "<group>"; };
+		08E1D6D9579D2AC0B2400BE5 /* hi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = hi; path = hi.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		08F063F2455127D62C332DEC /* YKStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKStyle.swift; sourceTree = "<group>"; };
+		092C4D0E456EBDDF84E955EE /* he */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = he; path = he.lproj/Mihon.strings; sourceTree = "<group>"; };
+		098D881F792D6D5EF1F58BEF /* YKExtensionTrustSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKExtensionTrustSheet.swift; sourceTree = "<group>"; };
+		0990C391DDC7EB823C2C087E /* in */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = in; path = in.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		09E126170EF7B15DD4E4763D /* zh-TW */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = "zh-TW"; path = "zh-TW.lproj/Mihon.stringsdict"; sourceTree = "<group>"; };
+		0AB92BD4748F934EF3BD5297 /* YKBackupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKBackupViewController.swift; sourceTree = "<group>"; };
+		0B079284DF73316DBFFF5DA9 /* nb-NO */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = "nb-NO"; path = "nb-NO.lproj/Mihon.stringsdict"; sourceTree = "<group>"; };
+		0B2A8372D440B1B9FC081046 /* th */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = th; path = th.lproj/Mihon.strings; sourceTree = "<group>"; };
+		0D79C5AC66F000BDB953AD32 /* ta */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ta; path = ta.lproj/Mihon.strings; sourceTree = "<group>"; };
+		0E34CCBFD0644581B57241B7 /* fil */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = fil; path = fil.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		0E9075C05081917D9AD4914C /* YKScroll.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKScroll.swift; sourceTree = "<group>"; };
+		0F4C653D6E997EF2B2EF57BE /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/Mihon.strings; sourceTree = "<group>"; };
+		0F909FD2B52CC93C6149922A /* ms */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = ms; path = ms.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		11E15B0DC2907AC68E92B6E6 /* YKLocalSourceViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKLocalSourceViewController.swift; sourceTree = "<group>"; };
+		1265BF5EC1FA7FAB606B0EB4 /* YKFeedViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKFeedViewController.swift; sourceTree = "<group>"; };
+		15CD8BB5C27E3D0B02034DBC /* km */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = km; path = km.lproj/Mihon.strings; sourceTree = "<group>"; };
+		16804A086FE9032416DA23A8 /* te */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = te; path = te.lproj/Mihon.strings; sourceTree = "<group>"; };
+		1710E193F6F6B05F59916F30 /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = el; path = el.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		17D980DF6196C4781F35BE47 /* YKTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTheme.swift; sourceTree = "<group>"; };
+		17E397F2095B7E3F39F31048 /* cv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = cv; path = cv.lproj/Mihon.strings; sourceTree = "<group>"; };
+		18686DAFEB126C2ECF873CBF /* sah */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sah; path = sah.lproj/Mihon.strings; sourceTree = "<group>"; };
+		186BD2B151C5C8B4931CB9B6 /* YKFiltersSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKFiltersSheet.swift; sourceTree = "<group>"; };
+		195B99A61D390CEDAFBC3BD7 /* YKCustomizeTabsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKCustomizeTabsSheet.swift; sourceTree = "<group>"; };
+		19967FCDCAA0E2EF978EC941 /* sv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = sv; path = sv.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		19BE8D43F032127CAC778CC6 /* YKTrackerMangaUpdatesProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackerMangaUpdatesProvider.swift; sourceTree = "<group>"; };
+		1A8810BC9081A86C62F5A7BC /* fi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fi; path = fi.lproj/Mihon.strings; sourceTree = "<group>"; };
+		1BAD0E581588AB989306C965 /* YKTrackingPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackingPolicy.swift; sourceTree = "<group>"; };
+		1BAEFF821855A07E9C5292F5 /* YKLocalization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKLocalization.swift; sourceTree = "<group>"; };
+		1D8C638B2C4B2E6DB9A9CEC8 /* YKReaderTransitionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderTransitionView.swift; sourceTree = "<group>"; };
+		1E1527FDBA4A068993B56701 /* sr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sr; path = sr.lproj/Mihon.strings; sourceTree = "<group>"; };
+		1EF68F25D27D3FDC3EB3288D /* AppPaths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPaths.swift; sourceTree = "<group>"; };
+		1F060DB64C2833E0D294F337 /* pl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = pl; path = pl.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		1F8627E2AC0492E4D3DFC7E8 /* sc */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = sc; path = sc.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		1FC51C29C824891FFA57AB7E /* ExtensionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionStore.swift; sourceTree = "<group>"; };
+		20095E3DFFB784480C1F8152 /* hi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hi; path = hi.lproj/Mihon.strings; sourceTree = "<group>"; };
+		2013033CB9A33FEF74E31F8F /* kmr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = kmr; path = kmr.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		21469E407C01A39E28E290C5 /* YKSourceSearchViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSourceSearchViewController.swift; sourceTree = "<group>"; };
+		220082CC494FA5B4FC08CBA3 /* uk */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = uk; path = uk.lproj/Mihon.strings; sourceTree = "<group>"; };
+		22BB80DFF887E2DE605299DB /* YKOnboardingFlowViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKOnboardingFlowViewController.swift; sourceTree = "<group>"; };
+		239664682151321DFB32A403 /* YKLibraryUpdater.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKLibraryUpdater.swift; sourceTree = "<group>"; };
+		253552D23F192C99F8CE9080 /* YKDetailSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKDetailSheets.swift; sourceTree = "<group>"; };
+		26E624DDB7CE9B99F71963E9 /* lv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = lv; path = lv.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		276DEBD456ABE96D23D630D8 /* ta */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = ta; path = ta.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		27C388169066EDA11A9EA4A3 /* fil */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fil; path = fil.lproj/Mihon.strings; sourceTree = "<group>"; };
+		287BC10DAC4A278D05248CCF /* ms */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ms; path = ms.lproj/Mihon.strings; sourceTree = "<group>"; };
+		294762D5559E39EBB83F355D /* uk */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = uk; path = uk.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		29D98E17705255BF04B935EF /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Mihon.strings; sourceTree = "<group>"; };
+		2A559A4E99B11F56002D7F69 /* YKSettingsCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSettingsCatalog.swift; sourceTree = "<group>"; };
+		2B42E651E55178A5489E22CD /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/Mihon.strings; sourceTree = "<group>"; };
+		2C7AB2AC611723322F8F60D8 /* YKLibraryModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKLibraryModel.swift; sourceTree = "<group>"; };
+		2ECCDE2FBBEE7EB1B495A4AF /* JSONFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONFile.swift; sourceTree = "<group>"; };
+		2F1489B6BD43D5563F38B23C /* YKReaderStripView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderStripView.swift; sourceTree = "<group>"; };
+		2FA36F03A083B565958FB6CC /* nn */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = nn; path = nn.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		300E9172FDD525AF23E0D4CB /* YKExtensionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKExtensionEngine.swift; sourceTree = "<group>"; };
+		305777FB72A93FB50F4D8674 /* EngineProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngineProbe.swift; sourceTree = "<group>"; };
+		30CC069E541DD2D78865811B /* YKTrackingUI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackingUI.swift; sourceTree = "<group>"; };
+		3107B73B48B9042A33807CFF /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Mihon.strings; sourceTree = "<group>"; };
+		323FFD6E8D2360989EBEB10F /* YKBatchAddViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKBatchAddViewController.swift; sourceTree = "<group>"; };
+		337EA78165D58668E07511D2 /* km */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = km; path = km.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		34B87FA3F2DFE6309CBD4D8B /* YKTrackerShikimoriProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackerShikimoriProvider.swift; sourceTree = "<group>"; };
+		35E1E75548FAA501D8093E8F /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = ja; path = ja.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		35E2F945C920C9221A55C2D0 /* th */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = th; path = th.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		360B31BDA6B3A93312E0A7F0 /* YKTrackerAniListProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackerAniListProvider.swift; sourceTree = "<group>"; };
+		373A0784425C6A5D4CB7B983 /* YKSecuritySettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSecuritySettings.swift; sourceTree = "<group>"; };
+		3755417486EBCE4F46A04CB7 /* ka-GE */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = "ka-GE"; path = "ka-GE.lproj/Mihon.stringsdict"; sourceTree = "<group>"; };
+		3769867B8F59C97BCF903002 /* pt-BR */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "pt-BR.lproj/Mihon.strings"; sourceTree = "<group>"; };
+		389E2571302DE9A5F2A5C504 /* hu */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = hu; path = hu.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		39F0BA5140BCE25B5B7049A4 /* YKAppLockController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKAppLockController.swift; sourceTree = "<group>"; };
+		3A29B69BE1B6E221C4BDC06F /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = ko; path = ko.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		3B929DB9C8DD5F3F1845BC71 /* YKStatisticsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKStatisticsViewController.swift; sourceTree = "<group>"; };
+		3C934F46FD08446110C6F8CA /* eu */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = eu; path = eu.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		3CC6CAC770A35EF93EA714BB /* YKTrackerEnhancedProviders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackerEnhancedProviders.swift; sourceTree = "<group>"; };
+		3CCA6A12E7FA92A377B529B9 /* YKMangaCells.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKMangaCells.swift; sourceTree = "<group>"; };
+		3D7BB3CF6661908D9F491D47 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = it; path = it.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		3F21CC2E5ED0D0161F5C576E /* bg */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = bg; path = bg.lproj/Mihon.strings; sourceTree = "<group>"; };
+		3FC0E8A2F2C9A74A83B7D3FC /* OpenJDK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = OpenJDK.xcframework; path = Vendor/OpenJDK.xcframework; sourceTree = "<group>"; };
+		401F8371528D50C58C8119D3 /* cacerts */ = {isa = PBXFileReference; path = cacerts; sourceTree = "<group>"; };
+		409CC98FC7E9BB8326128A77 /* YKBackgroundTasks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKBackgroundTasks.swift; sourceTree = "<group>"; };
+		43AE183461B73ADDA6DDD9F1 /* ProbeEngine.jar */ = {isa = PBXFileReference; lastKnownFileType = archive.jar; path = ProbeEngine.jar; sourceTree = "<group>"; };
+		4448056C0E157E8DEFC8808C /* YKTrackingSearchViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackingSearchViewController.swift; sourceTree = "<group>"; };
+		44AE405DA72533501F4D4B82 /* he */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = he; path = he.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		44B136F92BCC5864C8939974 /* YKExtensionAddStoreSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKExtensionAddStoreSheet.swift; sourceTree = "<group>"; };
+		463CC4CEA497F9EA3FD6E6C3 /* zh-CN */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = "zh-CN"; path = "zh-CN.lproj/Mihon.stringsdict"; sourceTree = "<group>"; };
+		4750734519616DCF8C3D9EA4 /* YKTrackerSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackerSession.swift; sourceTree = "<group>"; };
+		4829751DC8BEBC730C13D570 /* cs */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = cs; path = cs.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		492E3E657539FE181AF567C0 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Mihon.strings; sourceTree = "<group>"; };
+		4E483064D1C93EBB0CC351C6 /* YKExtensionComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKExtensionComponents.swift; sourceTree = "<group>"; };
+		5129194FEDCABA8438B003A6 /* YKAboutSupportViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKAboutSupportViewController.swift; sourceTree = "<group>"; };
+		526C52FFADD5379CC30321FB /* sr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = sr; path = sr.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		52F4FEECDE332266AE6CED7D /* am */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = am; path = am.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		531C345189F234FF1FA17FE5 /* da */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = da; path = da.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		53C893C4DFBB5826DE9A407F /* YKTrackingSettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackingSettingsViewController.swift; sourceTree = "<group>"; };
+		53D2A9F9F293E998F0E0408A /* YKSourcesCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSourcesCache.swift; sourceTree = "<group>"; };
+		5450EA441C330BC2F8F2C63D /* gl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = gl; path = gl.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		547927C6FB2E0B4278B37F97 /* YKBrowseCells.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKBrowseCells.swift; sourceTree = "<group>"; };
+		55D16AA04223D7B73C69D032 /* uz */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = uz; path = uz.lproj/Mihon.strings; sourceTree = "<group>"; };
+		5609E732CC18AF281D914025 /* YKCategoriesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKCategoriesViewController.swift; sourceTree = "<group>"; };
+		563E7B4FE6D8BD4CC7F980F6 /* ceb */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = ceb; path = ceb.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		57D834C6CF374C311BBBF3FF /* YKReaderPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderPageView.swift; sourceTree = "<group>"; };
+		5A2C0F6A785A2BBB9910DF3B /* YKTrackerProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackerProvider.swift; sourceTree = "<group>"; };
+		5C9D435C5F8A0F123326661A /* YKAlert.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKAlert.swift; sourceTree = "<group>"; };
+		5CD0B5AB5057CB5865E59E50 /* YKTabShell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTabShell.swift; sourceTree = "<group>"; };
+		5D210A6D518689C137434344 /* YKSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSheet.swift; sourceTree = "<group>"; };
+		5D59B5FE48CE74CAD279DDF4 /* YKExtensionStoresViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKExtensionStoresViewController.swift; sourceTree = "<group>"; };
+		5E09927D47E22AAE46869C20 /* eo */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = eo; path = eo.lproj/Mihon.strings; sourceTree = "<group>"; };
+		5E8B43C9C37D7A7A6983ECAE /* YKLanguageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKLanguageViewController.swift; sourceTree = "<group>"; };
+		5EC634449D44970649DC45BE /* YoushikiEngine.jar */ = {isa = PBXFileReference; lastKnownFileType = archive.jar; path = YoushikiEngine.jar; sourceTree = "<group>"; };
+		5EF63A67368D1014F1E5591F /* sv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sv; path = sv.lproj/Mihon.strings; sourceTree = "<group>"; };
+		611963B9BBBEA00442C2F89E /* EngineClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngineClient.swift; sourceTree = "<group>"; };
+		61B49CDB001A74E9A1E1146E /* vi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = vi; path = vi.lproj/Mihon.strings; sourceTree = "<group>"; };
+		63244774CC04FE75BAD06B76 /* sc */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sc; path = sc.lproj/Mihon.strings; sourceTree = "<group>"; };
+		63452287ABE7B22A488B0E0B /* YKHistoryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKHistoryViewController.swift; sourceTree = "<group>"; };
+		6358523866768B588B7B8F78 /* fi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = fi; path = fi.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		64204C33027D025EB653A8C2 /* YKLibraryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKLibraryViewController.swift; sourceTree = "<group>"; };
+		649F186816400845CEFE31EA /* RuntimeBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RuntimeBridge.h; sourceTree = "<group>"; };
+		64DC5345F00E66210543FD56 /* hr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = hr; path = hr.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		65071DF19D77C129D34C88BB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6547CCC8D3EC58E73C190248 /* YKSettingsNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSettingsNavigation.swift; sourceTree = "<group>"; };
+		66D51D012F53D7945438B1C9 /* YKLibraryFilterCheck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKLibraryFilterCheck.swift; sourceTree = "<group>"; };
+		66E1F637107BCFE68486AD68 /* fa */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fa; path = fa.lproj/Mihon.strings; sourceTree = "<group>"; };
+		687571E4217C178EE275078C /* YKDownloadsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKDownloadsViewController.swift; sourceTree = "<group>"; };
+		6ABD11434C124071841DEFD9 /* YKStatisticsSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKStatisticsSummary.swift; sourceTree = "<group>"; };
+		6B4F412312688BF407EBC214 /* YKTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTokens.swift; sourceTree = "<group>"; };
+		6D06C17FC8AA1DE7D70CB17A /* YKReadingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReadingStore.swift; sourceTree = "<group>"; };
+		6D8A117287314006ACE0C700 /* YKSourceReconnect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSourceReconnect.swift; sourceTree = "<group>"; };
+		6DE886F69975113220256097 /* ne */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ne; path = ne.lproj/Mihon.strings; sourceTree = "<group>"; };
+		6E9A4D87EB8B0C59A0C04959 /* YKSavedSearches.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSavedSearches.swift; sourceTree = "<group>"; };
+		6F2A3B6B1FB1413DCFF46F42 /* kk */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = kk; path = kk.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		706FECB24E8B64600593B164 /* YKSourcesFilterViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSourcesFilterViewController.swift; sourceTree = "<group>"; };
+		709B553FBBDFF0827CED0DF8 /* YKMigrationSearchSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKMigrationSearchSheet.swift; sourceTree = "<group>"; };
+		70CA3B1D9F92B9E8DCF1169A /* nb-NO */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "nb-NO"; path = "nb-NO.lproj/Mihon.strings"; sourceTree = "<group>"; };
+		713CD83F7179C6257D25F676 /* YKControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKControls.swift; sourceTree = "<group>"; };
+		71D08AD7EFC383A4FC7DD9EF /* YKSuggestions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSuggestions.swift; sourceTree = "<group>"; };
+		722FF9135B180DEA745F6941 /* pt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pt; path = pt.lproj/Mihon.strings; sourceTree = "<group>"; };
+		7405B134E946715CB08ECCB4 /* hr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hr; path = hr.lproj/Mihon.strings; sourceTree = "<group>"; };
+		77D9783BB6C7E8C46BB7D0E7 /* lt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = lt; path = lt.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		77DE2F5BFFC2879C723BA6F9 /* cs */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = cs; path = cs.lproj/Mihon.strings; sourceTree = "<group>"; };
+		78179DD70FAB56CB639C64E5 /* ProbePayload.jar */ = {isa = PBXFileReference; lastKnownFileType = archive.jar; path = ProbePayload.jar; sourceTree = "<group>"; };
+		79EAC52558D92B9E4B2771DD /* YKTrackerBangumiProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackerBangumiProvider.swift; sourceTree = "<group>"; };
+		79FBD0F28D5A66D002855ABE /* fa */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = fa; path = fa.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		7A81B514F3AAC7221A3BFE0C /* YKMoreViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKMoreViewController.swift; sourceTree = "<group>"; };
+		7B1CFB3E4617EF6F84B0C344 /* YKSecurityPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSecurityPolicy.swift; sourceTree = "<group>"; };
+		7B7DC7ECF46E6987A69DA807 /* zh-CN */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-CN"; path = "zh-CN.lproj/Mihon.strings"; sourceTree = "<group>"; };
+		7BA1986C9DF4B965E9E6F2F0 /* YKCredentialStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKCredentialStore.swift; sourceTree = "<group>"; };
+		80768DC7FF430BE61E574819 /* YKReaderChromeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderChromeView.swift; sourceTree = "<group>"; };
+		8173CA324267256CD612E9C4 /* YKReaderFeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderFeed.swift; sourceTree = "<group>"; };
+		81C0CD886002A9D6607CD70A /* lv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = lv; path = lv.lproj/Mihon.strings; sourceTree = "<group>"; };
+		82350B12FD86203E3164A89B /* YKReaderSettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderSettingsSheet.swift; sourceTree = "<group>"; };
+		837902680AEAFD5F85CD3071 /* YKReaderChapterNavigator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderChapterNavigator.swift; sourceTree = "<group>"; };
+		83C863F95B126DBD6540E925 /* YKBrowseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKBrowseViewController.swift; sourceTree = "<group>"; };
+		83FFB32A8F9779E3F4B4EC21 /* pt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = pt; path = pt.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		86D3A4845857C51B85DC37BE /* Roboto-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Regular.ttf"; sourceTree = "<group>"; };
+		86E94FFFE986574960171827 /* YKSourceReconnectDownloads.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSourceReconnectDownloads.swift; sourceTree = "<group>"; };
+		86EB620A28ACC18A8BF21273 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = ru; path = ru.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		877845DE4AA9B0E1998CD369 /* YKNotificationPrivacy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKNotificationPrivacy.swift; sourceTree = "<group>"; };
+		8793393E3A98D636A3B87CA9 /* YKSettingsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSettingsModel.swift; sourceTree = "<group>"; };
+		87EA76D35CA7484E8449E5E9 /* YKSourceCategories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSourceCategories.swift; sourceTree = "<group>"; };
+		8A4A69368EB36CED24D62DEB /* MihonPluralArguments.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = MihonPluralArguments.plist; sourceTree = "<group>"; };
+		8AEC3F5924C3BD03DF2CE526 /* YKLibrarySheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKLibrarySheets.swift; sourceTree = "<group>"; };
+		8BFC37FABBE6087299E08C95 /* YKBulkSelectionBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKBulkSelectionBar.swift; sourceTree = "<group>"; };
+		8C5718C76F49BE3906C76880 /* YKReaderPagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderPagerView.swift; sourceTree = "<group>"; };
+		902622C5126C11506E50D7B4 /* YKReaderSettings+App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "YKReaderSettings+App.swift"; sourceTree = "<group>"; };
+		90864D2516AA6D82B006B92C /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = en; path = en.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		90905BB4E77FB53A352EE1F3 /* RuntimeBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RuntimeBridge.m; sourceTree = "<group>"; };
+		913AADABA7DA60ED6BE1D8ED /* YKBackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKBackupService.swift; sourceTree = "<group>"; };
+		9243021B3B2A1EFB49BD1E69 /* am */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = am; path = am.lproj/Mihon.strings; sourceTree = "<group>"; };
+		9264E54ED84AC0C9FE728F99 /* mr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = mr; path = mr.lproj/Mihon.strings; sourceTree = "<group>"; };
+		936BA9DFCB5E0373EE4CA682 /* YKSettingsComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSettingsComponents.swift; sourceTree = "<group>"; };
+		939DE6C4428024CFD62780E9 /* YKSecurityViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSecurityViewController.swift; sourceTree = "<group>"; };
+		949F5FEE3F71DD1B4CED3F78 /* YKTrackingLoginSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackingLoginSheet.swift; sourceTree = "<group>"; };
+		959B2877C326AF92A20B0B51 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Mihon.strings; sourceTree = "<group>"; };
+		962276A303E1591FBCC7E569 /* as */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = as; path = as.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		970469312A29BC6551AEED35 /* YKExtensionDeepLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKExtensionDeepLink.swift; sourceTree = "<group>"; };
+		97177EE4D95B88FB30AC9854 /* YKTrackerMyAnimeListProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackerMyAnimeListProvider.swift; sourceTree = "<group>"; };
+		975B1D85668811535F9734CE /* ml */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ml; path = ml.lproj/Mihon.strings; sourceTree = "<group>"; };
+		99335C6AD903C3D011A7503B /* YKSourceWebViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSourceWebViewController.swift; sourceTree = "<group>"; };
+		9961F87F6AE92E7DA0EDAD84 /* YKAppLockSecretStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKAppLockSecretStore.swift; sourceTree = "<group>"; };
+		9AE217CFCDD8A7F20D8D5FB6 /* be */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = be; path = be.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		9AE270D81FC1381FA54C8557 /* YKEmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKEmptyStateView.swift; sourceTree = "<group>"; };
+		9B6C2E7824C1E5C14435273C /* YKLocalSourceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKLocalSourceService.swift; sourceTree = "<group>"; };
+		9CCD0F3404D225A231B22837 /* da */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = da; path = da.lproj/Mihon.strings; sourceTree = "<group>"; };
+		9D099A2CE58730AF2C48B507 /* pl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pl; path = pl.lproj/Mihon.strings; sourceTree = "<group>"; };
+		9D4630B2D1C389218F8C0BD8 /* YKUpdatesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKUpdatesViewController.swift; sourceTree = "<group>"; };
+		9DB09FDCAD90DA2DD8A14A46 /* my */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = my; path = my.lproj/Mihon.strings; sourceTree = "<group>"; };
+		9E75F094C4402BBEED843460 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/Mihon.strings; sourceTree = "<group>"; };
+		A0007780296BBC6088107129 /* YKTopBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTopBar.swift; sourceTree = "<group>"; };
+		A03286D0C180B06B3A27BB84 /* lt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = lt; path = lt.lproj/Mihon.strings; sourceTree = "<group>"; };
+		A0DF99787A73A5EE07494308 /* ca */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = ca; path = ca.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		A463736F46000F6C512B83B9 /* YKSavedSearchSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSavedSearchSheet.swift; sourceTree = "<group>"; };
+		A467B827B8BBA99DB19E2146 /* YKTrackingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackingViewController.swift; sourceTree = "<group>"; };
+		A477D35B658465884E3852DB /* sdh */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = sdh; path = sdh.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		A4D2459A05F702DF5692ECE9 /* YKReaderAnimation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderAnimation.swift; sourceTree = "<group>"; };
+		A56CE18B5FA3AE4DEB0061B1 /* YKCloudflare.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKCloudflare.swift; sourceTree = "<group>"; };
+		A66DE1F2FECA0A00FA63F88D /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = tr; path = tr.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		A799AE0C301FA8A802692F20 /* YKNotesAndMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKNotesAndMetadata.swift; sourceTree = "<group>"; };
+		A9A10298BA5C9870E1F6100C /* uz */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = uz; path = uz.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		AB38FF97141A77F5173416F2 /* lib */ = {isa = PBXFileReference; lastKnownFileType = folder; name = lib; path = Runtime/lib; sourceTree = SOURCE_ROOT; };
+		ABE6250D12359033E57797D3 /* YKTrackerSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackerSupport.swift; sourceTree = "<group>"; };
+		AC3AD565095754C619FD2355 /* YKTrackingModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackingModels.swift; sourceTree = "<group>"; };
+		ADDDDF3404F25720C32E5DDD /* sq */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = sq; path = sq.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		AE7B0567E510FA2F435DC3E1 /* YKMangaDetailModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKMangaDetailModel.swift; sourceTree = "<group>"; };
+		AF18F91F8ABDF07F3AD1B28E /* ne */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = ne; path = ne.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		B0BAD9CA576D6230CAFC3C30 /* YKTrackingAuth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackingAuth.swift; sourceTree = "<group>"; };
+		B1D847DF2832DBAC665333A8 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Mihon.strings; sourceTree = "<group>"; };
+		B350271FE29D2EDDEFB86674 /* kk */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = kk; path = kk.lproj/Mihon.strings; sourceTree = "<group>"; };
+		B4BE561E0ACE04E1D5CD2128 /* YKParityProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKParityProbe.swift; sourceTree = "<group>"; };
+		B609B09743BAC487CB028D17 /* in */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = in; path = in.lproj/Mihon.strings; sourceTree = "<group>"; };
+		B65EA71F6F2C082583407EAA /* sk */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = sk; path = sk.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		B6C0BDB283B42FD1BB1B16E5 /* eu */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = eu; path = eu.lproj/Mihon.strings; sourceTree = "<group>"; };
+		B703F360BDAB930F478862B8 /* YKSettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSettingsViewController.swift; sourceTree = "<group>"; };
+		B710944DD62F18FA629A8FEF /* YKLicensesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKLicensesViewController.swift; sourceTree = "<group>"; };
+		B78EBC6FE34BEA0A0314AEA9 /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = el.lproj/Mihon.strings; sourceTree = "<group>"; };
+		B816AAEC6C71B9C4AFF68755 /* YKExtensionsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKExtensionsViewController.swift; sourceTree = "<group>"; };
+		B87A403F55651A75B4647E99 /* YKBiometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKBiometry.swift; sourceTree = "<group>"; };
+		B8FF80F89F64D5398DE04E54 /* YoushikiPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YoushikiPolicy.swift; sourceTree = "<group>"; };
+		BB8B0D01B447AD98D8CD97E4 /* kn */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = kn; path = kn.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		BD1FFE6CAEACF4BA969D486E /* YKExtensionIcons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKExtensionIcons.swift; sourceTree = "<group>"; };
+		C11CB4B7CA0DDC402A93ED3A /* YKReaderPageSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderPageSource.swift; sourceTree = "<group>"; };
+		C1464481711059AF8D2C856A /* mr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = mr; path = mr.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		C150E3F848F7D669AAA3C99A /* YKTrackerComickProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackerComickProvider.swift; sourceTree = "<group>"; };
+		C1E3C7DB03A5A399FFD2C36B /* nn */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nn; path = nn.lproj/Mihon.strings; sourceTree = "<group>"; };
+		C254AAF65EFF0CB1620D033F /* YKAppShellViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKAppShellViewController.swift; sourceTree = "<group>"; };
+		C26A04DC31E1C1DBC6A9E81F /* te */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = te; path = te.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		C33B76EE0357E4B4A6F827D8 /* YKCoverViewerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKCoverViewerController.swift; sourceTree = "<group>"; };
+		C3AE953FE8C0D671D165A2D5 /* YKUpdatesSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKUpdatesSupport.swift; sourceTree = "<group>"; };
+		C4EC2F66D85460E3CB7C0C94 /* YKReaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderViewController.swift; sourceTree = "<group>"; };
+		C71841165420C4532CDE5840 /* YKGalleryPreviewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKGalleryPreviewController.swift; sourceTree = "<group>"; };
+		C7318E8F1F07FD6FB4EB43BE /* YKMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKMenu.swift; sourceTree = "<group>"; };
+		C7529A0A42F9F909739E3E18 /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/Mihon.strings; sourceTree = "<group>"; };
+		C8C8DFE13F993CFB23E54541 /* Roboto-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Roboto-LICENSE.txt"; sourceTree = "<group>"; };
+		C8D8773EBD94378F581B824B /* my */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = my; path = my.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		C8EA038C702852432B285F60 /* jv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = jv; path = jv.lproj/Mihon.strings; sourceTree = "<group>"; };
+		C8FB1A7E68ED23365A8EB929 /* YKAppContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKAppContext.swift; sourceTree = "<group>"; };
+		C946D91CF28FB08BB2A21496 /* YKExtensionDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKExtensionDetailViewController.swift; sourceTree = "<group>"; };
+		CA08EA843BA02CED9DC4ED00 /* cv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = cv; path = cv.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		CC044347F0ADF6630D6A237E /* YKCoverCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKCoverCell.swift; sourceTree = "<group>"; };
+		CC7A2E3987782BB54BC607BA /* LibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryStore.swift; sourceTree = "<group>"; };
+		CC925B0C4C0F7343808A9E9C /* YKLibraryQuery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKLibraryQuery.swift; sourceTree = "<group>"; };
+		CC9919C2BA899D15A7CEAB40 /* YKBackupWire.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKBackupWire.swift; sourceTree = "<group>"; };
+		CCACA99B829CCF6EAF19402D /* YKReaderSettingsSections.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderSettingsSections.swift; sourceTree = "<group>"; };
+		CCAE53E431B1968B3AEDBDA9 /* YKUpdateRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKUpdateRules.swift; sourceTree = "<group>"; };
+		CCE66FD4058B9FB27C88C229 /* sah */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = sah; path = sah.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		CDA092D5E48D9B8727DA4BE1 /* ml */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = ml; path = ml.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		CF4333A972E27BD36DCA32CD /* YKAppIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKAppIcon.swift; sourceTree = "<group>"; };
+		CFE81A3E78106AB67DEB84FA /* YKReaderText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderText.swift; sourceTree = "<group>"; };
+		CFFC5EACD2FD60370FFC352C /* ro */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = ro; path = ro.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		D196013BE0D2CD3F2CE5A075 /* YKExtensionItemCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKExtensionItemCell.swift; sourceTree = "<group>"; };
+		D29606C97334CF547D78E7DC /* bg */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = bg; path = bg.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		D2EE872F8C9B8EE9FEB59E40 /* YKCrashNoteViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKCrashNoteViewController.swift; sourceTree = "<group>"; };
+		D40D8343896522308FAE5B98 /* YKTrackingHTTP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackingHTTP.swift; sourceTree = "<group>"; };
+		D4AFF7AA7E94D6742AF7B3B3 /* YKMigrationModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKMigrationModel.swift; sourceTree = "<group>"; };
+		D505627F80A018037E0E1ABD /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = nl; path = nl.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		D5F630DB6736526550F9E6CE /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Mihon.strings; sourceTree = "<group>"; };
+		D6252BB19E5B0171F6A8EC37 /* ExtensionInstaller.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionInstaller.swift; sourceTree = "<group>"; };
+		D89858697C1B8DC32C6057B1 /* ro */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ro; path = ro.lproj/Mihon.strings; sourceTree = "<group>"; };
+		D9652235D21B047131D28CB9 /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = ar; path = ar.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		DA8B406FFFCDB7316B4482C8 /* YKChapterDiff.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKChapterDiff.swift; sourceTree = "<group>"; };
+		DC183ABCE7678E6D1D84F5B3 /* YKGlobalSearchViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKGlobalSearchViewController.swift; sourceTree = "<group>"; };
+		DCB4600D3015CEB0CD681E3C /* YKTrackerKitsuProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackerKitsuProvider.swift; sourceTree = "<group>"; };
+		DE36EA46C6B0B23C58017E21 /* sk */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sk; path = sk.lproj/Mihon.strings; sourceTree = "<group>"; };
+		DF17ED9A494E066D68D88E6F /* YKReaderSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderSettings.swift; sourceTree = "<group>"; };
+		DF2B0D48FE07704E0722B259 /* eo */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = eo; path = eo.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		DF56F8B033C97458462747A8 /* YKExtensionStrings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKExtensionStrings.swift; sourceTree = "<group>"; };
+		DF87DA3FA5A82461705A55EF /* bn */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = bn; path = bn.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		DF8FF4F3A0B9FFFAF36DA2F4 /* YKDownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKDownloadManager.swift; sourceTree = "<group>"; };
+		DFB6B2B291CD5E7F6E04C7B5 /* YKScreenTiming.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKScreenTiming.swift; sourceTree = "<group>"; };
+		DFCB9637E4DA92720434CA73 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = de; path = de.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		E0BAD9BBD46E0257D87DC91F /* sa */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sa; path = sa.lproj/Mihon.strings; sourceTree = "<group>"; };
+		E1169DAD455E2A945C77E2AA /* YKSettingsSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSettingsSheets.swift; sourceTree = "<group>"; };
+		E17FB37D07E88250D3EB7B38 /* YKEngineAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKEngineAPI.swift; sourceTree = "<group>"; };
+		E1D33AA31E21D9C388F32D5D /* YKAppLockViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKAppLockViews.swift; sourceTree = "<group>"; };
+		E254B910467AFCAA9A0788B0 /* vi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = vi; path = vi.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		E3B31D97C63471FA44724211 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		E4DE0DDFEC34DA6574093859 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = es; path = es.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		E4E5E873A4A70FD3E15A047A /* YKCoverPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKCoverPalette.swift; sourceTree = "<group>"; };
+		E503A65CCA50D535958C986B /* sdh */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sdh; path = sdh.lproj/Mihon.strings; sourceTree = "<group>"; };
+		E5056E7354C786456D1D483A /* YKSourceReconnectLaunch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSourceReconnectLaunch.swift; sourceTree = "<group>"; };
+		E69C5A7FF421574933D4F494 /* hu */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hu; path = hu.lproj/Mihon.strings; sourceTree = "<group>"; };
+		E7263F6779F140CA7E344CCC /* YKReservedRegions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReservedRegions.swift; sourceTree = "<group>"; };
+		E782D59D8857EA7AF444534B /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = nl.lproj/Mihon.strings; sourceTree = "<group>"; };
+		E9708B3FD248F15B976551AF /* YKSourcePreferencesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSourcePreferencesViewController.swift; sourceTree = "<group>"; };
+		EA3B25DF5BBED5D2D32CB2CE /* YKImageLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKImageLoader.swift; sourceTree = "<group>"; };
+		EAA511F739DAEEC1564103F4 /* YKClearDatabaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKClearDatabaseViewController.swift; sourceTree = "<group>"; };
+		EB3DCF23B25D410CFDFE302D /* be */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = be; path = be.lproj/Mihon.strings; sourceTree = "<group>"; };
+		EB8ABD36B7AAD4C522E94EBC /* YKDetailComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKDetailComponents.swift; sourceTree = "<group>"; };
+		EBC9352B670A412B2714E87F /* kn */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = kn; path = kn.lproj/Mihon.strings; sourceTree = "<group>"; };
+		EBDF9DD1F74518213BBCC9D7 /* YKUpcomingUpdatesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKUpcomingUpdatesViewController.swift; sourceTree = "<group>"; };
+		EBE496D836597824D66BD972 /* pt-BR */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = "pt-BR"; path = "pt-BR.lproj/Mihon.stringsdict"; sourceTree = "<group>"; };
+		ED809ACD62B7E979F9557E8C /* YKMangaDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKMangaDetailViewController.swift; sourceTree = "<group>"; };
+		EDBA071DD009BFB3D72D559C /* Youshiki-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Youshiki-Bridging-Header.h"; sourceTree = "<group>"; };
+		EF6A2803607789729F7B1598 /* jv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = jv; path = jv.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		F0776AA50B3DCD619D792C8D /* YKReaderEffects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderEffects.swift; sourceTree = "<group>"; };
+		F0D3C83B5ADFDF4A065001F9 /* kmr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = kmr; path = kmr.lproj/Mihon.strings; sourceTree = "<group>"; };
+		F129BAE08417FA1325057DDE /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = fr; path = fr.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		F133A19CF892CF5D24E0314C /* zh-TW */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-TW"; path = "zh-TW.lproj/Mihon.strings"; sourceTree = "<group>"; };
+		F14405DD0D5F875F59738954 /* YKPagePreviewsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKPagePreviewsSheet.swift; sourceTree = "<group>"; };
+		F24A7FEFC46DF8343541603F /* ExtensionIndex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionIndex.swift; sourceTree = "<group>"; };
+		F3225B4737896E6272F102DB /* ca */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ca; path = ca.lproj/Mihon.strings; sourceTree = "<group>"; };
+		F3B2ECFB478CE42428F01AAF /* YKFeedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKFeedStore.swift; sourceTree = "<group>"; };
+		F64201D64E1225675CBA8FA2 /* YKBrowseSelfCheck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKBrowseSelfCheck.swift; sourceTree = "<group>"; };
+		F675076D73F3AF36F46ACB6E /* sa */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = sa; path = sa.lproj/Mihon.stringsdict; sourceTree = "<group>"; };
+		F7143844593DAF2D71CDA00F /* YKMigrationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKMigrationViewController.swift; sourceTree = "<group>"; };
+		F820E06A097F9A80AEB85237 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F905DF173ECEE4C5C05AB0CE /* YKDownloadReconcile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKDownloadReconcile.swift; sourceTree = "<group>"; };
+		F952BFF97E77EC5A92C375BB /* YKUpdateErrorsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKUpdateErrorsViewController.swift; sourceTree = "<group>"; };
+		F95A35B027CDAE841F1D0A55 /* YKTrackerHikkaProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTrackerHikkaProvider.swift; sourceTree = "<group>"; };
+		F9AFD43CA46FE58155CCFAD5 /* YKSettingsDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKSettingsDetailViewController.swift; sourceTree = "<group>"; };
+		FAF572C09E441F1C3BE2A474 /* ceb */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ceb; path = ceb.lproj/Mihon.strings; sourceTree = "<group>"; };
+		FB592796C9E5616C77BD9364 /* YKDiagnosticsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKDiagnosticsViewController.swift; sourceTree = "<group>"; };
+		FBBC3B4A612FB21CCB000C8F /* sq */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sq; path = sq.lproj/Mihon.strings; sourceTree = "<group>"; };
+		FCA9129CFEAF5CFCDBCACE71 /* Youshiki.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Youshiki.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FCC771F9BCE03F8127B6E071 /* as */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = as; path = as.lproj/Mihon.strings; sourceTree = "<group>"; };
+		FCD7C08B8FF0A8BB0E3B765E /* bn */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = bn; path = bn.lproj/Mihon.strings; sourceTree = "<group>"; };
+		FD0580EEEA637796DA0323E9 /* YKExtensionSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKExtensionSettings.swift; sourceTree = "<group>"; };
+		FD70591001BF89EB38404DC7 /* YKTagsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKTagsSheet.swift; sourceTree = "<group>"; };
+		FF3DDF0188D7DE6821F8340F /* YKReaderNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YKReaderNavigation.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		97009A1A6E63CAEFE8C3A681 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E5951973E8250DDCA43CAB0 /* OpenJDK.xcframework in Frameworks */,
+				2D2A566B5C6E36A33319B552 /* MMKV in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0448F24483CD6A4424C3F02F /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				5129194FEDCABA8438B003A6 /* YKAboutSupportViewController.swift */,
+				CF4333A972E27BD36DCA32CD /* YKAppIcon.swift */,
+				323FFD6E8D2360989EBEB10F /* YKBatchAddViewController.swift */,
+				EAA511F739DAEEC1564103F4 /* YKClearDatabaseViewController.swift */,
+				D2EE872F8C9B8EE9FEB59E40 /* YKCrashNoteViewController.swift */,
+				195B99A61D390CEDAFBC3BD7 /* YKCustomizeTabsSheet.swift */,
+				FB592796C9E5616C77BD9364 /* YKDiagnosticsViewController.swift */,
+				5E8B43C9C37D7A7A6983ECAE /* YKLanguageViewController.swift */,
+				B710944DD62F18FA629A8FEF /* YKLicensesViewController.swift */,
+				7A81B514F3AAC7221A3BFE0C /* YKMoreViewController.swift */,
+				22BB80DFF887E2DE605299DB /* YKOnboardingFlowViewController.swift */,
+				2A559A4E99B11F56002D7F69 /* YKSettingsCatalog.swift */,
+				936BA9DFCB5E0373EE4CA682 /* YKSettingsComponents.swift */,
+				F9AFD43CA46FE58155CCFAD5 /* YKSettingsDetailViewController.swift */,
+				8793393E3A98D636A3B87CA9 /* YKSettingsModel.swift */,
+				6547CCC8D3EC58E73C190248 /* YKSettingsNavigation.swift */,
+				E1169DAD455E2A945C77E2AA /* YKSettingsSheets.swift */,
+				B703F360BDAB930F478862B8 /* YKSettingsViewController.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		084AB1BBC5CD201636927248 /* Downloads */ = {
+			isa = PBXGroup;
+			children = (
+				687571E4217C178EE275078C /* YKDownloadsViewController.swift */,
+			);
+			path = Downloads;
+			sourceTree = "<group>";
+		};
+		0FD11C2DFD4A373D76C6F0F5 /* Reader */ = {
+			isa = PBXGroup;
+			children = (
+				C71841165420C4532CDE5840 /* YKGalleryPreviewController.swift */,
+				A4D2459A05F702DF5692ECE9 /* YKReaderAnimation.swift */,
+				837902680AEAFD5F85CD3071 /* YKReaderChapterNavigator.swift */,
+				80768DC7FF430BE61E574819 /* YKReaderChromeView.swift */,
+				F0776AA50B3DCD619D792C8D /* YKReaderEffects.swift */,
+				8173CA324267256CD612E9C4 /* YKReaderFeed.swift */,
+				FF3DDF0188D7DE6821F8340F /* YKReaderNavigation.swift */,
+				8C5718C76F49BE3906C76880 /* YKReaderPagerView.swift */,
+				C11CB4B7CA0DDC402A93ED3A /* YKReaderPageSource.swift */,
+				57D834C6CF374C311BBBF3FF /* YKReaderPageView.swift */,
+				DF17ED9A494E066D68D88E6F /* YKReaderSettings.swift */,
+				902622C5126C11506E50D7B4 /* YKReaderSettings+App.swift */,
+				CCACA99B829CCF6EAF19402D /* YKReaderSettingsSections.swift */,
+				82350B12FD86203E3164A89B /* YKReaderSettingsSheet.swift */,
+				2F1489B6BD43D5563F38B23C /* YKReaderStripView.swift */,
+				CFE81A3E78106AB67DEB84FA /* YKReaderText.swift */,
+				1D8C638B2C4B2E6DB9A9CEC8 /* YKReaderTransitionView.swift */,
+				C4EC2F66D85460E3CB7C0C94 /* YKReaderViewController.swift */,
+			);
+			path = Reader;
+			sourceTree = "<group>";
+		};
+		109FE8A2BD6F7C01F12A01DD /* Runtime */ = {
+			isa = PBXGroup;
+			children = (
+				401F8371528D50C58C8119D3 /* cacerts */,
+				AB38FF97141A77F5173416F2 /* lib */,
+			);
+			path = Runtime;
+			sourceTree = "<group>";
+		};
+		1F231139F9B45755B01D465A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FCA9129CFEAF5CFCDBCACE71 /* Youshiki.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29641DC2FE849D12207F4F50 /* Backup */ = {
+			isa = PBXGroup;
+			children = (
+				0AB92BD4748F934EF3BD5297 /* YKBackupViewController.swift */,
+				CC9919C2BA899D15A7CEAB40 /* YKBackupWire.swift */,
+			);
+			path = Backup;
+			sourceTree = "<group>";
+		};
+		328AFE410B502A36707AA6A8 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				63452287ABE7B22A488B0E0B /* YKHistoryViewController.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		3AD6D2968FB964080517C849 /* Browse */ = {
+			isa = PBXGroup;
+			children = (
+				547927C6FB2E0B4278B37F97 /* YKBrowseCells.swift */,
+				83C863F95B126DBD6540E925 /* YKBrowseViewController.swift */,
+				F3B2ECFB478CE42428F01AAF /* YKFeedStore.swift */,
+				1265BF5EC1FA7FAB606B0EB4 /* YKFeedViewController.swift */,
+				87EA76D35CA7484E8449E5E9 /* YKSourceCategories.swift */,
+				706FECB24E8B64600593B164 /* YKSourcesFilterViewController.swift */,
+			);
+			path = Browse;
+			sourceTree = "<group>";
+		};
+		55915E2DA08FA555C44629BE /* Policy */ = {
+			isa = PBXGroup;
+			children = (
+				B8FF80F89F64D5398DE04E54 /* YoushikiPolicy.swift */,
+			);
+			path = Policy;
+			sourceTree = "<group>";
+		};
+		5BB1573CCC4C48EDBAEC5C49 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				D6252BB19E5B0171F6A8EC37 /* ExtensionInstaller.swift */,
+				F905DF173ECEE4C5C05AB0CE /* YKDownloadReconcile.swift */,
+				44B136F92BCC5864C8939974 /* YKExtensionAddStoreSheet.swift */,
+				4E483064D1C93EBB0CC351C6 /* YKExtensionComponents.swift */,
+				970469312A29BC6551AEED35 /* YKExtensionDeepLink.swift */,
+				C946D91CF28FB08BB2A21496 /* YKExtensionDetailViewController.swift */,
+				300E9172FDD525AF23E0D4CB /* YKExtensionEngine.swift */,
+				D196013BE0D2CD3F2CE5A075 /* YKExtensionItemCell.swift */,
+				FD0580EEEA637796DA0323E9 /* YKExtensionSettings.swift */,
+				5D59B5FE48CE74CAD279DDF4 /* YKExtensionStoresViewController.swift */,
+				DF56F8B033C97458462747A8 /* YKExtensionStrings.swift */,
+				B816AAEC6C71B9C4AFF68755 /* YKExtensionsViewController.swift */,
+				098D881F792D6D5EF1F58BEF /* YKExtensionTrustSheet.swift */,
+				86E94FFFE986574960171827 /* YKSourceReconnectDownloads.swift */,
+				E5056E7354C786456D1D483A /* YKSourceReconnectLaunch.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		5F7DC6441E5851AF1D485961 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				5609E732CC18AF281D914025 /* YKCategoriesViewController.swift */,
+				CC044347F0ADF6630D6A237E /* YKCoverCell.swift */,
+				66D51D012F53D7945438B1C9 /* YKLibraryFilterCheck.swift */,
+				2C7AB2AC611723322F8F60D8 /* YKLibraryModel.swift */,
+				CC925B0C4C0F7343808A9E9C /* YKLibraryQuery.swift */,
+				8AEC3F5924C3BD03DF2CE526 /* YKLibrarySheets.swift */,
+				64204C33027D025EB653A8C2 /* YKLibraryViewController.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		5FF1DF9DE0A95EADC1852712 /* Statistics */ = {
+			isa = PBXGroup;
+			children = (
+				6ABD11434C124071841DEFD9 /* YKStatisticsSummary.swift */,
+				3B929DB9C8DD5F3F1845BC71 /* YKStatisticsViewController.swift */,
+			);
+			path = Statistics;
+			sourceTree = "<group>";
+		};
+		62B3366BF718AF0B61B93514 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				F64201D64E1225675CBA8FA2 /* YKBrowseSelfCheck.swift */,
+				8BFC37FABBE6087299E08C95 /* YKBulkSelectionBar.swift */,
+				A56CE18B5FA3AE4DEB0061B1 /* YKCloudflare.swift */,
+				186BD2B151C5C8B4931CB9B6 /* YKFiltersSheet.swift */,
+				DC183ABCE7678E6D1D84F5B3 /* YKGlobalSearchViewController.swift */,
+				3CCA6A12E7FA92A377B529B9 /* YKMangaCells.swift */,
+				6E9A4D87EB8B0C59A0C04959 /* YKSavedSearches.swift */,
+				A463736F46000F6C512B83B9 /* YKSavedSearchSheet.swift */,
+				E9708B3FD248F15B976551AF /* YKSourcePreferencesViewController.swift */,
+				21469E407C01A39E28E290C5 /* YKSourceSearchViewController.swift */,
+				99335C6AD903C3D011A7503B /* YKSourceWebViewController.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		74A430186BF4E9FA0B084884 /* Youshiki */ = {
+			isa = PBXGroup;
+			children = (
+				C8AC6375C96B2F19A8F06BE6 /* DesignSystem */,
+				FC4BB69545A8A95F127991BA /* Engine */,
+				F28ACD3A8C24A6678D7629C5 /* Fonts */,
+				DF5916A5970290FAF2222869 /* Localization */,
+				55915E2DA08FA555C44629BE /* Policy */,
+				D36AD757C65474259B4E13FB /* Product */,
+				79794712B594752B90C990FC /* Store */,
+				E3B31D97C63471FA44724211 /* App.swift */,
+				65071DF19D77C129D34C88BB /* Assets.xcassets */,
+				F820E06A097F9A80AEB85237 /* PrivacyInfo.xcprivacy */,
+				649F186816400845CEFE31EA /* RuntimeBridge.h */,
+				90905BB4E77FB53A352EE1F3 /* RuntimeBridge.m */,
+				EDBA071DD009BFB3D72D559C /* Youshiki-Bridging-Header.h */,
+			);
+			path = Youshiki;
+			sourceTree = "<group>";
+		};
+		752D0E349C0932B1B3741F85 /* LocalSource */ = {
+			isa = PBXGroup;
+			children = (
+				9B6C2E7824C1E5C14435273C /* YKLocalSourceService.swift */,
+				11E15B0DC2907AC68E92B6E6 /* YKLocalSourceViewController.swift */,
+			);
+			path = LocalSource;
+			sourceTree = "<group>";
+		};
+		79794712B594752B90C990FC /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				1EF68F25D27D3FDC3EB3288D /* AppPaths.swift */,
+				F24A7FEFC46DF8343541603F /* ExtensionIndex.swift */,
+				1FC51C29C824891FFA57AB7E /* ExtensionStore.swift */,
+				2ECCDE2FBBEE7EB1B495A4AF /* JSONFile.swift */,
+				CC7A2E3987782BB54BC607BA /* LibraryStore.swift */,
+				C8FB1A7E68ED23365A8EB929 /* YKAppContext.swift */,
+				409CC98FC7E9BB8326128A77 /* YKBackgroundTasks.swift */,
+				913AADABA7DA60ED6BE1D8ED /* YKBackupService.swift */,
+				7BA1986C9DF4B965E9E6F2F0 /* YKCredentialStore.swift */,
+				DF8FF4F3A0B9FFFAF36DA2F4 /* YKDownloadManager.swift */,
+				BD1FFE6CAEACF4BA969D486E /* YKExtensionIcons.swift */,
+				EA3B25DF5BBED5D2D32CB2CE /* YKImageLoader.swift */,
+				239664682151321DFB32A403 /* YKLibraryUpdater.swift */,
+				1BAEFF821855A07E9C5292F5 /* YKLocalization.swift */,
+				6D06C17FC8AA1DE7D70CB17A /* YKReadingStore.swift */,
+				6D8A117287314006ACE0C700 /* YKSourceReconnect.swift */,
+				53D2A9F9F293E998F0E0408A /* YKSourcesCache.swift */,
+				0862B3FD420F188C9B46918D /* YKTrackingService.swift */,
+				CCAE53E431B1968B3AEDBDA9 /* YKUpdateRules.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		890DF1A419E03458C48AB56A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3FC0E8A2F2C9A74A83B7D3FC /* OpenJDK.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		96B026312706A7C395DD6D9A /* Updates */ = {
+			isa = PBXGroup;
+			children = (
+				DA8B406FFFCDB7316B4482C8 /* YKChapterDiff.swift */,
+				EBDF9DD1F74518213BBCC9D7 /* YKUpcomingUpdatesViewController.swift */,
+				F952BFF97E77EC5A92C375BB /* YKUpdateErrorsViewController.swift */,
+				C3AE953FE8C0D671D165A2D5 /* YKUpdatesSupport.swift */,
+				9D4630B2D1C389218F8C0BD8 /* YKUpdatesViewController.swift */,
+			);
+			path = Updates;
+			sourceTree = "<group>";
+		};
+		98FAE61B9A7EF0A0E390C97A /* AppShell */ = {
+			isa = PBXGroup;
+			children = (
+				C254AAF65EFF0CB1620D033F /* YKAppShellViewController.swift */,
+			);
+			path = AppShell;
+			sourceTree = "<group>";
+		};
+		990EA2E9E19E7006F037B95C = {
+			isa = PBXGroup;
+			children = (
+				C8345252EB978E2D4829D0C3 /* Java */,
+				109FE8A2BD6F7C01F12A01DD /* Runtime */,
+				74A430186BF4E9FA0B084884 /* Youshiki */,
+				890DF1A419E03458C48AB56A /* Frameworks */,
+				1F231139F9B45755B01D465A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A2D229AA61B5E4A1CDD9F870 /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				39F0BA5140BCE25B5B7049A4 /* YKAppLockController.swift */,
+				9961F87F6AE92E7DA0EDAD84 /* YKAppLockSecretStore.swift */,
+				E1D33AA31E21D9C388F32D5D /* YKAppLockViews.swift */,
+				B87A403F55651A75B4647E99 /* YKBiometry.swift */,
+				877845DE4AA9B0E1998CD369 /* YKNotificationPrivacy.swift */,
+				7B1CFB3E4617EF6F84B0C344 /* YKSecurityPolicy.swift */,
+				373A0784425C6A5D4CB7B983 /* YKSecuritySettings.swift */,
+				939DE6C4428024CFD62780E9 /* YKSecurityViewController.swift */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		BC8F28999F212274C0EFB865 /* Tracking */ = {
+			isa = PBXGroup;
+			children = (
+				360B31BDA6B3A93312E0A7F0 /* YKTrackerAniListProvider.swift */,
+				79EAC52558D92B9E4B2771DD /* YKTrackerBangumiProvider.swift */,
+				C150E3F848F7D669AAA3C99A /* YKTrackerComickProvider.swift */,
+				3CC6CAC770A35EF93EA714BB /* YKTrackerEnhancedProviders.swift */,
+				F95A35B027CDAE841F1D0A55 /* YKTrackerHikkaProvider.swift */,
+				DCB4600D3015CEB0CD681E3C /* YKTrackerKitsuProvider.swift */,
+				084E830FEA0886D240F07AFD /* YKTrackerMangaBakaProvider.swift */,
+				19BE8D43F032127CAC778CC6 /* YKTrackerMangaUpdatesProvider.swift */,
+				97177EE4D95B88FB30AC9854 /* YKTrackerMyAnimeListProvider.swift */,
+				5A2C0F6A785A2BBB9910DF3B /* YKTrackerProvider.swift */,
+				4750734519616DCF8C3D9EA4 /* YKTrackerSession.swift */,
+				34B87FA3F2DFE6309CBD4D8B /* YKTrackerShikimoriProvider.swift */,
+				ABE6250D12359033E57797D3 /* YKTrackerSupport.swift */,
+				B0BAD9CA576D6230CAFC3C30 /* YKTrackingAuth.swift */,
+				D40D8343896522308FAE5B98 /* YKTrackingHTTP.swift */,
+				949F5FEE3F71DD1B4CED3F78 /* YKTrackingLoginSheet.swift */,
+				AC3AD565095754C619FD2355 /* YKTrackingModels.swift */,
+				1BAD0E581588AB989306C965 /* YKTrackingPolicy.swift */,
+				4448056C0E157E8DEFC8808C /* YKTrackingSearchViewController.swift */,
+				53C893C4DFBB5826DE9A407F /* YKTrackingSettingsViewController.swift */,
+				30CC069E541DD2D78865811B /* YKTrackingUI.swift */,
+				A467B827B8BBA99DB19E2146 /* YKTrackingViewController.swift */,
+			);
+			path = Tracking;
+			sourceTree = "<group>";
+		};
+		C8345252EB978E2D4829D0C3 /* Java */ = {
+			isa = PBXGroup;
+			children = (
+				43AE183461B73ADDA6DDD9F1 /* ProbeEngine.jar */,
+				78179DD70FAB56CB639C64E5 /* ProbePayload.jar */,
+				5EC634449D44970649DC45BE /* YoushikiEngine.jar */,
+			);
+			path = Java;
+			sourceTree = "<group>";
+		};
+		C8AC6375C96B2F19A8F06BE6 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				5C9D435C5F8A0F123326661A /* YKAlert.swift */,
+				713CD83F7179C6257D25F676 /* YKControls.swift */,
+				E4E5E873A4A70FD3E15A047A /* YKCoverPalette.swift */,
+				9AE270D81FC1381FA54C8557 /* YKEmptyStateView.swift */,
+				C7318E8F1F07FD6FB4EB43BE /* YKMenu.swift */,
+				E7263F6779F140CA7E344CCC /* YKReservedRegions.swift */,
+				DFB6B2B291CD5E7F6E04C7B5 /* YKScreenTiming.swift */,
+				0E9075C05081917D9AD4914C /* YKScroll.swift */,
+				5D210A6D518689C137434344 /* YKSheet.swift */,
+				08F063F2455127D62C332DEC /* YKStyle.swift */,
+				5CD0B5AB5057CB5865E59E50 /* YKTabShell.swift */,
+				17D980DF6196C4781F35BE47 /* YKTheme.swift */,
+				6B4F412312688BF407EBC214 /* YKTokens.swift */,
+				A0007780296BBC6088107129 /* YKTopBar.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		D36AD757C65474259B4E13FB /* Product */ = {
+			isa = PBXGroup;
+			children = (
+				98FAE61B9A7EF0A0E390C97A /* AppShell */,
+				29641DC2FE849D12207F4F50 /* Backup */,
+				3AD6D2968FB964080517C849 /* Browse */,
+				DEE538F941F989DFB93A375D /* Detail */,
+				084AB1BBC5CD201636927248 /* Downloads */,
+				328AFE410B502A36707AA6A8 /* History */,
+				5F7DC6441E5851AF1D485961 /* Library */,
+				752D0E349C0932B1B3741F85 /* LocalSource */,
+				0FD11C2DFD4A373D76C6F0F5 /* Reader */,
+				62B3366BF718AF0B61B93514 /* Search */,
+				A2D229AA61B5E4A1CDD9F870 /* Security */,
+				0448F24483CD6A4424C3F02F /* Settings */,
+				5FF1DF9DE0A95EADC1852712 /* Statistics */,
+				5BB1573CCC4C48EDBAEC5C49 /* Store */,
+				BC8F28999F212274C0EFB865 /* Tracking */,
+				96B026312706A7C395DD6D9A /* Updates */,
+			);
+			path = Product;
+			sourceTree = "<group>";
+		};
+		DEE538F941F989DFB93A375D /* Detail */ = {
+			isa = PBXGroup;
+			children = (
+				C33B76EE0357E4B4A6F827D8 /* YKCoverViewerController.swift */,
+				EB8ABD36B7AAD4C522E94EBC /* YKDetailComponents.swift */,
+				253552D23F192C99F8CE9080 /* YKDetailSheets.swift */,
+				AE7B0567E510FA2F435DC3E1 /* YKMangaDetailModel.swift */,
+				ED809ACD62B7E979F9557E8C /* YKMangaDetailViewController.swift */,
+				D4AFF7AA7E94D6742AF7B3B3 /* YKMigrationModel.swift */,
+				709B553FBBDFF0827CED0DF8 /* YKMigrationSearchSheet.swift */,
+				F7143844593DAF2D71CDA00F /* YKMigrationViewController.swift */,
+				A799AE0C301FA8A802692F20 /* YKNotesAndMetadata.swift */,
+				F14405DD0D5F875F59738954 /* YKPagePreviewsSheet.swift */,
+				71D08AD7EFC383A4FC7DD9EF /* YKSuggestions.swift */,
+				FD70591001BF89EB38404DC7 /* YKTagsSheet.swift */,
+			);
+			path = Detail;
+			sourceTree = "<group>";
+		};
+		DF5916A5970290FAF2222869 /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				3B3375E5B0F3A8F3B615D0EE /* Mihon.strings */,
+				2EC56983F7531D5668094CC2 /* Mihon.stringsdict */,
+				8A4A69368EB36CED24D62DEB /* MihonPluralArguments.plist */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+		F28ACD3A8C24A6678D7629C5 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				C8C8DFE13F993CFB23E54541 /* Roboto-LICENSE.txt */,
+				86D3A4845857C51B85DC37BE /* Roboto-Regular.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		FC4BB69545A8A95F127991BA /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				611963B9BBBEA00442C2F89E /* EngineClient.swift */,
+				305777FB72A93FB50F4D8674 /* EngineProbe.swift */,
+				E17FB37D07E88250D3EB7B38 /* YKEngineAPI.swift */,
+				B4BE561E0ACE04E1D5CD2128 /* YKParityProbe.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A9C9386ED2DB168F813D8EB8 /* Youshiki */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F8405BF8D03D2AB56F9FB452 /* Build configuration list for PBXNativeTarget "Youshiki" */;
+			buildPhases = (
+				116CBD3A0731C1523D3B8F68 /* Sources */,
+				73009242D67A1DBA1F636836 /* Resources */,
+				97009A1A6E63CAEFE8C3A681 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Youshiki;
+			packageProductDependencies = (
+				C2D0151C57A62F4763392BA1 /* MMKV */,
+			);
+			productName = Youshiki;
+			productReference = FCA9129CFEAF5CFCDBCACE71 /* Youshiki.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D1144219D72542BC4B6E5A31 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					A9C9386ED2DB168F813D8EB8 = {
+						DevelopmentTeam = JVVUN7BSSF;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B94F2A65EAAB662BC3A8E5B3 /* Build configuration list for PBXProject "Youshiki" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				am,
+				ar,
+				as,
+				be,
+				bg,
+				bn,
+				ca,
+				ceb,
+				cs,
+				cv,
+				da,
+				de,
+				el,
+				en,
+				eo,
+				es,
+				eu,
+				fa,
+				fi,
+				fil,
+				fr,
+				gl,
+				he,
+				hi,
+				hr,
+				hu,
+				in,
+				it,
+				ja,
+				jv,
+				"ka-GE",
+				kk,
+				km,
+				kmr,
+				kn,
+				ko,
+				lt,
+				lv,
+				ml,
+				mr,
+				ms,
+				my,
+				"nb-NO",
+				ne,
+				nl,
+				nn,
+				pl,
+				pt,
+				"pt-BR",
+				ro,
+				ru,
+				sa,
+				sah,
+				sc,
+				sdh,
+				sk,
+				sq,
+				sr,
+				sv,
+				ta,
+				te,
+				th,
+				tr,
+				uk,
+				uz,
+				vi,
+				"zh-CN",
+				"zh-TW",
+			);
+			mainGroup = 990EA2E9E19E7006F037B95C;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				34D0A9BACD29FD082E4E8413 /* XCRemoteSwiftPackageReference "MMKV" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1F231139F9B45755B01D465A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A9C9386ED2DB168F813D8EB8 /* Youshiki */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		73009242D67A1DBA1F636836 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				36CD4B4BD1D794C068D06ADC /* Assets.xcassets in Resources */,
+				FF9262C5EA5A752856F8C5A9 /* Mihon.strings in Resources */,
+				DAF55DC2828DF4862AEEE089 /* Mihon.stringsdict in Resources */,
+				9552D96634A89B9A00E9148D /* MihonPluralArguments.plist in Resources */,
+				0C5618E36686265912CBE305 /* PrivacyInfo.xcprivacy in Resources */,
+				61A4062E77B490D168DE8204 /* ProbeEngine.jar in Resources */,
+				6C7549E55CA4FB01D723323B /* ProbePayload.jar in Resources */,
+				2D183D6CCC1DB02EAF358702 /* Roboto-LICENSE.txt in Resources */,
+				06CAB8C342041083D16CDC6B /* Roboto-Regular.ttf in Resources */,
+				15FEE29F35AE135E864A2003 /* YoushikiEngine.jar in Resources */,
+				271C0AFB891A2F9647185BD2 /* cacerts in Resources */,
+				B22F9A951B6DD81607282EF5 /* lib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		116CBD3A0731C1523D3B8F68 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C86E9E48E4473D7D1899F19B /* App.swift in Sources */,
+				93D55C589E09118D821A4A33 /* AppPaths.swift in Sources */,
+				18029FE37BDFA84BAC8F4D0D /* EngineClient.swift in Sources */,
+				CA3ABAF994B029B56BBFE1E2 /* EngineProbe.swift in Sources */,
+				EAEAD96B5665DB8AAA1E1450 /* ExtensionIndex.swift in Sources */,
+				DF8F0D5B3E1FC60AA2ACD170 /* ExtensionInstaller.swift in Sources */,
+				8FF89613FC16D134C1108DFE /* ExtensionStore.swift in Sources */,
+				098969304BA78435DABABA8A /* JSONFile.swift in Sources */,
+				062D6721497DE99E76C741C3 /* LibraryStore.swift in Sources */,
+				A4F15BB319627776A49C0669 /* RuntimeBridge.m in Sources */,
+				B2CBAF007D893B03DAFDFD17 /* YKAboutSupportViewController.swift in Sources */,
+				42DADC70C05DB03AD0BD4479 /* YKAlert.swift in Sources */,
+				C6D2FAAF1FC619D1B6062FFC /* YKAppContext.swift in Sources */,
+				039AB231B844212099128ADB /* YKAppIcon.swift in Sources */,
+				01293FBB0533A27175A1B737 /* YKAppLockController.swift in Sources */,
+				0C3A47CF2784C674F38A991C /* YKAppLockSecretStore.swift in Sources */,
+				12F62B4C89958BFD66C809EC /* YKAppLockViews.swift in Sources */,
+				84FC92D8E6D35A5D6A539C50 /* YKAppShellViewController.swift in Sources */,
+				68799E6E4E614309F12FEDDD /* YKBackgroundTasks.swift in Sources */,
+				70F0C2497EAF8BF84F4E2874 /* YKBackupService.swift in Sources */,
+				0E9DB24D37151A991C720AAD /* YKBackupViewController.swift in Sources */,
+				6B2EA825AC264E0C523F4C9A /* YKBackupWire.swift in Sources */,
+				11A613F277BFE9C692FACF3D /* YKBatchAddViewController.swift in Sources */,
+				79ADD26417472FD208440E85 /* YKBiometry.swift in Sources */,
+				CAE25CA94791DF3F1FDDA1DD /* YKBrowseCells.swift in Sources */,
+				FA56CD442089AE18AE7253A0 /* YKBrowseSelfCheck.swift in Sources */,
+				B5D2C68FC72B12854B80B0B9 /* YKBrowseViewController.swift in Sources */,
+				247CB745536A87AB0E64660C /* YKBulkSelectionBar.swift in Sources */,
+				DA36C5B83C4B7765C549817F /* YKCategoriesViewController.swift in Sources */,
+				22D44F340B4E49751D94C73A /* YKChapterDiff.swift in Sources */,
+				820352F67FA664341E6215E5 /* YKClearDatabaseViewController.swift in Sources */,
+				DF58FD9728A381D7C23BDBC5 /* YKCloudflare.swift in Sources */,
+				022CDE668A9C756A4EC303E6 /* YKControls.swift in Sources */,
+				6BD04BE743C5B543E994AA79 /* YKCoverCell.swift in Sources */,
+				1561CB61AC2D4C92397D7242 /* YKCoverPalette.swift in Sources */,
+				7015B7983C7FC4E12C7237DA /* YKCoverViewerController.swift in Sources */,
+				8098F275CC99848BB8C1E351 /* YKCrashNoteViewController.swift in Sources */,
+				E956B05F23D7E795FC0530A1 /* YKCredentialStore.swift in Sources */,
+				F4B04F7DAE3FE9F20C472FC0 /* YKCustomizeTabsSheet.swift in Sources */,
+				35F949874956E51DD87757E2 /* YKDetailComponents.swift in Sources */,
+				D86C8AF77ADCC2BE72A73C81 /* YKDetailSheets.swift in Sources */,
+				CEF5852238856870DE099287 /* YKDiagnosticsViewController.swift in Sources */,
+				590A08EE90A7054917562439 /* YKDownloadManager.swift in Sources */,
+				58DB118589586FF216AB225F /* YKDownloadReconcile.swift in Sources */,
+				16D5A804733E8AAFD44C5AB8 /* YKDownloadsViewController.swift in Sources */,
+				F964312F150CECCF794A530D /* YKEmptyStateView.swift in Sources */,
+				7766A080EC1DA073A63ACC34 /* YKEngineAPI.swift in Sources */,
+				3D83FF3EED1FA90C1D98A73B /* YKExtensionAddStoreSheet.swift in Sources */,
+				7BB4456AA6F0C03E3ECF32EF /* YKExtensionComponents.swift in Sources */,
+				E37C0E2D94BD962A26683EBC /* YKExtensionDeepLink.swift in Sources */,
+				721155A4E71E78A966B82FC1 /* YKExtensionDetailViewController.swift in Sources */,
+				181E4A12E05CC04E29081AD0 /* YKExtensionEngine.swift in Sources */,
+				7806962B3EFB9DDC93AE01A7 /* YKExtensionIcons.swift in Sources */,
+				FD8A1084F17EFE1CB5DA0DB7 /* YKExtensionItemCell.swift in Sources */,
+				6D895AE7A6D92C4B0C7C27C6 /* YKExtensionSettings.swift in Sources */,
+				5BA9B45C59E685E827ADAF80 /* YKExtensionStoresViewController.swift in Sources */,
+				78C9CEB8A287598FC00FCEB7 /* YKExtensionStrings.swift in Sources */,
+				63BA6D7A55C9CBFAA56821D4 /* YKExtensionTrustSheet.swift in Sources */,
+				7FB00429A9DFEB9247C60996 /* YKExtensionsViewController.swift in Sources */,
+				E1A6B7A1D3BBE52E88A6621A /* YKFeedStore.swift in Sources */,
+				092A0AA7F395B7531B4B514D /* YKFeedViewController.swift in Sources */,
+				2F95373F2228C0873FD45F94 /* YKFiltersSheet.swift in Sources */,
+				7E9D78AD2A18345C19A9F7F2 /* YKGalleryPreviewController.swift in Sources */,
+				9783BF74B23DFDD0920AA378 /* YKGlobalSearchViewController.swift in Sources */,
+				32363CD4D634242FE9B98FF9 /* YKHistoryViewController.swift in Sources */,
+				99053039929486FBE9B1FA49 /* YKImageLoader.swift in Sources */,
+				E31B237B32F34FB8BD3C2ABC /* YKLanguageViewController.swift in Sources */,
+				17388DE26961E06FD622AE0D /* YKLibraryFilterCheck.swift in Sources */,
+				B6B647223F1C893EE1FC94FF /* YKLibraryModel.swift in Sources */,
+				012147F9C817A1C2C8E559A3 /* YKLibraryQuery.swift in Sources */,
+				A08E06479DD7943445ECF6DF /* YKLibrarySheets.swift in Sources */,
+				F319643A31C821B6C5CADD6D /* YKLibraryUpdater.swift in Sources */,
+				2970096A2BEEBCD936A8D06D /* YKLibraryViewController.swift in Sources */,
+				11922A0B5B9D2544865116FE /* YKLicensesViewController.swift in Sources */,
+				61CBDDC3F5ECB9628C0BDE54 /* YKLocalSourceService.swift in Sources */,
+				8313FD130C959ADA9E7742AF /* YKLocalSourceViewController.swift in Sources */,
+				86F5F72AB7EB0768CA29CEF3 /* YKLocalization.swift in Sources */,
+				3432C3401A40CB5CFB93E510 /* YKMangaCells.swift in Sources */,
+				0CF94E50214346289D889825 /* YKMangaDetailModel.swift in Sources */,
+				640113AB41C6AE410BDDB1AC /* YKMangaDetailViewController.swift in Sources */,
+				AE417A7D77BA561EE9A108C4 /* YKMenu.swift in Sources */,
+				56A979679812B9CB6A909C26 /* YKMigrationModel.swift in Sources */,
+				A889E003F38570F1DE63FE00 /* YKMigrationSearchSheet.swift in Sources */,
+				102A9E24E08D69DBA501BFBD /* YKMigrationViewController.swift in Sources */,
+				C8ECD33127F2B5715A39CFDF /* YKMoreViewController.swift in Sources */,
+				C168BEED00CEDDC1DCA94923 /* YKNotesAndMetadata.swift in Sources */,
+				CE1F2D0EB31A27A66D8C4F59 /* YKNotificationPrivacy.swift in Sources */,
+				45645C01D0B6FBE3C7F16AA2 /* YKOnboardingFlowViewController.swift in Sources */,
+				2FAAEE24123DEC852A2A1ABC /* YKPagePreviewsSheet.swift in Sources */,
+				B083B92EEF0EBA4E2508C080 /* YKParityProbe.swift in Sources */,
+				7E116A1E1D53AEC535DF745D /* YKReaderAnimation.swift in Sources */,
+				E0CF59D4B1C90293C5CEF499 /* YKReaderChapterNavigator.swift in Sources */,
+				05B0B048E0C09F4EA5E02453 /* YKReaderChromeView.swift in Sources */,
+				C1BC585C4043B8C75641642F /* YKReaderEffects.swift in Sources */,
+				A2BA5BFBCF67F8FD1C5C30A5 /* YKReaderFeed.swift in Sources */,
+				C3D2C85921EC8CECDC0B4AF1 /* YKReaderNavigation.swift in Sources */,
+				4650D6C3FCB5ABCFBD32BEC1 /* YKReaderPageSource.swift in Sources */,
+				00C5C24FFB3AA4406C185BA3 /* YKReaderPageView.swift in Sources */,
+				194940C62FFAB69105818BD1 /* YKReaderPagerView.swift in Sources */,
+				CDBF6E1862142199EC62F468 /* YKReaderSettings+App.swift in Sources */,
+				ECE5E330BEAF5B009996311E /* YKReaderSettings.swift in Sources */,
+				C6EF7A405E21C0BCB43AAEDE /* YKReaderSettingsSections.swift in Sources */,
+				9FC160343108D393AA086251 /* YKReaderSettingsSheet.swift in Sources */,
+				A00631BC2B04C80DBB082231 /* YKReaderStripView.swift in Sources */,
+				DCDF60C51A3137C16EF27E94 /* YKReaderText.swift in Sources */,
+				B5C390865DF902F1C3C9FBED /* YKReaderTransitionView.swift in Sources */,
+				858C1A60875CFC1DA3F1D406 /* YKReaderViewController.swift in Sources */,
+				17CBC4517601AFF8F764A4BF /* YKReadingStore.swift in Sources */,
+				4BFE0B174CCF7B38F4D12B7F /* YKReservedRegions.swift in Sources */,
+				D44295830F956601D1887345 /* YKSavedSearchSheet.swift in Sources */,
+				EF65953648C459B10FF2B18C /* YKSavedSearches.swift in Sources */,
+				C553875FFF0519FB26195D24 /* YKScreenTiming.swift in Sources */,
+				61FFE89B870CD172B63D4BBA /* YKScroll.swift in Sources */,
+				94A8600803C48D074F29A842 /* YKSecurityPolicy.swift in Sources */,
+				A65680D96C176CDCF7C7B655 /* YKSecuritySettings.swift in Sources */,
+				8D6C89692CAA6C14C81DA3A3 /* YKSecurityViewController.swift in Sources */,
+				7B566807B4CC8CA260CC391A /* YKSettingsCatalog.swift in Sources */,
+				F847305301FFB268D2897818 /* YKSettingsComponents.swift in Sources */,
+				FF3F07B11F09102CA03CCCE9 /* YKSettingsDetailViewController.swift in Sources */,
+				E90E039B900B1803C8C4392F /* YKSettingsModel.swift in Sources */,
+				92E41C6F04A6D3FBCF4EB417 /* YKSettingsNavigation.swift in Sources */,
+				AA39E3D1525B5A94EA730ECB /* YKSettingsSheets.swift in Sources */,
+				BEB03992204DDC75D42559DA /* YKSettingsViewController.swift in Sources */,
+				C52B71D54D356DA1C15878DA /* YKSheet.swift in Sources */,
+				1F61BCCCB96CB3A1A8FD59F3 /* YKSourceCategories.swift in Sources */,
+				BAC5EB02B12AADA349F707BD /* YKSourcePreferencesViewController.swift in Sources */,
+				10D2B0364FA5BC447E678A0A /* YKSourceReconnect.swift in Sources */,
+				B3B5D707DF20442EFAE96D45 /* YKSourceReconnectDownloads.swift in Sources */,
+				2D57B9E6FDF3765470313447 /* YKSourceReconnectLaunch.swift in Sources */,
+				BB864927ED8CCCB93CE61320 /* YKSourceSearchViewController.swift in Sources */,
+				668E76BF012689278DF48198 /* YKSourceWebViewController.swift in Sources */,
+				EDE27CB010A1CB22567444E6 /* YKSourcesCache.swift in Sources */,
+				7732BF0256D0DDA3A8DB6201 /* YKSourcesFilterViewController.swift in Sources */,
+				E7F10EDAD802ECCDD2A1DAFA /* YKStatisticsSummary.swift in Sources */,
+				33BF8634678D344277641E52 /* YKStatisticsViewController.swift in Sources */,
+				4338FBC8410E9C039AEC8D00 /* YKStyle.swift in Sources */,
+				36D4A7F39E86B5A5BFE9E22E /* YKSuggestions.swift in Sources */,
+				0CF95DCCDE205B627314CED0 /* YKTabShell.swift in Sources */,
+				4AB488514A79F6D22E81B1FF /* YKTagsSheet.swift in Sources */,
+				2878061C5A284B1549E2D085 /* YKTheme.swift in Sources */,
+				EA48FA54BA0933B4531D7DFA /* YKTokens.swift in Sources */,
+				FF9C94DBBD30E8F982FAC869 /* YKTopBar.swift in Sources */,
+				1362E6CD6243289E5E5FFEE7 /* YKTrackerAniListProvider.swift in Sources */,
+				0556D01549F7BCFCBBF50E97 /* YKTrackerBangumiProvider.swift in Sources */,
+				AC10039A5FA678BFE2AAA3D7 /* YKTrackerComickProvider.swift in Sources */,
+				48E168C7C28E16D82FB83CED /* YKTrackerEnhancedProviders.swift in Sources */,
+				59BE61CF8F4B63E9F68F374A /* YKTrackerHikkaProvider.swift in Sources */,
+				13C8252E0CC7FCD3C2A59068 /* YKTrackerKitsuProvider.swift in Sources */,
+				5E1B0047CD696038EE75E743 /* YKTrackerMangaBakaProvider.swift in Sources */,
+				B8539B77C398CBFFD16CB2B9 /* YKTrackerMangaUpdatesProvider.swift in Sources */,
+				F5EF0B82AF1FE7F398D950E0 /* YKTrackerMyAnimeListProvider.swift in Sources */,
+				81610D17D5AAD58CA19BFB85 /* YKTrackerProvider.swift in Sources */,
+				52ECF30D73C5C7C9F005A8E5 /* YKTrackerSession.swift in Sources */,
+				596C93A2710CF595C0CF0353 /* YKTrackerShikimoriProvider.swift in Sources */,
+				EBCED69487185E68DBE5738B /* YKTrackerSupport.swift in Sources */,
+				AD86BE2B7BEB66F50BDA37CB /* YKTrackingAuth.swift in Sources */,
+				517AC9524F4A5DCE90EE6D72 /* YKTrackingHTTP.swift in Sources */,
+				C8587031D4C8007EE59EBC7A /* YKTrackingLoginSheet.swift in Sources */,
+				09856593C79E671E220C1E6C /* YKTrackingModels.swift in Sources */,
+				49DBD2797FD29DC0CF58590A /* YKTrackingPolicy.swift in Sources */,
+				87E7CDC7B51A31A1EB67D844 /* YKTrackingSearchViewController.swift in Sources */,
+				6E4C5A94ACE27BC63B1E53E0 /* YKTrackingService.swift in Sources */,
+				844F617AB568E1769C261DA1 /* YKTrackingSettingsViewController.swift in Sources */,
+				CBCCC4CC42F224DE3882A182 /* YKTrackingUI.swift in Sources */,
+				4086D0E8390608EAD7075679 /* YKTrackingViewController.swift in Sources */,
+				38B3F0A756CF5CAB9DA2DFD3 /* YKUpcomingUpdatesViewController.swift in Sources */,
+				F31A067FE95B3F169F83CE6F /* YKUpdateErrorsViewController.swift in Sources */,
+				1433AAF2AFC99F7A73BF1963 /* YKUpdateRules.swift in Sources */,
+				C11A287D5C35666F159CFB40 /* YKUpdatesSupport.swift in Sources */,
+				72B5023D8BC9749F6EA5DEC5 /* YKUpdatesViewController.swift in Sources */,
+				C92C4216BB74BC4DCEC2BD75 /* YoushikiPolicy.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		2EC56983F7531D5668094CC2 /* Mihon.stringsdict */ = {
+			isa = PBXVariantGroup;
+			children = (
+				52F4FEECDE332266AE6CED7D /* am */,
+				D9652235D21B047131D28CB9 /* ar */,
+				962276A303E1591FBCC7E569 /* as */,
+				9AE217CFCDD8A7F20D8D5FB6 /* be */,
+				D29606C97334CF547D78E7DC /* bg */,
+				DF87DA3FA5A82461705A55EF /* bn */,
+				A0DF99787A73A5EE07494308 /* ca */,
+				563E7B4FE6D8BD4CC7F980F6 /* ceb */,
+				4829751DC8BEBC730C13D570 /* cs */,
+				CA08EA843BA02CED9DC4ED00 /* cv */,
+				531C345189F234FF1FA17FE5 /* da */,
+				DFCB9637E4DA92720434CA73 /* de */,
+				1710E193F6F6B05F59916F30 /* el */,
+				90864D2516AA6D82B006B92C /* en */,
+				DF2B0D48FE07704E0722B259 /* eo */,
+				E4DE0DDFEC34DA6574093859 /* es */,
+				3C934F46FD08446110C6F8CA /* eu */,
+				79FBD0F28D5A66D002855ABE /* fa */,
+				6358523866768B588B7B8F78 /* fi */,
+				0E34CCBFD0644581B57241B7 /* fil */,
+				F129BAE08417FA1325057DDE /* fr */,
+				5450EA441C330BC2F8F2C63D /* gl */,
+				44AE405DA72533501F4D4B82 /* he */,
+				08E1D6D9579D2AC0B2400BE5 /* hi */,
+				64DC5345F00E66210543FD56 /* hr */,
+				389E2571302DE9A5F2A5C504 /* hu */,
+				0990C391DDC7EB823C2C087E /* in */,
+				3D7BB3CF6661908D9F491D47 /* it */,
+				35E1E75548FAA501D8093E8F /* ja */,
+				EF6A2803607789729F7B1598 /* jv */,
+				3755417486EBCE4F46A04CB7 /* ka-GE */,
+				6F2A3B6B1FB1413DCFF46F42 /* kk */,
+				337EA78165D58668E07511D2 /* km */,
+				2013033CB9A33FEF74E31F8F /* kmr */,
+				BB8B0D01B447AD98D8CD97E4 /* kn */,
+				3A29B69BE1B6E221C4BDC06F /* ko */,
+				77D9783BB6C7E8C46BB7D0E7 /* lt */,
+				26E624DDB7CE9B99F71963E9 /* lv */,
+				CDA092D5E48D9B8727DA4BE1 /* ml */,
+				C1464481711059AF8D2C856A /* mr */,
+				0F909FD2B52CC93C6149922A /* ms */,
+				C8D8773EBD94378F581B824B /* my */,
+				0B079284DF73316DBFFF5DA9 /* nb-NO */,
+				AF18F91F8ABDF07F3AD1B28E /* ne */,
+				D505627F80A018037E0E1ABD /* nl */,
+				2FA36F03A083B565958FB6CC /* nn */,
+				1F060DB64C2833E0D294F337 /* pl */,
+				83FFB32A8F9779E3F4B4EC21 /* pt */,
+				EBE496D836597824D66BD972 /* pt-BR */,
+				CFFC5EACD2FD60370FFC352C /* ro */,
+				86EB620A28ACC18A8BF21273 /* ru */,
+				F675076D73F3AF36F46ACB6E /* sa */,
+				CCE66FD4058B9FB27C88C229 /* sah */,
+				1F8627E2AC0492E4D3DFC7E8 /* sc */,
+				A477D35B658465884E3852DB /* sdh */,
+				B65EA71F6F2C082583407EAA /* sk */,
+				ADDDDF3404F25720C32E5DDD /* sq */,
+				526C52FFADD5379CC30321FB /* sr */,
+				19967FCDCAA0E2EF978EC941 /* sv */,
+				276DEBD456ABE96D23D630D8 /* ta */,
+				C26A04DC31E1C1DBC6A9E81F /* te */,
+				35E2F945C920C9221A55C2D0 /* th */,
+				A66DE1F2FECA0A00FA63F88D /* tr */,
+				294762D5559E39EBB83F355D /* uk */,
+				A9A10298BA5C9870E1F6100C /* uz */,
+				E254B910467AFCAA9A0788B0 /* vi */,
+				463CC4CEA497F9EA3FD6E6C3 /* zh-CN */,
+				09E126170EF7B15DD4E4763D /* zh-TW */,
+			);
+			name = Mihon.stringsdict;
+			sourceTree = "<group>";
+		};
+		3B3375E5B0F3A8F3B615D0EE /* Mihon.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				9243021B3B2A1EFB49BD1E69 /* am */,
+				C7529A0A42F9F909739E3E18 /* ar */,
+				FCC771F9BCE03F8127B6E071 /* as */,
+				EB3DCF23B25D410CFDFE302D /* be */,
+				3F21CC2E5ED0D0161F5C576E /* bg */,
+				FCD7C08B8FF0A8BB0E3B765E /* bn */,
+				F3225B4737896E6272F102DB /* ca */,
+				FAF572C09E441F1C3BE2A474 /* ceb */,
+				77DE2F5BFFC2879C723BA6F9 /* cs */,
+				17E397F2095B7E3F39F31048 /* cv */,
+				9CCD0F3404D225A231B22837 /* da */,
+				B1D847DF2832DBAC665333A8 /* de */,
+				B78EBC6FE34BEA0A0314AEA9 /* el */,
+				29D98E17705255BF04B935EF /* en */,
+				5E09927D47E22AAE46869C20 /* eo */,
+				959B2877C326AF92A20B0B51 /* es */,
+				B6C0BDB283B42FD1BB1B16E5 /* eu */,
+				66E1F637107BCFE68486AD68 /* fa */,
+				1A8810BC9081A86C62F5A7BC /* fi */,
+				27C388169066EDA11A9EA4A3 /* fil */,
+				D5F630DB6736526550F9E6CE /* fr */,
+				02F096677F3CDB73B0DCC470 /* gl */,
+				092C4D0E456EBDDF84E955EE /* he */,
+				20095E3DFFB784480C1F8152 /* hi */,
+				7405B134E946715CB08ECCB4 /* hr */,
+				E69C5A7FF421574933D4F494 /* hu */,
+				B609B09743BAC487CB028D17 /* in */,
+				9E75F094C4402BBEED843460 /* it */,
+				3107B73B48B9042A33807CFF /* ja */,
+				C8EA038C702852432B285F60 /* jv */,
+				002CDADAFBA344397C0CA81B /* ka-GE */,
+				B350271FE29D2EDDEFB86674 /* kk */,
+				15CD8BB5C27E3D0B02034DBC /* km */,
+				F0D3C83B5ADFDF4A065001F9 /* kmr */,
+				EBC9352B670A412B2714E87F /* kn */,
+				2B42E651E55178A5489E22CD /* ko */,
+				A03286D0C180B06B3A27BB84 /* lt */,
+				81C0CD886002A9D6607CD70A /* lv */,
+				975B1D85668811535F9734CE /* ml */,
+				9264E54ED84AC0C9FE728F99 /* mr */,
+				287BC10DAC4A278D05248CCF /* ms */,
+				9DB09FDCAD90DA2DD8A14A46 /* my */,
+				70CA3B1D9F92B9E8DCF1169A /* nb-NO */,
+				6DE886F69975113220256097 /* ne */,
+				E782D59D8857EA7AF444534B /* nl */,
+				C1E3C7DB03A5A399FFD2C36B /* nn */,
+				9D099A2CE58730AF2C48B507 /* pl */,
+				722FF9135B180DEA745F6941 /* pt */,
+				3769867B8F59C97BCF903002 /* pt-BR */,
+				D89858697C1B8DC32C6057B1 /* ro */,
+				492E3E657539FE181AF567C0 /* ru */,
+				E0BAD9BBD46E0257D87DC91F /* sa */,
+				18686DAFEB126C2ECF873CBF /* sah */,
+				63244774CC04FE75BAD06B76 /* sc */,
+				E503A65CCA50D535958C986B /* sdh */,
+				DE36EA46C6B0B23C58017E21 /* sk */,
+				FBBC3B4A612FB21CCB000C8F /* sq */,
+				1E1527FDBA4A068993B56701 /* sr */,
+				5EF63A67368D1014F1E5591F /* sv */,
+				0D79C5AC66F000BDB953AD32 /* ta */,
+				16804A086FE9032416DA23A8 /* te */,
+				0B2A8372D440B1B9FC081046 /* th */,
+				0F4C653D6E997EF2B2EF57BE /* tr */,
+				220082CC494FA5B4FC08CBA3 /* uk */,
+				55D16AA04223D7B73C69D032 /* uz */,
+				61B49CDB001A74E9A1E1146E /* vi */,
+				7B7DC7ECF46E6987A69DA807 /* zh-CN */,
+				F133A19CF892CF5D24E0314C /* zh-TW */,
+			);
+			name = Mihon.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		4A33D8A60C97DEE4922CEB8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIconRedNurse AppIconBlueNurse AppIconBunny AppIconCat AppIconSootSprites AppIconPixelBook AppIconFlowerGirl AppIconFlowerDark";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 12;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Vendor\"",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/Vendor/OpenJDK.xcframework/ios-arm64/Headers";
+				INFOPLIST_FILE = "build/Youshiki-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Komikku;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-lc++ -lz -liconv -Wl,-u,_loadfunctions -Wl,-all_load -Wl,-export_dynamic";
+				PRODUCT_BUNDLE_IDENTIFIER = app.farees.youshiki;
+				PRODUCT_NAME = Youshiki;
+				SDKROOT = iphoneos;
+				STRIP_STYLE = "non-global";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "Youshiki/Youshiki-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		518A095A7A7867F4DEA48606 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = JVVUN7BSSF;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		CBA0A9E82CC39361A9B76ABC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIconRedNurse AppIconBlueNurse AppIconBunny AppIconCat AppIconSootSprites AppIconPixelBook AppIconFlowerGirl AppIconFlowerDark";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 12;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Vendor\"",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/Vendor/OpenJDK.xcframework/ios-arm64/Headers";
+				INFOPLIST_FILE = "build/Youshiki-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Komikku;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-lc++ -lz -liconv -Wl,-u,_loadfunctions -Wl,-all_load -Wl,-export_dynamic";
+				PRODUCT_BUNDLE_IDENTIFIER = app.farees.youshiki;
+				PRODUCT_NAME = Youshiki;
+				SDKROOT = iphoneos;
+				STRIP_STYLE = "non-global";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "Youshiki/Youshiki-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DA87277A1823A9CD91E2232B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = JVVUN7BSSF;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B94F2A65EAAB662BC3A8E5B3 /* Build configuration list for PBXProject "Youshiki" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DA87277A1823A9CD91E2232B /* Debug */,
+				518A095A7A7867F4DEA48606 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F8405BF8D03D2AB56F9FB452 /* Build configuration list for PBXNativeTarget "Youshiki" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A33D8A60C97DEE4922CEB8E /* Debug */,
+				CBA0A9E82CC39361A9B76ABC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		34D0A9BACD29FD082E4E8413 /* XCRemoteSwiftPackageReference "MMKV" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Tencent/MMKV.git";
+			requirement = {
+				kind = exactVersion;
+				version = 2.4.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C2D0151C57A62F4763392BA1 /* MMKV */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 34D0A9BACD29FD082E4E8413 /* XCRemoteSwiftPackageReference "MMKV" */;
+			productName = MMKV;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D1144219D72542BC4B6E5A31 /* Project object */;
+}

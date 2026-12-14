@@ -1,0 +1,22 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 19 nodes
+@e1 [application] "Youshiki"
+@e2 [other] "Updates"
+@e3 [other] "Filter"
+@e4 [button] "Filter"
+@e5 [button] "Upcoming"
+@e6 [button] "Update library"
+@e7 [table] "Empty list"
+@e8 [text] "Not updated yet"
+@e9 [image] "Forward"
+@e10 [scroll-area] "No updates" [scrollable]
+@e11 [other] "No updates"
+@e12 [text] "New chapters appear here after a library chapter update. No source latest feed is used."
+@e13 [button] "Check now"
+@e14 [other] "Library"
+@e15 [button] "Library"
+@e16 [button] "Updates" [selected]
+@e17 [button] "History"
+@e18 [button] "Browse"
+@e19 [button] "More"

@@ -1,0 +1,286 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.nhentaito/106010/extension.apk",
+    "sha256": "a5bcc5fd5d4239ab9ff56460461883dc2b537ea2a36377072f88476daf647d8d",
+    "bytes": 47619,
+    "package": "eu.kanade.tachiyomi.extension.all.nhentaito",
+    "versionName": "1.6.10",
+    "versionCode": 106010,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "a5bcc5fd5d4239ab9ff56460461883dc2b537ea2a36377072f88476daf647d8d"
+  },
+  "conversion": {
+    "dexClasses": 38,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=149 patchedSites=7 patchedClasses=1 ctorsAdded=7",
+    "jarSha256": "0a0c796805d05cc203f231afcd07fa6934c23f0b01c6d7685f571c8d2451bc42",
+    "jarBytes": 58336
+  },
+  "sources": [
+    {
+      "class": "s",
+      "name": "NHentai.to",
+      "lang": "en",
+      "id": 1911624300824763845,
+      "baseUrl": "https://nhentai.to"
+    },
+    {
+      "class": "s",
+      "name": "NHentai.to",
+      "lang": "ja",
+      "id": 2472948389653215607,
+      "baseUrl": "https://nhentai.to"
+    },
+    {
+      "class": "s",
+      "name": "NHentai.to",
+      "lang": "zh",
+      "id": 79691962210322609,
+      "baseUrl": "https://nhentai.to"
+    },
+    {
+      "class": "s",
+      "name": "NHentai.to",
+      "lang": "ko",
+      "id": 874357157692405334,
+      "baseUrl": "https://nhentai.to"
+    },
+    {
+      "class": "s",
+      "name": "NHentai.to",
+      "lang": "all",
+      "id": 7910220811455615939,
+      "baseUrl": "https://nhentai.to"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 24,
+    "hasNextPage": true,
+    "first": [
+      "[Nitamago Teishoku (Nieta Mago)] Shibo seishin kakushi ~ deka muchi jashin ni miira reru ~ | Spirited Away for Extraction: Bewitched by the Voluptuous Evil Goddess [English] {WitzMacher} | /g/692357/",
+      "(C108) [circle82 (Hazuki Futahi)] Ore no Kaa-san wa Jiko Kouteikan ga Hikui. | My mom has low self-esteem. [English] [Ghostmilflame] | /g/692352/",
+      "[Honda Aru] Primary (Hinnyuu Aikoukai) [English] [Castle TL] | /g/692336/",
+      "[Pirarucu & Koiryuu] Kyou kara, Hitozuma Mansion ni Nyuukyo shimasu - CHAPTER 1-15 (English) | /g/692331/",
+      "[Miike Kei] Soredemo Ashita mo Kareshi ga ii - Chapter 1-23 (English) | /g/692329/",
+      "Spiral [English] (low effort de-cuck) | /g/692322/",
+      "[Senaka] Sperm-Squeezing Clinic Staffed with Total Cumsluts! [Compiled Edition] [English] | /g/692321/",
+      "[Yoridori Midori (Akasirokiiro)] Asuna OVERLOAD OVERCOME (Blue Archive) [English] [mysterymeat3] [Digital] | /g/692320/",
+      "[ALAMAMA] I'm In love with my mother Ch.1 [Redraw] [Partial Wrinkle Removal] | /g/692313/",
+      "[Nakajima Uota] FUCK MATCH ~Haiboku! Takane no Manko~ (ANGEL Club 2026-02) [English] [Digital] | /g/692311/"
+    ]
+  },
+  "details": {
+    "title": "[Nitamago Teishoku (Nieta Mago)] Shibo seishin kakushi ~ deka muchi jashin ni miira reru ~ | Spirited Away for Extraction: Bewitched by the Voluptuous Evil Goddess [English] {WitzMacher}",
+    "url": "/g/692357/",
+    "author": "nieta mago",
+    "artist": "",
+    "status": 2,
+    "genres": "ahegao, big ass, big breasts, blowjob, blowjob face, deepthroat, demon girl, fanny packing, femdom, forced exposure, gokkun, handjob, horns, huge breasts, kimono, kissing, leg lock, long tongue, manga, mind break, monster girl, nakadashi, nipple stimulation, paizuri, rape, shotacon, sole female, sole male, tall girl, unusual pupils, unusual teeth, x-ray",
+    "description": "**Parodies**: original\n\n**Languages**: english, translated\n\n**Categories**: doujinshi\n\n**Pages**: 27\n\n**Alternative title**: [煮卵定食 (にえたまご)] 搾精神隠し～でかむち邪神に魅入られる～[英訳]"
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "Chapter",
+        "url": "/g/692357/",
+        "number": -1.0,
+        "dateUpload": 1793169951000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Chapter",
+    "count": 27,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/1.webp"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/2.webp"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/3.webp"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/4.webp"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/5.webp"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/6.webp"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/7.webp"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/8.webp"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/9.webp"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/10.webp"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/11.webp"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/12.webp"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/13.webp"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/14.webp"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/15.webp"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/16.webp"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/17.webp"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/18.webp"
+      },
+      {
+        "index": 18,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/19.webp"
+      },
+      {
+        "index": 19,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/20.webp"
+      },
+      {
+        "index": 20,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/21.webp"
+      },
+      {
+        "index": 21,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/22.webp"
+      },
+      {
+        "index": 22,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/23.webp"
+      },
+      {
+        "index": 23,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/24.webp"
+      },
+      {
+        "index": 24,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/25.webp"
+      },
+      {
+        "index": 25,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/26.webp"
+      },
+      {
+        "index": 26,
+        "url": "",
+        "imageUrl": "https://supercdn.site/galleries/4277496/27.webp"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://supercdn.site/galleries/4277496/1.webp",
+    "bytes": 384004,
+    "sha256": "21ed08bf91601b9af2891ed356f6b3e3a1caedd0dee9f86e33ec69825cd7d2a1",
+    "path": "/tmp/extwork2/all.nhentaito/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://nhentai.to/",
+      "Origin: https://nhentai.to",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 07:11:57 GMT",
+      "content-type: image/webp",
+      "content-length: 384004",
+      "cache-control: public, max-age=31536000",
+      "expires: Thu, 28 Oct 2027 07:11:57 GMT",
+      "etag: \"5dc04-6ae19a18-d281db3;;;\"",
+      "last-modified: Wed, 28 Oct 2026 06:45:44 GMT",
+      "accept-ranges: bytes",
+      "server: cloudflare",
+      "x-turbo-charged-by: LiteSpeed",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status: MISS",
+      "server-timing: cfCacheStatus;desc=\"MISS\"",
+      "server-timing: cfEdge;dur=4,cfOrigin;dur=54",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=HJSPQ9nh4YSp3fX9%2BgZ%2BmYbWOyPVq1xVx%2FmDiIxZtrlEJUBOrGpmKxcqsL%2BYjwKItiEhANriYJzMqH5LVBsWG1q3Ki2Y579A90XLWF4HjO1Vsw5CqxDToRNXVAy%2BEmF%2FSiYsPAXKBlxLVtkU\"}]}",
+      "cf-ray: a5182121b9396130-FCO",
+      "alt-svc: h3=\":443\"; ma=86400"
+    ],
+    "setCookie": []
+  },
+  "cookies": [
+    "XSRF-TOKEN=eyJpdiI6IkJYbGNBNEdadHE5K0NYOUpIeTVQd0E9PSIsInZhbHVlIjoibTkzOEFQTi9TbFFaRlVJQzhpTC9USHVIa0RRbVplSFRHS01panZyeFM3OW9LY2JOTzJuVUEveTZvQ0doQk1aRXQ1eG5aTCtqL0h0TXE1UnRKWWxQOUhYY1ltQXNML3EydEQraE83TVN5eWFOZkVaa2c4dUZlbHlwbmFxby9YRUIiLCJtYWMiOiI5MWVlMmZmYmVkZWViYmY1MTAzZjMzODA3MTIyMTg1ZDc2NTYzOTAyMzEzNjIzNDFjOWI1Mzk4NmQ2MTQ2MzQ0In0%3D; domain=nhentai.to; path=/; expiresAt=1793776316931",
+    "nhentai_session=eyJpdiI6Ijg5a1N6MWUrdVlSUnhCWGlOTkgwTVE9PSIsInZhbHVlIjoiRjZxQ3EzSDhzTW90eG40dVBUT2FzdE9hQnV2WjZraWsrS2lmNDBySUJnckgrSExTbWxoOFUxREFSa2haV3U2QkNoNEFzT1pOQ2I1emtTYWR6QVRwdmtZVzNXc0dGbFUxWkhuOFUrcXZNaGdtYU1oOUlmU3JVaVdSdmVraHpxMksiLCJtYWMiOiI0ZGY4NWE5YzE5OTVlZjk5YWE0ZjdmNGQ2ZWIwZDdkOTI2MjE2NjBkOTU1MmE2NGY2YjY0Y2E5NmM2NmVkMTExIn0%3D; domain=nhentai.to; path=/; expiresAt=1793776316931",
+    "eloquent_viewable=eyJpdiI6IkVYWWxoRHhjajNOWXJTbkY5ejZkNlE9PSIsInZhbHVlIjoiNlBuK251WXFGV0o1ZHp1QnlSOUNoUDJSMDRXZDdFNnREK0pUb0FLbXB6WS9kRktLVndDZE11ZUdhSzNTTG4yNUd3Nm5iNitDN21VNzVuOE9zZFFiOC9BcDlqMjk3cEpPbHVtYitIZU9rODBwT2ttOEZkMHp6Y1FLdVZTT2g0S0VhdzlvWE96M2x5c0ZNV1JNVlp2S2lmNzJ4bXZGRXEyUy9ZT2hCT09zZUZ3PSIsIm1hYyI6ImY4ZmMwMzcyYWQ1ODcyZDdlMDIzODFkYzQwNWNmZDhiODMzYTY3Y2FjMjZmZjIyOWU2MGZmN2U4MjhhNWQ2ZjEifQ%3D%3D; domain=nhentai.to; path=/; expiresAt=1950851516422"
+  ],
+  "durationMs": 5084
+}

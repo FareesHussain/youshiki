@@ -1,0 +1,187 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 414,
+          "height": 896
+        },
+        "index": 0,
+        "label": "Tachimanga",
+        "ref": "e1"
+      },
+      {
+        "index": 1,
+        "rect": {
+          "x": 148,
+          "y": 78,
+          "width": 250,
+          "height": 274
+        },
+        "depth": 3,
+        "hittable": true,
+        "enabled": true,
+        "parentIndex": 0,
+        "label": "Select",
+        "type": "CollectionView",
+        "hiddenContentBelow": true,
+        "ref": "e2"
+      },
+      {
+        "index": 2,
+        "rect": {
+          "x": 148,
+          "y": 78,
+          "width": 250,
+          "height": 22
+        },
+        "depth": 4,
+        "hittable": true,
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Select",
+        "type": "Cell",
+        "ref": "e3"
+      },
+      {
+        "index": 3,
+        "rect": {
+          "x": 148,
+          "y": 100,
+          "width": 250,
+          "height": 42
+        },
+        "depth": 4,
+        "hittable": true,
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Share",
+        "type": "Cell",
+        "ref": "e4"
+      },
+      {
+        "index": 4,
+        "rect": {
+          "width": 250,
+          "y": 142,
+          "height": 42,
+          "x": 148
+        },
+        "depth": 4,
+        "hittable": true,
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Edit Category",
+        "type": "Cell",
+        "ref": "e5"
+      },
+      {
+        "index": 5,
+        "rect": {
+          "width": 250,
+          "y": 184,
+          "height": 42,
+          "x": 148
+        },
+        "label": "Notes",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "type": "Cell",
+        "depth": 4,
+        "ref": "e6"
+      },
+      {
+        "index": 6,
+        "rect": {
+          "width": 250,
+          "y": 226,
+          "height": 42,
+          "x": 148
+        },
+        "label": "Refresh",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "type": "Cell",
+        "depth": 4,
+        "ref": "e7"
+      },
+      {
+        "index": 7,
+        "rect": {
+          "width": 250,
+          "y": 268,
+          "height": 62,
+          "x": 148
+        },
+        "label": "Reset reading progress",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "type": "Cell",
+        "depth": 4,
+        "ref": "e8"
+      },
+      {
+        "index": 8,
+        "rect": {
+          "x": 148,
+          "y": 330,
+          "width": 250,
+          "height": 22
+        },
+        "label": "Open in Web View",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "type": "Cell",
+        "depth": 4,
+        "ref": "e9"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": true,
+      "visibleNodeCount": 9,
+      "totalNodeCount": 9,
+      "reasons": [
+        "scroll-hidden-below"
+      ]
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 466.0050868988037,
+        "presentationMs": 0.7499456405639648
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 287,
+        "p50Ms": 439,
+        "p95Ms": 704,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 287
+        }
+      }
+    },
+    "refsGeneration": 626542
+  }
+}

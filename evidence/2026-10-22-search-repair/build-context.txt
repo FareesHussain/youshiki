@@ -1,0 +1,7 @@
+2026-10-22 — device build context
+
+The first signed build succeeded, but the existing JVM static archive emitted deployment warnings: archive objects target iOS 26.2 while project.yml targets iOS 18.0.
+No linker warnings were suppressed.
+The owner-device check build uses the explicit command-line setting IPHONEOS_DEPLOYMENT_TARGET=26.2 to match that archive on the iPhone 11 running iOS 26.5.
+The project deployment settings, JVM archive, runtime modules, signing team and bundle identifier stay unchanged.
+This repair does not claim support below the current runtime archive's deployment target.

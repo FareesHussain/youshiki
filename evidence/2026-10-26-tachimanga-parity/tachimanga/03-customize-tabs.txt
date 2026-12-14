@@ -1,0 +1,27 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 22 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Labels
+Show or hide labels under icons."
+@e3 [navigation-bar] "Back"
+@e4 [button] "Back"
+@e5 [button] "Reset"
+@e6 [other] "Customize Tabs"
+@e7 [other] "Tab Bar"
+@e8 [scroll-area] [scrollable]
+@e9 [tab-bar] "Tab Bar"
+@e10 [other] "Library"
+@e11 [button] "Library"
+@e12 [button] "Updates"
+@e13 [button] "Browse"
+@e14 [button] "History"
+@e15 [button] "More"
+@e16 [switch] "Labels
+Show or hide labels under icons."
+@e17 [button] "Library"
+@e18 [button] "Updates"
+@e19 [button] "Browse"
+@e20 [button] "History"
+@e21 [other] "More"
+@e22 [button] "Downloads"

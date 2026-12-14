@@ -1,0 +1,21 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 18 nodes
+@e1 [application] "Youshiki"
+@e2 [button] "Back"
+@e3 [text] "Data and storage"
+@e4 [button] "Backups"
+@e5 [scroll-area] "BACKUP" [scrollable]
+@e6 [other] "BACKUP"
+@e7 [other] "Create or restore a backup, Real gzip Mihon .tachibk files with merge restore"
+@e8 [button] "settings.data.backup"
+@e9 [button] "Automatic backup interval"
+@e10 [button] "Last automatic backup"
+@e11 [button] "Local source, Folders and archives on this device"
+@e12 [other] "STORAGE"
+@e13 [other] "Storage usage"
+@e14 [button] "Storage usage"
+@e15 [button] "Clear chapter cache, Downloaded chapters are not removed"
+@e16 [button] "Auto clear chapter cache, Clear the page cache when the app launches"
+@e17 [button] "Export library as CSV, Title, author and artist columns"
+@e18 [cell] "iOS keeps app data in the app container. A user-selected storage location is not available. Downloaded files survive a cache clear and an update."

@@ -1,0 +1,23 @@
+Actual iPhone 11 geometry — 2026-10-23
+Largest text: UICTContentSizeCategoryAccessibilityXXXL. Light theme.
+
+The first stack-based header rendered its initial wrapped title correctly.
+After opening and closing search, its hidden title had width 0 during sizing.
+The stack then kept a 52 pt row while the visible title wrapped to 103.5 pt.
+The pills began at y=112 and overlapped the second title line.
+The nested scroll offset and adjusted insets stayed zero. Insets did not cause this defect.
+
+The final header uses native direct constraints and separate title/search anchors.
+It does not keep the stack workaround or a manual font measurement.
+
+Observed trace after opening and closing search:
+search=false back=(20.0, 56.0, 44.0, 44.0) title=(76.0, 56.0, 142.0, 103.5) pills=(0.0, 163.5, 414.0, 71.0)
+search=true back=(20.0, 56.0, 44.0, 44.0) title=(76.0, 56.0, 142.0, 103.5) pills=(0.0, 104.0, 414.0, 71.0)
+search=false back=(20.0, 56.0, 44.0, 44.0) title=(76.0, 56.0, 142.0, 103.5) pills=(0.0, 163.5, 414.0, 71.0)
+The scroll frame is 414 x 71, content offset is (0, 0), and every adjusted inset is 0.
+The title ends at y=159.5. The pills start 4 pt below it.
+Actual surface: ios-source-header-direct-layout.png.
+
+The filter pill measured 71 pt tall at the largest text size.
+The source-search clear control measured 44 x 44 pt and was hittable.
+A tap at x=248, y=78, outside the clear glyph, cleared the field and restored its placeholder.

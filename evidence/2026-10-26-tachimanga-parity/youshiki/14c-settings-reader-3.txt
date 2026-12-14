@@ -1,0 +1,28 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 23 visible nodes
+@e1 [application] "Youshiki"
+@e2 [button] "Back"
+@e3 [text] "Reader"
+@e4 [scroll-area] "READER" [scrollable]
+  [content above scroll-area hidden]
+  [content below scroll-area hidden]
+@e5 [other] "READER"
+@e6 [other] "DISPLAY"
+@e7 [other] "Rotation"
+@e8 [button] "Fullscreen, Hide the status bar while reading"
+@e9 [button] "Draw under display cutout"
+@e10 [button] "Keep screen on"
+@e11 [button] "Show page number, Page counter while the menu is hidden"
+@e12 [cell] "E-INK"
+@e13 [button] "Flash on page change, For e-ink screens"
+@e14 [other] "READING"
+@e15 [other] "Skip read chapters"
+@e16 [button] "Skip read chapters"
+@e17 [button] "Skip filtered chapters"
+@e18 [button] "Skip duplicate chapters"
+@e19 [button] "Always show chapter transition"
+@e20 [cell] "PAGER VIEWER"
+@e21 [cell] "Navigation layout, Tap zones"
+@e22 [button] "Default"
+@e23 [button] "Invert tapping"

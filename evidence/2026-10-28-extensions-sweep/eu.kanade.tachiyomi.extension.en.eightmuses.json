@@ -1,0 +1,43 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.en.eightmuses/106001/install-3960169959815170375/extension.apk",
+    "sha256": "e7d60fb3796576d036d24d827aa498b6f356f4fdf7302fe3a6d1c175700367e0",
+    "bytes": 55227,
+    "package": "eu.kanade.tachiyomi.extension.en.eightmuses",
+    "versionName": "1.6.1",
+    "versionCode": 106001,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "e7d60fb3796576d036d24d827aa498b6f356f4fdf7302fe3a6d1c175700367e0"
+  },
+  "conversion": {
+    "dexClasses": 21,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=169 patchedSites=4 patchedClasses=1 ctorsAdded=4",
+    "jarSha256": "786442b89afd4e37c7b0b62ec296b1d2d4fdd3dcfefc1f165933aab427fdb265",
+    "jarBytes": 59279
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.en.eightmuses.EightMuses",
+      "name": "8Muses",
+      "lang": "en",
+      "id": 1802675169972965535,
+      "baseUrl": "https://comics.8muses.com"
+    }
+  ],
+  "error": "java.lang.IllegalStateException: search returned no manga: a",
+  "durationMs": 2035
+}

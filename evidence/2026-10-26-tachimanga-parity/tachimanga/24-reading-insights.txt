@@ -1,0 +1,10 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 7 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "(˘･_･˘)"
+@e3 [navigation-bar] "Back"
+@e4 [button] "Back"
+@e5 [other] "Reading Insights"
+@e6 [text] "Nothing read recently."
+@e7 [button] "Refresh"

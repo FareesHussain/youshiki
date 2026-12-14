@@ -1,0 +1,76 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 72 nodes
+This snapshot shows a system web sign-in sheet presented over the app (hosted out of the app process), not app content. Its controls are real and interactive; complete or dismiss the sheet to return to app content.
+@e1 [application] "Safari"
+@e2 [other] "Toolbar"
+@e3 [other] "Close"
+@e4 [button] "Close"
+@e5 [button] "Address"
+@e6 [button] "Format Options"
+@e7 [webview] "Frequently Asked Questions | Tachimanga"
+@e8 [other] [same label as parent]
+@e9 [other] "banner" [focused]
+@e10 [link] "Tachimanga" [focused]
+@e11 [image] "Tachimanga" [focused]
+@e12 [text-field] "Search" [focused] [editable]
+@e13 [other] "complementary" [focused]
+@e14 [other] "navigation" [focused]
+@e15 [link] "Home" [focused]
+@e16 [link] "Getting Started" [focused]
+@e17 [link] "FAQ" [focused]
+@e18 [button] "Guides" [focused]
+@e19 [button] "Links" [focused]
+@e20 [link] "Home" [focused]
+@e21 [link] "FAQ" [focused]
+@e22 [link] "Getting Started" [focused]
+@e23 [link] "Extensions" [focused]
+@e24 [link] "Reader" [focused]
+@e25 [link] "Downloads" [focused]
+@e26 [link] "Premium" [focused]
+@e27 [link] "Changelogs" [focused]
+@e28 [text] "Guides" [focused]
+@e29 [other] "main" [focused]
+@e30 [other] "Language Translate Widget" [focused]
+@e31 [text] "Powered by" [focused]
+@e32 [link] "Google Translate Translate" [focused]
+@e33 [other] "# Frequently Asked Questions" [focused]
+@e34 [link] "#" [focused]
+@e35 [text] "Frequently Asked Questions" [focused]
+@e36 [other] "# Getting Started" [focused]
+@e37 [link] "#" [focused]
+@e38 [text] "Getting Started" [focused]
+@e39 [other] "See the" [focused]
+@e40 [link] "Getting Started" [focused]
+@e41 [text] "for instructions." [focused]
+@e42 [other] "# Extensions" [focused]
+@e43 [link] "#" [focused]
+@e44 [text] "Extensions" [focused]
+@e45 [other] "All FAQs related to extensions can be found" [focused]
+@e46 [link] "here" [focused]
+@e47 [text] "." [focused]
+@e48 [other] "# Reader" [focused]
+@e49 [link] "#" [focused]
+@e50 [text] "Reader" [focused]
+@e51 [other] "All FAQs related to reader can be found" [focused]
+@e52 [link] "here" [focused]
+@e53 [text] "." [focused]
+@e54 [other] "# Downloads" [focused]
+@e55 [link] "#" [focused]
+@e56 [text] "Downloads" [focused]
+@e57 [other] "All FAQs related to downloads can be found" [focused]
+@e58 [link] "here" [focused]
+@e59 [text] "." [focused]
+@e60 [other] "# Premium" [focused]
+@e61 [link] "#" [covered] [focused]
+@e62 [text] "Premium" [covered] [focused]
+@e63 [text] "For plans, subscription management, restoring purchases, and Family Sharing troubleshooting, see the" [focused]
+@e64 [image] "AdditionalDimmingOverlay" [covered]
+@e65 [toolbar] "Toolbar"
+@e66 [button] "Back" [disabled]
+@e67 [other] "Share"
+@e68 [button] "Share"
+@e69 [other] "Reload"
+@e70 [button] "Reload"
+@e71 [other] "Open in Safari"
+@e72 [button] "Open in Safari"

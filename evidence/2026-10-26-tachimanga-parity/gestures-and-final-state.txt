@@ -1,0 +1,46 @@
+Gestures, filter state and final state, 26 Oct 2026 12:24-12:33
+Device: iPhone 11 (iPhone12,1), UDID 00008030-001524113E51402E, iOS 26.2
+Build: Youshiki 1.0 (1), installed 12:16.
+
+## Library long-press selection: PASS
+  Long press on the "Liar Game - Roots of A" cover opened the selection bar:
+  "1 Selected", select all, category, download, overflow, back.
+  The selected cover shows a check and a tinted border. The tab bar hides.
+  Screenshot: youshiki-gesture-selection.png
+  No reading state was written. The back arrow cleared the selection.
+
+## Tab re-tap: INCONCLUSIVE
+  The History list was scrolled, then the History tab was tapped by coordinate.
+  The tap landed on a list row and opened the reader for "Hajime no Ippo Round 1515"
+  ("Loading chapter...").
+  Cause: coordinates came from a screenshot while the accessibility snapshot was
+  unavailable ("no valid viewport") on that screen. This is an agent-device
+  coordinate drift, not an app defect.
+  The shell re-tap action is implemented and was not proven on the device.
+  The reader open wrote one history record. The next restore removed it.
+
+## Chapter swipe, bulk actions, reader gestures: code only
+  Long press, chapter swipe actions and reader gestures exist in
+  YKLibraryViewController.swift, YKMangaDetailViewController.swift (line 1489)
+  and the YKReader* views. The device run did not exercise each path.
+
+## Downloaded only filter: restored
+  At session start: "Downloaded only" Off (youshiki/02-more.txt, @e7 "Off").
+  Mid-session it was On; the Library showed 10 of the 24 entries.
+  Final: Off. The Library shows 24 entries.
+  Screenshots: youshiki-more-filter-off.png, youshiki-library-all-24.png
+
+## Reading store after all checks
+  history: 1804 records
+  "Byoru - Bath - Mitaku" (a test open): absent
+  "Hajime no Ippo / Round 1515": lastReadAt 2026-10-23T03:44:24Z (owner record)
+  After the last restore, the app added one metadata record for
+  kiutaku#0/7370 "Byoru - Cinderella Crystal Wave (NIKKE) - Mitaku" with
+  metadata.enriched true. History did not change. This is a normal library
+  enrichment write, not a test read.
+  SHA-256 after the restore was e51e5f3b...faf6c; the app then enriched metadata.
+
+## Session note
+  `agent-device open` can restore the previous iOS scene. After a reader check,
+  one open restored the reader and wrote a history record. Every test read was
+  removed by restoring /tmp/owner-reading/reading.json and .bak.

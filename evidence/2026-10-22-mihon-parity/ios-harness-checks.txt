@@ -1,0 +1,47 @@
+Observed ios-harness integration checks — 2026-10-23
+
+Harness source: /Users/farees/Downloads/ios-harness
+Installed link: ios-harness 0.1.0, enabled, using the documented local omp install command.
+No app dependency or second UI kit was added.
+
+The supplied ui-lint.test.mjs passed 57 checks.
+The supplied HouseUI Swift templates passed Swift 6 type-checking with warnings as errors.
+The app's supplied-harness ui-lint.mjs check reported: ui-lint: clean.
+The strict signed iPhone 11 build and data-preserving install passed at 11:10 local time.
+The build used team JVVUN7BSSF, iOS 26.2 override and SWIFT_TREAT_WARNINGS_AS_ERRORS=YES.
+The fixed source target remains iOS 18. This build does not prove iOS 18 support.
+
+Actual device: iPhone 11, iOS 26.5 (23F77), UDID 00008030-001524113E51402E.
+Actual app path: More > Settings > Search settings > runtime > Advanced > Debug information > Run runtime check.
+Actual result: RESULT: 10 passed, 0 failed.
+The check includes real HTTPS, ZIP, isolated class loading, Unicode, a worker thread and four runtime module checks.
+The Runtime probe uses a detached worker. The screen displays its completed result.
+Actual runtime screenshot: ios-runtime-check-harness.png.
+
+The native font/file probe passed with 529 published downloads, 13 sources and 24 Library entries.
+Raw report: ios-harness-font-file-probe.txt.
+Its saved chapter -1.0 check extracted and decoded 20 local pages without a source HTTP call.
+The separate actual cold radio-off reader check proves Chapter 1100 pages 2 and 3.
+Do not label the -1.0 file probe as Chapter 1100 or as a radio-state check.
+
+The actual custom source-search clear button measured 22.5 x 22.5 pt before the container fix.
+After the shared HouseUI fix, it measured 44 x 44 pt and was hittable.
+The Settings search clear button also measured 44 x 44 pt and was hittable.
+The same trailing-control helper serves global search and the source password field.
+Those two call sites do not yet have separate surface proof.
+
+The actual Weeb Central query "one piece" returned five records.
+The actual NHentai.to English query "english" returned 24 records.
+A unique unmatched NHentai.to query showed the honest No results found state, not NoClassDefFoundError.
+No APK changed during these checks.
+
+The actual reader resumed One Piece, Chapter 1100, page 2 / 20.
+Share chapter opened the OS-owned share sheet with the chapter title. Nothing was sent.
+The reader now sets both the iPad source view and source rectangle before presentation.
+No iPad runtime was available for a popover check.
+
+The accessibility tree scan for the 1,196-chapter detail view exceeded the UI runner deadline.
+Screenshots and coordinate taps proved the visible surface and the title, author and notes boundary actions.
+A new UI runner session cleared the abandoned scan. The app data was not reset.
+The description target changed More to Less but retained the clipped height before its sizing fix.
+Its final surface check remains open at this checkpoint.

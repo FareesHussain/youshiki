@@ -1,0 +1,208 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.kemono/106001/install-3408678671852282412/extension.apk",
+    "sha256": "30d3cb64d8393b99d6c5c654cec9a88cc14c6e1f6950be77350598c024ad5b8d",
+    "bytes": 58315,
+    "package": "eu.kanade.tachiyomi.extension.all.kemono",
+    "versionName": "1.6.1",
+    "versionCode": 106001,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "30d3cb64d8393b99d6c5c654cec9a88cc14c6e1f6950be77350598c024ad5b8d"
+  },
+  "conversion": {
+    "dexClasses": 48,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=162 patchedSites=17 patchedClasses=14 ctorsAdded=17",
+    "jarSha256": "f4a18fc2097ebdd28bd03bfe71e8c5827632486b1f7d5181c19d4f31ca46ac90",
+    "jarBytes": 77051
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "Kemono",
+      "lang": "all",
+      "id": 2011050813940802605,
+      "baseUrl": "https://kemono.cr"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 50,
+    "hasNextPage": true,
+    "first": [
+      "Maplestar | /patreon/user/3295915",
+      "Nagoonimation | /patreon/user/35150295",
+      "haku3490 | /fanbox/user/6570768",
+      "afrobull | /patreon/user/9919437",
+      "shirakami | /patreon/user/8693043",
+      "lvl3toaster | /patreon/user/15873007",
+      "bginga | /fanbox/user/9016",
+      "thiccwithaq | /patreon/user/755183",
+      "日南(Canan) | /fantia/user/83679",
+      "ratatatat74 | /patreon/user/12440319"
+    ]
+  },
+  "details": {
+    "title": "Maplestar",
+    "url": "/patreon/user/3295915",
+    "author": "Patreon",
+    "artist": "",
+    "status": 0,
+    "genres": "",
+    "description": "You can change how many posts to load in the extension preferences."
+  },
+  "chapters": {
+    "count": 38,
+    "first": [
+      {
+        "name": "End of February Update Post! + Previews",
+        "url": "/patreon/user/3295915/post/151907256",
+        "number": -2.0,
+        "dateUpload": 1772315880000
+      },
+      {
+        "name": "💕Happy Valentine's Day from Maple-chan💕",
+        "url": "/patreon/user/3295915/post/150782843",
+        "number": -2.0,
+        "dateUpload": 1771092864000
+      },
+      {
+        "name": "SONO BISQUE DOLL FULL ANIMATION (PART 3)",
+        "url": "/patreon/user/3295915/post/150572530",
+        "number": -2.0,
+        "dateUpload": 1770904822000
+      },
+      {
+        "name": "February Bonus Reze Previews",
+        "url": "/patreon/user/3295915/post/150339464",
+        "number": -2.0,
+        "dateUpload": 1770659720000
+      },
+      {
+        "name": "Reze Lesson 2",
+        "url": "/patreon/user/3295915/post/149793982",
+        "number": -2.0,
+        "dateUpload": 1770075349000
+      },
+      {
+        "name": "January Bonus Reze Previews",
+        "url": "/patreon/user/3295915/post/149636732",
+        "number": -2.0,
+        "dateUpload": 1769922625000
+      },
+      {
+        "name": "End of January Update Post! + Previews",
+        "url": "/patreon/user/3295915/post/149566159",
+        "number": -2.0,
+        "dateUpload": 1769847340000
+      },
+      {
+        "name": "End of December Update Post! + Previews",
+        "url": "/patreon/user/3295915/post/147118496",
+        "number": -2.0,
+        "dateUpload": 1767225306000
+      },
+      {
+        "name": "Reze Lesson 1",
+        "url": "/patreon/user/3295915/post/145027780",
+        "number": -2.0,
+        "dateUpload": 1764856818000
+      },
+      {
+        "name": "End of November Update Post! + Previews",
+        "url": "/patreon/user/3295915/post/144762762",
+        "number": -2.0,
+        "dateUpload": 1764547486000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "End of February Update Post! + Previews",
+    "count": 6,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/63/cb/63cb146d0be6efa6377b2d925af124ab9e059aa4c91dc7701ba32e61631e072a.gif?f=FEB_RZE_01.gif"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/4a/80/4a80fe5794ac0331eb7c4bca36bcaea919723fd561eafa50c107f2018f831431.gif?f=FEB_RZE_02.gif"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/cb/e9/cbe9f1a13f33f95830479f13e18be968038dba19c88aca2e7271a6e272d4a23b.gif?f=FEB_RZE_03.gif"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/9b/52/9b52db21893e87189c2ecaf6b2e45e6c668f675897e71ae4a146cc468bd0ada6.gif?f=FEB_KJ8_04.gif"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/74/63/74637b54cfe1ad0ccdb910b54060e9e17280bd265f69cae25d3dba478bdc4ed5.gif?f=FEB_KJ8_05.gif"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/c1/88/c188f5227dd052e7031db91744fb7eb4bb1d19d9d8c4935343c38e3859192573.gif?f=FEB_SLL_06.gif"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://img.kemono.cr/thumbnail/data/63/cb/63cb146d0be6efa6377b2d925af124ab9e059aa4c91dc7701ba32e61631e072a.gif?f=FEB_RZE_01.gif",
+    "bytes": 20933,
+    "sha256": "a5f3c6b1d53f07c2f9d3efe997b819984a7633955ea9de5f15d676af954add74",
+    "path": "/tmp/extwork/eu.kanade.tachiyomi.extension.all.kemono/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://kemono.cr/",
+      "Origin: https://kemono.cr",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "server: ddos-guard",
+      "set-cookie: __ddg8_=WVmDXvbhEmrCAehN; Domain=.kemono.cr; Path=/; Expires=Wed, 28-Oct-2026 07:25:09 GMT",
+      "set-cookie: __ddg10_=1793171109; Domain=.kemono.cr; Path=/; Expires=Wed, 28-Oct-2026 07:25:09 GMT",
+      "set-cookie: __ddg9_=106.51.211.187; Domain=.kemono.cr; Path=/; Expires=Wed, 28-Oct-2026 07:25:09 GMT",
+      "content-security-policy: upgrade-insecure-requests;",
+      "date: Wed, 28 Oct 2026 07:05:09 GMT",
+      "content-type: image/gif",
+      "content-length: 20933",
+      "last-modified: Sun, 01 Mar 2026 00:11:16 GMT",
+      "etag: \"69a38424-51c5\"",
+      "accept-ranges: bytes",
+      "age: 0",
+      "ddg-cache-status: MISS"
+    ],
+    "setCookie": [
+      "__ddg8_=WVmDXvbhEmrCAehN; Domain=.kemono.cr; Path=/; Expires=Wed, 28-Oct-2026 07:25:09 GMT",
+      "__ddg10_=1793171109; Domain=.kemono.cr; Path=/; Expires=Wed, 28-Oct-2026 07:25:09 GMT",
+      "__ddg9_=106.51.211.187; Domain=.kemono.cr; Path=/; Expires=Wed, 28-Oct-2026 07:25:09 GMT"
+    ]
+  },
+  "cookies": [
+    "__ddg8_=WVmDXvbhEmrCAehN; domain=kemono.cr; path=/; expiresAt=1793172309000",
+    "__ddg10_=1793171109; domain=kemono.cr; path=/; expiresAt=1793172309000",
+    "__ddg9_=106.51.211.187; domain=kemono.cr; path=/; expiresAt=1793172309000",
+    "__ddg1_=L32s0VZ0Fy9ToilCS0Pj; domain=kemono.cr; path=/; expiresAt=1824707058000"
+  ],
+  "durationMs": 67259
+}

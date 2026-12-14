@@ -1,0 +1,295 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "x": 0,
+          "width": 414,
+          "y": 0,
+          "height": 896
+        },
+        "index": 0,
+        "label": "Tachimanga",
+        "ref": "e1"
+      },
+      {
+        "depth": 3,
+        "index": 1,
+        "hittable": true,
+        "type": "NavigationBar",
+        "parentIndex": 0,
+        "enabled": true,
+        "label": "Back",
+        "rect": {
+          "x": 0,
+          "width": 414,
+          "y": 48,
+          "height": 56
+        },
+        "ref": "e2"
+      },
+      {
+        "depth": 4,
+        "index": 2,
+        "hittable": true,
+        "type": "Button",
+        "parentIndex": 1,
+        "enabled": true,
+        "label": "Back",
+        "rect": {
+          "x": 24,
+          "width": 36,
+          "y": 52,
+          "height": 36
+        },
+        "ref": "e3"
+      },
+      {
+        "depth": 4,
+        "index": 3,
+        "hittable": true,
+        "type": "Button",
+        "parentIndex": 1,
+        "enabled": true,
+        "label": "Help",
+        "rect": {
+          "x": 354,
+          "width": 36,
+          "y": 52,
+          "height": 36
+        },
+        "ref": "e4"
+      },
+      {
+        "depth": 3,
+        "index": 4,
+        "hittable": true,
+        "type": "Other",
+        "parentIndex": 0,
+        "enabled": true,
+        "label": "Backup & Restore",
+        "rect": {
+          "x": 0,
+          "width": 414,
+          "y": 48,
+          "height": 56
+        },
+        "ref": "e5"
+      },
+      {
+        "depth": 1,
+        "index": 5,
+        "hittable": true,
+        "type": "Other",
+        "parentIndex": 0,
+        "enabled": true,
+        "label": "Create Backup\nCan be used to restore current library.",
+        "rect": {
+          "x": 0,
+          "width": 414,
+          "y": 0,
+          "height": 896
+        },
+        "ref": "e6"
+      },
+      {
+        "depth": 2,
+        "index": 6,
+        "hittable": true,
+        "type": "ScrollView",
+        "parentIndex": 5,
+        "enabled": true,
+        "rect": {
+          "height": 896,
+          "y": 0,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e7"
+      },
+      {
+        "depth": 3,
+        "index": 7,
+        "hittable": true,
+        "type": "ScrollView",
+        "parentIndex": 5,
+        "enabled": true,
+        "rect": {
+          "height": 566,
+          "y": 104,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e8"
+      },
+      {
+        "depth": 3,
+        "index": 8,
+        "hittable": true,
+        "type": "Button",
+        "parentIndex": 5,
+        "enabled": true,
+        "rect": {
+          "height": 72,
+          "y": 104,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e9",
+        "inheritsLabel": true
+      },
+      {
+        "depth": 3,
+        "index": 9,
+        "hittable": true,
+        "type": "Button",
+        "parentIndex": 5,
+        "enabled": true,
+        "label": "Restore Backup\nRestore library from backup file",
+        "rect": {
+          "height": 72,
+          "y": 176,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e10"
+      },
+      {
+        "depth": 3,
+        "index": 10,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 5,
+        "label": "Create Mihon-compatible backup\nCreate a backup compatible with Mihon and forks.",
+        "rect": {
+          "height": 72,
+          "y": 264,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e11"
+      },
+      {
+        "depth": 3,
+        "index": 11,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 5,
+        "label": "Import Mihon backup\nImport library from the backup of Mihon and forks.",
+        "rect": {
+          "height": 72,
+          "y": 336,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e12"
+      },
+      {
+        "depth": 3,
+        "index": 12,
+        "hittable": true,
+        "type": "StaticText",
+        "enabled": true,
+        "parentIndex": 5,
+        "label": "Automatic backups",
+        "rect": {
+          "height": 35,
+          "y": 424,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e13"
+      },
+      {
+        "depth": 3,
+        "index": 13,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 5,
+        "label": "Backup frequency\nOff",
+        "rect": {
+          "height": 72,
+          "y": 459,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e14"
+      },
+      {
+        "depth": 3,
+        "index": 14,
+        "hittable": true,
+        "type": "StaticText",
+        "enabled": true,
+        "parentIndex": 5,
+        "label": "iCloud",
+        "rect": {
+          "height": 35,
+          "y": 547,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e15"
+      },
+      {
+        "depth": 4,
+        "index": 15,
+        "hittable": true,
+        "type": "Switch",
+        "enabled": true,
+        "parentIndex": 5,
+        "label": "Backup to iCloud Drive\nUpload and download backup files from iCloud Drive",
+        "rect": {
+          "height": 72,
+          "y": 582,
+          "width": 414,
+          "x": 0
+        },
+        "value": "1",
+        "ref": "e16"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 16,
+      "totalNodeCount": 16,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 282.2779417037964,
+        "presentationMs": 0.18799304962158203
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 174,
+        "p50Ms": 428,
+        "p95Ms": 513,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 174
+        }
+      }
+    },
+    "refsGeneration": 626433
+  }
+}

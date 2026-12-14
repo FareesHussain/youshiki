@@ -1,0 +1,43 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.elitebabes/106003/install-5497147869276949375/extension.apk",
+    "sha256": "a75ce241fcaec731fc6afc140885cbb3b3ba3fa09c9bf2d825daf52a60c14120",
+    "bytes": 40795,
+    "package": "eu.kanade.tachiyomi.extension.all.elitebabes",
+    "versionName": "1.6.3",
+    "versionCode": 106003,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "a75ce241fcaec731fc6afc140885cbb3b3ba3fa09c9bf2d825daf52a60c14120"
+  },
+  "conversion": {
+    "dexClasses": 27,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=90 patchedSites=5 patchedClasses=3 ctorsAdded=5",
+    "jarSha256": "273797bb7de5d7b287de33749072a6908b9e9bfadcb8ed154cba93098c77567b",
+    "jarBytes": 45953
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "Elite Babes",
+      "lang": "all",
+      "id": 6842598531101194683,
+      "baseUrl": "https://www.elitebabes.com"
+    }
+  ],
+  "error": "java.io.IOException: https://www.elitebabes.com/search/post/a/mpage/1/",
+  "durationMs": 1138
+}

@@ -1,0 +1,511 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "y": 0,
+          "width": 414,
+          "height": 896,
+          "x": 0
+        },
+        "label": "Tachimanga",
+        "index": 0,
+        "ref": "e1"
+      },
+      {
+        "parentIndex": 0,
+        "depth": 4,
+        "label": "Back",
+        "hittable": true,
+        "index": 1,
+        "type": "NavigationBar",
+        "rect": {
+          "y": 48,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "enabled": true,
+        "ref": "e2"
+      },
+      {
+        "parentIndex": 1,
+        "depth": 5,
+        "label": "Back",
+        "hittable": true,
+        "index": 2,
+        "type": "Button",
+        "rect": {
+          "y": 52,
+          "width": 36,
+          "height": 36,
+          "x": 24
+        },
+        "enabled": true,
+        "ref": "e3"
+      },
+      {
+        "parentIndex": 1,
+        "depth": 5,
+        "label": "Downloads",
+        "hittable": true,
+        "index": 3,
+        "type": "Button",
+        "rect": {
+          "y": 52,
+          "width": 40,
+          "height": 36,
+          "x": 296
+        },
+        "enabled": true,
+        "ref": "e4"
+      },
+      {
+        "parentIndex": 1,
+        "depth": 5,
+        "label": "More",
+        "hittable": true,
+        "index": 4,
+        "type": "Button",
+        "rect": {
+          "y": 52,
+          "width": 38,
+          "height": 36,
+          "x": 352
+        },
+        "enabled": true,
+        "ref": "e5"
+      },
+      {
+        "parentIndex": 0,
+        "depth": 2,
+        "label": "Unknown Author\nCompleted",
+        "hittable": true,
+        "index": 5,
+        "type": "Other",
+        "rect": {
+          "y": 0,
+          "width": 414,
+          "height": 896,
+          "x": 0
+        },
+        "enabled": true,
+        "ref": "e6"
+      },
+      {
+        "parentIndex": 5,
+        "depth": 3,
+        "hittable": true,
+        "index": 6,
+        "type": "ScrollView",
+        "rect": {
+          "y": 0,
+          "width": 414,
+          "height": 896,
+          "x": 0
+        },
+        "enabled": true,
+        "ref": "e7"
+      },
+      {
+        "parentIndex": 5,
+        "depth": 4,
+        "hittable": true,
+        "index": 7,
+        "type": "ScrollView",
+        "rect": {
+          "y": 0,
+          "width": 414,
+          "height": 438,
+          "x": 0
+        },
+        "enabled": true,
+        "ref": "e8"
+      },
+      {
+        "index": 8,
+        "rect": {
+          "width": 262,
+          "y": 112,
+          "height": 56,
+          "x": 136
+        },
+        "label": "Byoru - Cinderella Crystal Wave (NIKKE) - Mitaku",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "type": "StaticText",
+        "depth": 5,
+        "ref": "e9"
+      },
+      {
+        "index": 9,
+        "rect": {
+          "width": 150.46524047851562,
+          "y": 214,
+          "height": 16,
+          "x": 136
+        },
+        "label": "https://kiutaku.com/7370",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "type": "StaticText",
+        "depth": 5,
+        "ref": "e10"
+      },
+      {
+        "index": 10,
+        "rect": {
+          "width": 123.32110595703125,
+          "y": 230,
+          "height": 40,
+          "x": 136
+        },
+        "label": "Global Search",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "type": "Button",
+        "depth": 5,
+        "ref": "e11"
+      },
+      {
+        "index": 11,
+        "rect": {
+          "width": 95.43319702148438,
+          "y": 192,
+          "height": 16,
+          "x": 221.43399047851562
+        },
+        "label": "• Kiutaku (ALL)",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "type": "StaticText",
+        "depth": 5,
+        "ref": "e12"
+      },
+      {
+        "index": 12,
+        "rect": {
+          "width": 132.6666717529297,
+          "y": 284,
+          "height": 48,
+          "x": 8
+        },
+        "label": "Add to Library",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e13"
+      },
+      {
+        "index": 13,
+        "rect": {
+          "width": 132.6666717529297,
+          "y": 284,
+          "height": 48,
+          "x": 140.6666717529297
+        },
+        "label": "Tracking",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e14"
+      },
+      {
+        "index": 14,
+        "rect": {
+          "width": 132.66665649414062,
+          "y": 284,
+          "height": 48,
+          "x": 273.3333435058594
+        },
+        "label": "Web View",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e15"
+      },
+      {
+        "index": 15,
+        "rect": {
+          "width": 225.400390625,
+          "y": 336,
+          "height": 48,
+          "x": 16
+        },
+        "label": "Byoru",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "type": "Other",
+        "depth": 4,
+        "ref": "e16"
+      },
+      {
+        "index": 16,
+        "rect": {
+          "width": 225.400390625,
+          "y": 336,
+          "height": 48,
+          "x": 16
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 15,
+        "type": "ScrollView",
+        "depth": 5,
+        "ref": "e17"
+      },
+      {
+        "index": 17,
+        "rect": {
+          "width": 59.419921875,
+          "y": 336,
+          "height": 48,
+          "x": 84.8017578125
+        },
+        "label": "NIKKE",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 15,
+        "type": "Other",
+        "depth": 5,
+        "ref": "e18"
+      },
+      {
+        "index": 18,
+        "rect": {
+          "width": 85.1787109375,
+          "y": 336,
+          "height": 48,
+          "x": 152.2216796875
+        },
+        "label": "Cinderella",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 15,
+        "type": "Other",
+        "depth": 5,
+        "ref": "e19"
+      },
+      {
+        "index": 19,
+        "rect": {
+          "width": 384,
+          "y": 390,
+          "height": 48,
+          "x": 15
+        },
+        "label": "Continue reading Page 3",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e20"
+      },
+      {
+        "index": 20,
+        "rect": {
+          "width": 414,
+          "y": 438,
+          "height": 56,
+          "x": 0
+        },
+        "label": "3 Chapters",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "type": "Other",
+        "depth": 3,
+        "ref": "e21"
+      },
+      {
+        "index": 21,
+        "rect": {
+          "width": 48,
+          "y": 442,
+          "height": 48,
+          "x": 264
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 20,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e22"
+      },
+      {
+        "index": 22,
+        "rect": {
+          "width": 48,
+          "y": 442,
+          "height": 48,
+          "x": 312
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 20,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e23"
+      },
+      {
+        "index": 23,
+        "rect": {
+          "width": 48,
+          "y": 442,
+          "height": 48,
+          "x": 360
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 20,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e24"
+      },
+      {
+        "label": "Page 1\nToday",
+        "rect": {
+          "width": 414,
+          "y": 494,
+          "height": 72,
+          "x": 0
+        },
+        "parentIndex": 5,
+        "index": 24,
+        "enabled": true,
+        "depth": 4,
+        "type": "Button",
+        "hittable": true,
+        "ref": "e25"
+      },
+      {
+        "parentIndex": 5,
+        "rect": {
+          "width": 48,
+          "y": 506,
+          "height": 48,
+          "x": 360
+        },
+        "index": 25,
+        "enabled": true,
+        "depth": 4,
+        "type": "Button",
+        "hittable": true,
+        "ref": "e26"
+      },
+      {
+        "label": "Page 2\nToday",
+        "rect": {
+          "width": 414,
+          "y": 566,
+          "height": 72,
+          "x": 0
+        },
+        "parentIndex": 5,
+        "index": 26,
+        "enabled": true,
+        "depth": 4,
+        "type": "Button",
+        "hittable": true,
+        "ref": "e27"
+      },
+      {
+        "parentIndex": 5,
+        "rect": {
+          "width": 48,
+          "y": 578,
+          "height": 48,
+          "x": 360
+        },
+        "index": 27,
+        "enabled": true,
+        "depth": 4,
+        "type": "Button",
+        "hittable": true,
+        "ref": "e28"
+      },
+      {
+        "label": "Page 3\nToday\n • Page: 17",
+        "rect": {
+          "width": 414,
+          "y": 638,
+          "height": 72,
+          "x": 0
+        },
+        "parentIndex": 5,
+        "index": 28,
+        "enabled": true,
+        "depth": 4,
+        "type": "Button",
+        "hittable": true,
+        "ref": "e29"
+      },
+      {
+        "parentIndex": 5,
+        "rect": {
+          "width": 48,
+          "y": 650,
+          "height": 48,
+          "x": 360
+        },
+        "index": 29,
+        "enabled": true,
+        "depth": 4,
+        "type": "Button",
+        "hittable": true,
+        "ref": "e30"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 30,
+      "totalNodeCount": 30,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 446.30205631256104,
+        "presentationMs": 0.3349781036376953
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 294,
+        "p50Ms": 441,
+        "p95Ms": 704,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 294
+        }
+      }
+    },
+    "refsGeneration": 626549
+  }
+}

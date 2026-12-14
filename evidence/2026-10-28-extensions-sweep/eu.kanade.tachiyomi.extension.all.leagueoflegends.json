@@ -1,0 +1,324 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.leagueoflegends/106000/install-408620199653266946/extension.apk",
+    "sha256": "4127238b794e3e0905c9a89e628ac20930e085167677031dc67c377255584846",
+    "bytes": 81847,
+    "package": "eu.kanade.tachiyomi.extension.all.leagueoflegends",
+    "versionName": "1.6.0",
+    "versionCode": 106000,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "0",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "4127238b794e3e0905c9a89e628ac20930e085167677031dc67c377255584846"
+  },
+  "conversion": {
+    "dexClasses": 43,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=128 patchedSites=17 patchedClasses=17 ctorsAdded=17",
+    "jarSha256": "22eaa135183ca8bb05acf9198af8317a9f7728509741ed3b84d7d2dd32d88fa3",
+    "jarBytes": 98597
+  },
+  "sources": [
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "en",
+      "id": 5421383187922044761,
+      "baseUrl": "https://universe.leagueoflegends.com/en_us/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "de",
+      "id": 380479987909263478,
+      "baseUrl": "https://universe.leagueoflegends.com/de_de/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "es",
+      "id": 2505034801993260082,
+      "baseUrl": "https://universe.leagueoflegends.com/es_es/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "fr",
+      "id": 8921189687191630727,
+      "baseUrl": "https://universe.leagueoflegends.com/fr_fr/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "it",
+      "id": 2993141237027207546,
+      "baseUrl": "https://universe.leagueoflegends.com/it_it/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "pl",
+      "id": 4102855915741272173,
+      "baseUrl": "https://universe.leagueoflegends.com/pl_pl/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "el",
+      "id": 3431750855616467337,
+      "baseUrl": "https://universe.leagueoflegends.com/el_gr/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "ro",
+      "id": 8175862906648984382,
+      "baseUrl": "https://universe.leagueoflegends.com/ro_ro/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "hu",
+      "id": 8553752347472368081,
+      "baseUrl": "https://universe.leagueoflegends.com/hu_hu/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "cs",
+      "id": 241129525014815798,
+      "baseUrl": "https://universe.leagueoflegends.com/cs_cz/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "es-419",
+      "id": 3236903197935016602,
+      "baseUrl": "https://universe.leagueoflegends.com/es_mx/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "pt-BR",
+      "id": 7646731134152168219,
+      "baseUrl": "https://universe.leagueoflegends.com/pt_br/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "ja",
+      "id": 1617144019668124895,
+      "baseUrl": "https://universe.leagueoflegends.com/ja_jp/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "ru",
+      "id": 6359895141227528344,
+      "baseUrl": "https://universe.leagueoflegends.com/ru_ru/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "tr",
+      "id": 4983763186502997670,
+      "baseUrl": "https://universe.leagueoflegends.com/tr_tr/comic/"
+    },
+    {
+      "class": "b",
+      "name": "League of Legends",
+      "lang": "ko",
+      "id": 1822275077186160208,
+      "baseUrl": "https://universe.leagueoflegends.com/ko_kr/comic/"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 10,
+    "hasNextPage": false,
+    "first": [
+      "Star-Crossed | star-guardian",
+      "Steadfast Heart | sentinelsoflight",
+      "Harmonies | kdacomic",
+      "Warmother | ashewarmother",
+      "Ryze: The Burning Lands | ryze/ryze-comic",
+      "Varus: Retribution | varus/issue-2",
+      "Varus: Heartlight | varus/issue-1",
+      "Ziggs & Jinx: Paint the Town | jinx-ziggs/paint-the-town",
+      "Nami: Into the Abyss | nami/intotheabyss",
+      "Darius: Blood of Noxus | darius/bloodofnoxus"
+    ]
+  },
+  "details": {
+    "title": "Star-Crossed",
+    "url": "star-guardian",
+    "author": "",
+    "artist": "",
+    "status": 0,
+    "genres": "Star Guardian",
+    "description": "In hopes of saving her true love from darkness, Xayah embarks on a quest across the galaxy to recruit a new team of Star Guardians."
+  },
+  "chapters": {
+    "count": 5,
+    "first": [
+      {
+        "name": "Embrace",
+        "url": "star-guardian/issue-5",
+        "number": 5.0,
+        "dateUpload": 1659571200000
+      },
+      {
+        "name": "Hope",
+        "url": "star-guardian/issue-4",
+        "number": 4.0,
+        "dateUpload": 1656806400000
+      },
+      {
+        "name": "Clockwork",
+        "url": "star-guardian/issue-3",
+        "number": 3.0,
+        "dateUpload": 1656720000000
+      },
+      {
+        "name": "Shine So Bright",
+        "url": "star-guardian/issue-2",
+        "number": 2.0,
+        "dateUpload": 1656633600000
+      },
+      {
+        "name": "Convince Me",
+        "url": "star-guardian/issue-1",
+        "number": 1.0,
+        "dateUpload": 1656547200000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Embrace",
+    "count": 15,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_001-full.jpg?v=4f426e8d01c4b766f8f08487ddf951b3"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_002-full.jpg?v=bb695cce6b3088edf89207a8f678375a"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_003-full.jpg?v=0f7e139ce33640c939b25a2356797b6e"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_004-full.jpg?v=0a048378573b93b24615bda47b866732"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_005-full.jpg?v=169159d93ebca51970b0d5865d90ec51"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_006-full.jpg?v=ce2c03544697ce99ac2e865116dbe907"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_007-full.jpg?v=9044ed8b724fd039ac1acd21e179b55a"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_008-full.jpg?v=d869375d5647725208ba6dffeaf7d0a5"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_009-full.jpg?v=965399038e8d22d2ed7d160f4ef278bd"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_010.jpg?v=66e5df39e832cfbd73a25824ed0efdb6"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_011-full.jpg?v=0441fd2d5b591d15ff1784f514db5483"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_012.jpg?v=08a4e26e80b7c39b76eca180fa34fb01"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_013.jpg?v=fb42d2db941f17b4dcb93149e7ff9e43"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_014-full.jpg?v=0a867791d9a07e6e553763cc1909f734"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_015-full.jpg?v=5c068b591f8b471c4506ed84065140c4"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://universe-comics.leagueoflegends.com/comics/en_us/star-guardian/issue-5/desktop/star-guardian-05-en_us_001-full.jpg?v=4f426e8d01c4b766f8f08487ddf951b3",
+    "bytes": 6485789,
+    "sha256": "db0506de62e4a6e5cdf3f303694c828a1c7504c60a98962cdf361df58e7476dc",
+    "path": "/tmp/extwork/eu.kanade.tachiyomi.extension.all.leagueoflegends/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Origin: https://universe.leagueoflegends.com",
+      "Referer: https://universe.leagueoflegends.com/",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 06:56:27 GMT",
+      "content-type: image/jpeg",
+      "content-length: 6485789",
+      "x-amz-id-2: ZHvCV7anW9rg/XA3+h+u9n6ic7iPpx/pNUosLvpwvYDVM+AynBlMJ/fI2jFtJjkTcBsYeRTRV2A=",
+      "x-amz-request-id: XFDSAFCE7HASZ05S",
+      "access-control-allow-origin: *",
+      "access-control-allow-methods: GET",
+      "vary: Origin, Access-Control-Request-Headers, Access-Control-Request-Method",
+      "cache-control: public, max-age=14400",
+      "last-modified: Fri, 19 Aug 2022 19:58:25 GMT",
+      "etag: \"a6c6246d97358c4a5fe956af1e1b54f7\"",
+      "server: cloudflare",
+      "accept-ranges: bytes",
+      "expires: Wed, 28 Oct 2026 10:56:27 GMT",
+      "cf-cache-status: MISS",
+      "cf-ray: a5180a663f2e8031-MAA"
+    ],
+    "setCookie": []
+  },
+  "cookies": [
+    "__cf_bm=xElkaBkvCp6G0EmjEb69bH.gFH3TE8eMtZrKHraj0dg-1793170585.9747384-1.0.1.1-ZEQ2GS7xWV1sFPq7sb6c9eSZp2sLd79fitHbdWsK5GccJGICjuHuuQsB6DFpA1m6OgJwW0ql5q0VaWc4.OSqET_W4JYZekdDzXiBRM0FqEAz0YbqARc9cVJQAVIWHlTR; domain=leagueoflegends.com; path=/; expiresAt=1793172386000"
+  ],
+  "durationMs": 7419
+}

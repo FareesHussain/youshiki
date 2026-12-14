@@ -1,0 +1,231 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "y": 0,
+          "x": 0,
+          "width": 414,
+          "height": 896
+        },
+        "label": "Tachimanga",
+        "index": 0,
+        "ref": "e1"
+      },
+      {
+        "parentIndex": 0,
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "index": 1,
+        "rect": {
+          "y": 0,
+          "x": 0,
+          "width": 414,
+          "height": 896
+        },
+        "depth": 1,
+        "label": "Client version\nv5.2(525)",
+        "ref": "e2"
+      },
+      {
+        "parentIndex": 1,
+        "type": "NavigationBar",
+        "enabled": true,
+        "hittable": true,
+        "index": 2,
+        "rect": {
+          "y": 48,
+          "x": 0,
+          "width": 414,
+          "height": 56
+        },
+        "depth": 4,
+        "label": "Back",
+        "ref": "e3"
+      },
+      {
+        "parentIndex": 2,
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "index": 3,
+        "rect": {
+          "y": 52,
+          "x": 24,
+          "width": 36,
+          "height": 36
+        },
+        "depth": 5,
+        "label": "Back",
+        "ref": "e4"
+      },
+      {
+        "parentIndex": 1,
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "index": 4,
+        "rect": {
+          "y": 48,
+          "x": 0,
+          "width": 414,
+          "height": 56
+        },
+        "depth": 4,
+        "label": "About",
+        "ref": "e5"
+      },
+      {
+        "type": "ScrollView",
+        "enabled": true,
+        "hittable": true,
+        "index": 5,
+        "depth": 2,
+        "rect": {
+          "y": 0,
+          "x": 0,
+          "width": 414,
+          "height": 896
+        },
+        "parentIndex": 1,
+        "ref": "e6"
+      },
+      {
+        "parentIndex": 1,
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "index": 6,
+        "rect": {
+          "y": 209.60000610351562,
+          "x": 0,
+          "width": 414,
+          "height": 72
+        },
+        "depth": 2,
+        "ref": "e7",
+        "inheritsLabel": true
+      },
+      {
+        "parentIndex": 1,
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "index": 7,
+        "rect": {
+          "y": 281.6000061035156,
+          "x": 0,
+          "width": 414,
+          "height": 56
+        },
+        "depth": 2,
+        "label": "Changelogs",
+        "ref": "e8"
+      },
+      {
+        "parentIndex": 1,
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "index": 8,
+        "rect": {
+          "y": 337.6000061035156,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "depth": 2,
+        "label": "Help",
+        "ref": "e9"
+      },
+      {
+        "parentIndex": 1,
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "index": 9,
+        "rect": {
+          "y": 393.6000061035156,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "depth": 2,
+        "label": "Contact Us",
+        "ref": "e10"
+      },
+      {
+        "label": "Help translate",
+        "rect": {
+          "y": 449.6000061035156,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "parentIndex": 1,
+        "enabled": true,
+        "index": 10,
+        "depth": 2,
+        "hittable": true,
+        "type": "Button",
+        "ref": "e11"
+      },
+      {
+        "label": "Licenses",
+        "rect": {
+          "y": 505.6000061035156,
+          "width": 414,
+          "height": 55.999969482421875,
+          "x": 0
+        },
+        "parentIndex": 1,
+        "enabled": true,
+        "index": 11,
+        "depth": 2,
+        "hittable": true,
+        "type": "Button",
+        "ref": "e12"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 12,
+      "totalNodeCount": 12,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 287.05906867980957,
+        "presentationMs": 0.42700767517089844
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 220,
+        "p50Ms": 428,
+        "p95Ms": 659,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 220
+        }
+      }
+    },
+    "refsGeneration": 626478
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/ext/mitaku-1.6.4.apk",
+    "sha256": "d9ea22bc1a9d413afcfbcb2d9acc259a3b9a008156192676a19da0fef37b602d",
+    "bytes": 86835,
+    "package": "eu.kanade.tachiyomi.extension.all.mitaku",
+    "versionName": "1.6.4",
+    "versionCode": 106004,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "d9ea22bc1a9d413afcfbcb2d9acc259a3b9a008156192676a19da0fef37b602d"
+  },
+  "conversion": {
+    "dexClasses": 19,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=70 patchedSites=3 patchedClasses=2 ctorsAdded=3",
+    "jarSha256": "2bde1d9d27211abf053bab9d3dac63433f7242f78b1c119a209fcaba88ad12a4",
+    "jarBytes": 89161
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "Mitaku",
+      "lang": "all",
+      "id": 7541045796029140694,
+      "baseUrl": "https://mitaku.net"
+    }
+  ],
+  "search": {
+    "query": "test",
+    "count": 2,
+    "hasNextPage": false,
+    "first": [
+      "Bishoujo Mom – Lila Test | /ero-cosplay/bishoujo-mom-lila-test/",
+      "Hidori Rose – Maria Naruse | /ero-cosplay/hidori-rose-maria-naruse/"
+    ]
+  },
+  "details": {
+    "title": "Bishoujo Mom – Lila Test",
+    "url": "/ero-cosplay/bishoujo-mom-lila-test/",
+    "author": null,
+    "artist": null,
+    "status": 2,
+    "genres": "Ero Cosplay, Nude, Bishoujo Mom, Johhny Test, Lila Test",
+    "description": null
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "Gallery",
+        "url": "/ero-cosplay/bishoujo-mom-lila-test/",
+        "number": 1.0,
+        "dateUpload": 1695402000000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Gallery",
+    "count": 35,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-1.jpg"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-2.jpg"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-3.jpg"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-4.jpg"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-5.jpg"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-6.jpg"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-7.jpg"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-8.jpg"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-9.jpg"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-10.jpg"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-11.jpg"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-12.jpg"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-13.jpg"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-14.jpg"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-15.jpg"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-16.jpg"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-17.jpg"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-18.jpg"
+      },
+      {
+        "index": 18,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-19.jpg"
+      },
+      {
+        "index": 19,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-20.jpg"
+      },
+      {
+        "index": 20,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-21.jpg"
+      },
+      {
+        "index": 21,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-22.jpg"
+      },
+      {
+        "index": 22,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-23.jpg"
+      },
+      {
+        "index": 23,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-24.jpg"
+      },
+      {
+        "index": 24,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-25.jpg"
+      },
+      {
+        "index": 25,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-26.jpg"
+      },
+      {
+        "index": 26,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-27.jpg"
+      },
+      {
+        "index": 27,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-28.jpg"
+      },
+      {
+        "index": 28,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-29.jpg"
+      },
+      {
+        "index": 29,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-30.jpg"
+      },
+      {
+        "index": 30,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-31.jpg"
+      },
+      {
+        "index": 31,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-32.jpg"
+      },
+      {
+        "index": 32,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-33.jpg"
+      },
+      {
+        "index": 33,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-34.jpg"
+      },
+      {
+        "index": 34,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-35.jpg"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-1.jpg",
+    "bytes": 172369,
+    "sha256": "d7dfdcd9436dd20387281c280bf22c0ef760bf759ee69c3e21451e5a9ad92634",
+    "path": "/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work-mitaku3/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://mitaku.net/",
+      "Origin: https://mitaku.net",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "date: Mon, 26 Oct 2026 17:36:47 GMT",
+      "content-type: image/jpeg",
+      "content-length: 172369",
+      "server: cloudflare",
+      "last-modified: Tue, 19 Sep 2023 12:54:08 GMT",
+      "accept-ranges: bytes",
+      "cf-apo-via: origin,nohtml",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cache-control: max-age=86400",
+      "cf-cache-status: MISS",
+      "server-timing: cfCacheStatus;desc=\"MISS\"",
+      "server-timing: cfEdge;dur=193,cfOrigin;dur=35",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tZjYWOponoPNu7tvXUZuE42XPNOlclGSTqkydGvy%2B6G%2BxzDPIpJ447QOqp0r%2FEi%2Fu%2FQuJV9kdCSCCAFTFguqZ5Y6v33U%2ByMB%2BXyqT%2BLm%2FBV60YJn7d7DMZBfleSn6hjjbXsAbnKQZGPg\"}]}",
+      "cf-ray: a50b39a54957fc42-MAA",
+      "alt-svc: h3=\":443\"; ma=86400"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 2401
+}

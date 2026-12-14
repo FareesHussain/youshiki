@@ -1,0 +1,248 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "y": 0,
+          "height": 896,
+          "x": 0,
+          "width": 414
+        },
+        "index": 0,
+        "label": "Tachimanga",
+        "ref": "e1"
+      },
+      {
+        "depth": 1,
+        "enabled": true,
+        "type": "Other",
+        "hittable": true,
+        "rect": {
+          "y": 0,
+          "height": 896,
+          "x": 0,
+          "width": 414
+        },
+        "parentIndex": 0,
+        "index": 1,
+        "label": "Dismiss",
+        "ref": "e2"
+      },
+      {
+        "index": 2,
+        "parentIndex": 1,
+        "depth": 2,
+        "type": "Other",
+        "enabled": true,
+        "label": "Reading Mode",
+        "hittable": true,
+        "rect": {
+          "y": 0,
+          "height": 896,
+          "x": 0,
+          "width": 414
+        },
+        "ref": "e3"
+      },
+      {
+        "index": 3,
+        "parentIndex": 2,
+        "depth": 4,
+        "type": "Other",
+        "enabled": true,
+        "label": "Paged (left to right)",
+        "hittable": true,
+        "rect": {
+          "y": 251,
+          "height": 392,
+          "x": 39.73828125,
+          "width": 334.5234375
+        },
+        "ref": "e4"
+      },
+      {
+        "index": 4,
+        "parentIndex": 3,
+        "depth": 5,
+        "type": "ScrollView",
+        "enabled": true,
+        "hittable": true,
+        "rect": {
+          "y": 251,
+          "height": 392,
+          "x": 39.73828125,
+          "width": 334.5234375
+        },
+        "ref": "e5"
+      },
+      {
+        "index": 5,
+        "parentIndex": 3,
+        "depth": 5,
+        "type": "Button",
+        "enabled": true,
+        "label": "Paged (left to right)",
+        "hittable": true,
+        "rect": {
+          "y": 251,
+          "height": 56,
+          "x": 39.73828125,
+          "width": 334.5234375
+        },
+        "ref": "e6"
+      },
+      {
+        "index": 6,
+        "parentIndex": 3,
+        "depth": 5,
+        "type": "Button",
+        "enabled": true,
+        "label": "Paged (right to left)",
+        "hittable": true,
+        "rect": {
+          "height": 56,
+          "y": 307,
+          "width": 334.5234375,
+          "x": 39.73828125
+        },
+        "ref": "e7"
+      },
+      {
+        "index": 7,
+        "parentIndex": 3,
+        "depth": 5,
+        "type": "Button",
+        "enabled": true,
+        "label": "Paged (vertical)",
+        "hittable": true,
+        "rect": {
+          "height": 56,
+          "y": 363,
+          "width": 334.5234375,
+          "x": 39.73828125
+        },
+        "ref": "e8"
+      },
+      {
+        "index": 8,
+        "parentIndex": 3,
+        "depth": 5,
+        "type": "Button",
+        "enabled": true,
+        "label": "Continuous (left to right)",
+        "hittable": true,
+        "rect": {
+          "height": 56,
+          "y": 419,
+          "width": 334.5234375,
+          "x": 39.73828125
+        },
+        "ref": "e9"
+      },
+      {
+        "index": 9,
+        "parentIndex": 3,
+        "depth": 5,
+        "type": "Button",
+        "enabled": true,
+        "label": "Continuous (right to left)",
+        "hittable": true,
+        "rect": {
+          "height": 56,
+          "y": 475,
+          "width": 334.5234375,
+          "x": 39.73828125
+        },
+        "ref": "e10"
+      },
+      {
+        "index": 10,
+        "parentIndex": 3,
+        "depth": 5,
+        "type": "Button",
+        "enabled": true,
+        "label": "Continuous (vertical)",
+        "hittable": true,
+        "rect": {
+          "height": 56,
+          "y": 531,
+          "width": 334.5234375,
+          "x": 39.73828125
+        },
+        "ref": "e11"
+      },
+      {
+        "index": 11,
+        "parentIndex": 3,
+        "depth": 5,
+        "type": "Button",
+        "enabled": true,
+        "label": "Webtoon",
+        "selected": true,
+        "hittable": true,
+        "rect": {
+          "height": 56,
+          "y": 587,
+          "width": 334.5234375,
+          "x": 39.73828125
+        },
+        "ref": "e12"
+      },
+      {
+        "depth": 4,
+        "index": 12,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 2,
+        "label": "Cancel",
+        "rect": {
+          "height": 48,
+          "y": 651,
+          "width": 70.94717407226562,
+          "x": 289.3145446777344
+        },
+        "ref": "e13"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 13,
+      "totalNodeCount": 13,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 195.03700733184814,
+        "presentationMs": 0.45311450958251953
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 120,
+        "p50Ms": 436,
+        "p95Ms": 515,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 120
+        }
+      }
+    },
+    "refsGeneration": 626377
+  }
+}

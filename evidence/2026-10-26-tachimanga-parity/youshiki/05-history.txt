@@ -1,0 +1,4 @@
+Error (COMMAND_FAILED): regular iOS snapshot presentation requires a valid viewport
+Hint: No snapshot backend could read this screen (timed out while preparing tree snapshot on the XCTest main thread). Its refs and selectors are invalid. Use screenshot as visual truth and coordinate taps; retry snapshot after navigating.
+Diagnostic ID: mvouca1b-da9185a2
+Diagnostics Log: /Users/farees/.agent-device/sessions/cwd_b26bcfcc1518c8cc_ios/requests/589389063f2e51fd.ndjson

@@ -1,0 +1,35 @@
+Final checks, 26 Oct 2026 12:16-12:21
+Device: iPhone 11 (iPhone12,1), UDID 00008030-001524113E51402E, iOS 26.2
+
+Build
+  xcodebuild -project Youshiki.xcodeproj -scheme Youshiki -configuration Debug
+  -destination 'id=00008030-001524113E51402E' -derivedDataPath build/dd
+  -allowProvisioningUpdates IPHONEOS_DEPLOYMENT_TARGET=26.2 build
+  Result: BUILD SUCCEEDED
+  Compiler warnings: 0 (the AppIntents metadata note is a build note, not a compiler warning)
+
+Checks
+  node skills/ios-house-ui/scripts/ui-lint.mjs Youshiki  ->  "ui-lint: clean"
+  swiftc YKSettingsModel.swift tests/PreferencesBehaviorCheck.swift  ->  PASS: 120 keys, 140 registered values
+  engine module gate: unchanged this session
+
+Device screens
+  youshiki-final-library.png          Library, 9 real entries, 5 tabs with labels
+  youshiki-final-reader-settings.png  All series / This series, tabs Mode, General, Filter, Advanced
+  youshiki-final-customize-tabs.png   Reset, labels toggle, Library/More locked
+  youshiki-default-tab-updates.png    Default tab = Updates, verified after a cold relaunch
+  youshiki-final-launch-library.png   Cold launch with default tab = Last opened tab, last tab Library
+
+Owner data
+  reading.json SHA-256 before the reader check:
+    e51e5f3bd4912a5db19fc2b338737fcf53724124a12442a48b6eb960f78faf6c
+  reading.json SHA-256 after restore:
+    e51e5f3bd4912a5db19fc2b338737fcf53724124a12442a48b6eb960f78faf6c
+  Identical. The reader check opened One Piece chapter 1100; the restore
+  returned the file byte for byte.
+
+Tab preferences before the final launch
+  visible: library, updates, history, browse, more
+  labels: on
+  default tab: Last opened tab
+  last tab: library

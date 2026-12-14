@@ -1,0 +1,123 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 22 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Premium Subscription auto-renews on Nov 26, 2026."
+@e3 [other] "Read your way.
+Unlock the complete Tachimanga experience and support continued development.
+Everything included
+37 features
+LIBRARY & SYNC
+Real-time sync across devices
+Switch devices and continue right where you left off. Fast incremental sync sends only what changed, keeping every device up to date.
+Supported on iPhone, iPad, and Mac with Apple silicon.
+Manga notes
+Attach a private note to any title in your library.
+Smarter bulk migration
+Search every selected source and choose the matching title with the most chapters.
+Saved source filters
+Name and reuse the current filter combination for a manga source.
+AD-FREE
+No ads, anywhere
+Removes ads shown at app launch, while reading, or before downloads.
+READING
+Double-page & automatic layouts
+Use single pages, paired spreads, or automatic layout; separate the first page and invert spreads when needed.
+Custom bottom toolbar
+Choose and arrange your reader buttons, with separate layouts for iPhone and iPad. Requires Liquid Glass on iOS 26 or later.
+Autoscroll
+Turn pages on a timer or scroll continuously, with adjustable speed.
+Press and hold to scroll
+In Webtoon and Continuous modes, hold to start and swipe up or down to change speed.
+Reader background color
+Choose black, white, or automatic globally or for an individual title.
+Crop page borders
+Trim empty margins, with separate behavior for iPhone and iPad.
+Apple Pencil actions
+Assign double tap and squeeze to previous or next page and chapter actions.
+Scanlator priority & duplicate skipping
+Rank scanlators and keep only the highest-priority release for each chapter.
+Watermark-free saves & shares
+Save or share reader pages and covers without the Tachimanga watermark.
+Rotation controls
+Lock the app or an individual title to portrait or landscape.
+DOWNLOADS
+Unlimited downloads
+Skip daily download tickets and download without watching an ad when limits are enabled.
+Up to 5 concurrent downloads
+Choose between one and five simultaneous download tasks.
+Background downloads
+Keep eligible downloads running after leaving the app or locking your device. Requires iOS 26 or later.
+Delete after reading
+Automatically remove a downloaded chapter after you finish it.
+TRACKING
+Tracking services
+Connect MyAnimeList, AniList, MangaUpdates, and other supported services.
+Enhanced Tracking
+Komga, Kavita, and Suwayomi can automatically match compatible manga without searching for every title.
+Bulk tracking
+Search, match, and add tracker records for multiple selected titles at once.
+APPEARANCE
+Premium color themes
+Choose additional app-wide color schemes beyond the default.
+True black dark mode
+Use a pure-black interface when dark mode is active.
+Alternate app icons
+Switch the icon shown on your iPhone or iPad Home Screen.
+Custom navigation tabs
+Choose, hide, and reorder navigation tabs; hide labels where supported.
+Custom manga covers
+Choose an image or use the current reader page as a title cover.
+BACKUP
+iCloud Drive backups
+Upload and restore Tachimanga backup files through iCloud Drive.
+Mihon-compatible export
+Create a backup compatible with Mihon and supported forks.
+Scheduled automatic backups
+Run backups every 6, 12, 24, or 48 hours, or once a week.
+PRIVACY
+App lock
+Protect Tachimanga with biometrics or a passcode and choose when it locks.
+Incognito mode
+Pause reading-history recording whenever you want privacy.
+Secure screen
+Hide app contents in the app switcher always or only during Incognito mode.
+Reset chapters while clearing history
+Clear reading history and mark affected chapters unread in the same action.
+MORE
+Family Sharing
+Share Tachimanga Premium with members of your Apple Family Sharing group.
+Premium on multiple devices
+Use Premium on multiple supported devices without paying again. Sign in with the same Apple Account on each device.
+Early access with TestFlight
+Try upcoming features earlier through the Tachimanga beta program.
+Get access"
+@e4 [navigation-bar] "Back"
+@e5 [button] "Back"
+@e6 [other] "Get Premium"
+@e7 [scroll-area] [scrollable]
+@e8 [other] "Sync everywhere
+Instantly sync your library, reading progress, and bookmarks across devices."
+@e9 [text] "Zero ads
+No ads at app launch, while reading, or before downloads."
+@e10 [text] "Better reading
+Double-page layouts, autoscroll, custom colors, and border cropping."
+@e11 [text] "Unlimited downloads
+Download freely, run more tasks, and continue in the background."
+@e12 [text] "Smarter tracking
+Standard, enhanced, and bulk tracking in one place."
+@e13 [text] "Make it yours
+Themes, icons, covers, and tabs."
+@e14 [text] "Monthly
+₹ 199"
+@e15 [text] "Yearly
+₹ 999"
+@e16 [text] "Lifetime
+₹ 2,499
+Early Bird Price"
+@e17 [button] "FAQ"
+@e18 [button] "Restore Purchase" [disabled]
+@e19 [button] "Premium Subscribed" [disabled]
+@e20 [button] "How to upgrade to lifetime?"
+@e21 [button] "Terms of Use"
+@e22 [button] "Privacy Policy"

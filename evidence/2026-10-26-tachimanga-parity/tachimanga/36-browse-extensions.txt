@@ -1,0 +1,78 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 61 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Tab Bar"
+@e3 [other] "Search"
+@e4 [navigation-bar] "Search"
+@e5 [button] "Search"
+@e6 [button] "Install extension"
+@e7 [button] "Languages"
+@e8 [other] "Browse"
+@e9 [button] "Sync Settings"
+@e10 [scroll-area] "Sources" [scrollable]
+@e11 [button] "Sources"
+@e12 [button] "Extensions" [selected]
+@e13 [other] "Installed"
+@e14 [scroll-area] [scrollable]
+@e15 [button] "Kemono
+Multi 1.6.1 18+"
+@e16 [button] "Settings"
+@e17 [button] "Kiutaku
+Multi 1.6.0 18+"
+@e18 [button] "Settings"
+@e19 [text] "Multi"
+@e20 [other] "Komga
+Multi 1.4.47"
+@e21 [image] "Komga
+Multi 1.4.47"
+@e22 [button] "Add"
+@e23 [other] "AHottie
+Multi 1.6.4 18+ KEI"
+@e24 [image] [same label as parent]
+@e25 [button]
+@e26 [button] "Add"
+@e27 [other] "Akuma
+Multi 1.6.10 18+ KEI"
+@e28 [image] [same label as parent]
+@e29 [button]
+@e30 [button] "Add"
+@e31 [other] "AllPornComics.co
+Multi 1.6.55 18+ KEI"
+@e32 [image] [same label as parent]
+@e33 [button]
+@e34 [button] "Add"
+@e35 [other] "AsmHentai
+Multi 1.6.13 18+ KEI"
+@e36 [image] [same label as parent]
+@e37 [button]
+@e38 [button] "Add"
+@e39 [other] "BaoBua
+Multi 1.6.0 18+ KEI"
+@e40 [image] [same label as parent]
+@e41 [button]
+@e42 [button] "Add"
+@e43 [other] "Buon Dua
+Multi 1.6.11 18+ KEI" [covered]
+@e44 [image] [covered] [same label as parent]
+@e45 [button] [covered]
+@e46 [button] "Add" [covered]
+@e47 [other] "Comic Fury
+Multi 1.6.0 Mixed KEI"
+@e48 [image] [same label as parent]
+@e49 [button] "Add"
+@e50 [other] "Comic Growl
+Multi 1.6.1 KEI"
+@e51 [image] [same label as parent]
+@e52 [other] "Comick (Unoriginal)
+Multi 1.6.6 Mixed KEI"
+@e53 [image] [same label as parent]
+@e54 [image] "ComicsKingdom
+Multi 1.6.0 KEI"
+@e55 [tab-bar] "Tab Bar"
+@e56 [other] "Library"
+@e57 [button] "Library"
+@e58 [button] "Updates"
+@e59 [button] "Browse" [selected]
+@e60 [button] "History"
+@e61 [button] "More"

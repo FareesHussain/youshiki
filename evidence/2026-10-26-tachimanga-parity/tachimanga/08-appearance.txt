@@ -1,0 +1,41 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 26 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Theme"
+@e3 [navigation-bar] "Back"
+@e4 [button] "Back"
+@e5 [other] "Appearance"
+@e6 [scroll-area] [scrollable]
+@e7 [button] "App Theme
+System"
+@e8 [other] "Theme mode option button
+Default"
+@e9 [scroll-area] [scrollable]
+@e10 [button] [selected] [same label as parent]
+@e11 [button] "Theme mode option button
+Green Apple"
+@e12 [button] "Theme mode option button
+Lavender"
+@e13 [button] "Theme mode option button
+Midnight Dusk"
+@e14 [button] "Theme mode option button
+Strawberry Daiquiri"
+@e15 [switch] "Liquid glass"
+@e16 [switch] "Pure black dark mode"
+@e17 [other] "Color blend level
+10"
+@e18 [other] "10"
+@e19 [button]
+@e20 [text] "Icon"
+@e21 [button] "App Icon
+Default"
+@e22 [text] "Display"
+@e23 [button] "Customize Tabs
+Arrange and customize your navigation tabs"
+@e24 [other] "Items per row
+2"
+@e25 [button] "Rotation
+Follow Device"
+@e26 [button] "Date format
+Oct 26, 2026"

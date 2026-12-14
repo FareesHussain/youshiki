@@ -1,0 +1,98 @@
+Mihon parity inspection — 2026-10-22
+Reference: connected Pixel 10, installed app package app.mihon.
+Target: Youshiki, connected iPhone 11, UIKit Swift 6 with existing embedded JVM.
+
+Observed initial Library:
+Bottom destinations: Library, Updates, History, Browse, More.
+Library actions: Search, Filter, More options.
+The library holds real owner entries. Inspection must not delete entries, alter tracking accounts, reset app data or change download folders.
+Existing iOS library and installed extensions must survive the parity work.
+
+No parity claim follows from a design image or a code reading. Every implemented path needs a real device check.
+
+Host checks, before the new iPhone install:
+- Engine build and module gate passed. The jar has 13,280 classes.
+- Engine SHA-256: eba8ddbc685212c0b9efab0dc2cc70b68f611a9ee1ab1e73bdf4e75835e7f644.
+- Trust checks passed with the real signed fixture, revoked approval, signer sets, content policy and failed-install recovery.
+- Network settings checks passed for the real localhost user-agent request and all 12 DoH configurations.
+- Compression checks passed for gzip, Brotli, unavailable Zstd, caller headers and repeated calls.
+- Catalogue filter round trips and invalid-request rejection passed.
+- Extension store and storage checks passed.
+- Reading-state recovery, image cache, library query and chapter-action checks passed.
+- Backup checks passed, including the public backup from the connected Android device.
+- Tracking queue state and lock/privacy policy checks passed.
+- Localization format checks passed. Native vector endpoint checks passed.
+- These checks do not prove the new iPhone surface, authenticated accounts or radio-off reads.
+- The Android package query shows eu.kanade.tachiyomi.extension.en.weebcentral versionCode 22.
+- That package query does not prove that an nhentai extension exists on the Android device.
+- The 102 reader behavior checks and the 24 chapter update assertions passed.
+- Shared chapter actions passed after the value-helper cutover.
+- The source-client HTTP check passed with real loopback authentication, a source interceptor, cookies and GET/POST/PUT.
+- The source-client check rejected wrong origins, URL credentials, fragments, redirects and oversized bodies.
+- The final engine module gate passed with 13,280 classes.
+- Final engine SHA-256: 146914225481a117d623b1219076dfb1ce62754f6ca7fd9677ac867680430def.
+- The real public Android backup now exists at Documents/Mihon-reference.tachibk on the iPhone.
+- Copying that backup does not restore it. The restore still needs the actual preview and merge.
+
+Actual iPhone checks after the signed install:
+- Reviewed API smoke: ios-api-smoke-reviewed.txt. Both searches and filter trees pass on the real iPhone.
+- The smoke also passes real page/cover decoding, repeated cache reads, isolated download recovery and isolated backup merge checks.
+- The owner Library held two entries before the final merge. Both survive.
+- The actual Files picker opens Documents/Mihon-reference.tachibk. Its preview shows 23 favorites, 14577 chapters and 1804 history records.
+- The Restore action completes. It merges 21 public app settings and reports that network settings apply on the next launch.
+- The saved result holds 24 favorites, 427 metadata records, 14596 chapters, 1804 history and 14577 progress records.
+- A key-set comparison proves that every prior chapter identity and both prior favorites survive the merge.
+- A normal cold launch keeps 24 entries. All visible Library covers come from the real source.
+- One Piece resumes chapter 1100, page 2 of 20. The actual page matches android-reader.png.
+- The reader surface exposes layout differences. Its repair and final gesture proof remain open.
+- The actual History and Statistics screens show the imported records, real duration and 24 favorites.
+- The actual Updates screen shows an honest empty state before a native Library update.
+- Incognito is enabled only for device checks. The final app must restore the owner's original setting.
+- The JVM emits a legacy extension final-field warning and a missing SLF4J provider notice. They are not compiler/linker warnings.
+
+Android downloaded-file snapshot:
+- The original read-only copy failed when Android renamed one chapter during traversal.
+- After Mihon closes, two remote manifests match: 601 files and 4175632444 bytes. No symlink exists.
+- The local copy now has every file from that stable snapshot. No Android file changed.
+- The first conversion produces 516 complete native CBZ files and manifests, 12137 page positions and 12138 real images.
+- Archive CRC and image-byte comparisons pass. Thirteen complete chapters still need their real source identities.
+- Five incomplete Android temporary directories remain separate from complete downloads.
+- File transfer and cold radio-off proof remain open. A completed host conversion does not prove an offline iPhone read.
+
+Integrated checks and final file readback — 2026-10-23:
+- The latest strict Swift 6 device build and signed install pass. UIKit lint passes after the final tint and offline-probe changes.
+- The reader check now passes 125 checks. The chapter update check still passes 24 assertions.
+- Real iPhone reader surfaces pass RTL, LTR, vertical, Webtoon and continuous vertical modes.
+- RTL left/right tap zones move between the correct pages. The mirrored-slot jump no longer occurs.
+- Actual screenshots show centered pages, small seek controls and clipped double-tap zoom.
+- The real Library shows numeric downloaded/unread badges and actual cover images.
+- The final Continue source-order and shared tint fixes compile. Their final surface checks remain blocked.
+- The metadata-only Files preview and Library restore add nine real chapter URLs from original ComicInfo data.
+- This patch has zero favorites. Four other unmatched archives use identities already in the reading store.
+- Final saved data: 24 favorites, 427 metadata records, 14605 chapters, 1804 history and 14586 progress records.
+- Both original iOS favorites and all original chapter identities remain.
+- Temporary QA progress, history and per-manga reader mode changes are removed.
+- Incognito is false in the restored preference file. Every unrelated preference value remains equal.
+- Actual preference-file readback passes. The runtime Incognito UI recheck is still open.
+- The iPhone contains 529 complete CBZ archives and 529 native manifests.
+- Exact device-file paths, byte sizes, source-page positions and reading-store chapter identities match for all 529.
+- Complete archive bytes: 4154359259. Source-page positions: 12356. Image files: 12357, including one split page.
+- Host CRC and original image-byte checks pass for all 529.
+- Three path-case corrections use exact file destinations. Device-file readback proves the corrections.
+- Five incomplete folders, 71 files and 20345358 bytes remain separate in Documents/Mihon-incomplete.
+- No Android source file changes. Android disconnects before its incomplete queue states can be checked.
+- The last native scan reports 526 before the case corrections. Do not call native 529 a passed runtime check.
+- Latest observed API output: ios-api-smoke-published-downloads.txt, timestamp 2026-10-22T20:17:29Z.
+- That run passes Weeb Central search 5, NHentai.to search 24, both filter trees and real page/cover decoding.
+- It also passes manifest-only download recovery, history day grouping, category/tracker merges and unchanged owner Library.
+- The phone enters Airplane Mode with Wi-Fi off for a real offline check.
+- iOS then rejects the runner: The application could not be launched because the Developer App Certificate is not trusted.
+- The latest installed app also fails launch with a Security trust error. Both app and runner are blocked.
+- The personal signing team is JVVUN7BSSF. The runner profile expires 2027-09-24.
+- The owner must restore network and device trust. An uninstall or reset is not part of this repair.
+- The new DEBUG cold-offline archive probe compiles but cannot launch. Cold offline UI proof remains open.
+- Final Continue, tint, light mode, largest text, VoiceOver, Reduce Motion and remaining errors still need actual surface checks.
+- Physical iOS automation cannot synthesize pinch. Hardware pinch needs an owner check.
+- Private tracking needs real owner accounts, provider client registrations and private server access.
+- The owner still needs Cmd+S for the updated 50-frame parity section.
+- device-data-check.json contains count-only file and state evidence. No owner backup, page data or credentials enter the repository.

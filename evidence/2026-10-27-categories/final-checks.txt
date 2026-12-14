@@ -1,0 +1,144 @@
+Category hide and tab swipes, 27 Oct 2026 12:28-12:37
+Device: iPhone 11 (iPhone12,1), UDID 00008030-001524113E51402E
+
+Build
+  BUILD SUCCEEDED, 0 Swift warnings, ui-lint exit 0, installed on the iPhone 11.
+
+Category hide and unhide
+  YKCategory.hidden is the Mihon FLAG_HIDDEN. YKLibraryGrouping.tabs skips a hidden category.
+  tab-long-press-menu.png      long press on the "hanga" tab -> Hide category
+  category-hidden.png          the "hanga" tab is gone; the grid stays on the selected tab
+  categories-screen-hidden-row.png  "hanga - Hidden - 66 Library entries"
+  category-unhidden-row.png    Show category from the row menu
+  category-unhidden-pill-back.png   the "hanga" tab is back
+  row-hidden-live.png          Hide on "up to date" shows "Hidden - 9 Library entries" at once
+  active-tab-after-hide.png    hiding the active tab selects the next valid one (hanga)
+  reading.json after the checks: every category hidden = False or absent.
+
+Swipes (already present, now verified)
+  library-swipe-right.png      gallery -> hanga with one swipe
+  browse-swipe-to-extensions.png  Sources -> Extensions with one swipe
+
+Fix found on the device
+  The category rows kept a stale "Hidden" subtitle: the diffable snapshot reused the cells.
+  applySnapshot now calls reconfigureItems for every row.
+
+Owner state
+  Every category is visible again.
+
+Mihon tab details and slow gestures, 27 Oct 2026 12:50-12:57
+Source check against mihonapp/mihon v0.21.2:
+  LibraryTabs.kt uses PrimaryScrollableTabRow with TabText(text, badgeCount); the content is a
+  HorizontalPager. CategoryListItem has rename and delete only; no hide control exists in Mihon.
+  getItemCountForCategory returns the tab badge count when display_number_of_items is on.
+  Category.visualName uses label_default ("Default") for the system category.
+
+Implemented
+  The default category tab is named "Default" (was "All").
+  "Show number of items" now puts a count bubble inside every category tab (YKPills badges).
+
+Device
+  browse-slow-pan.png         a slow 300 pt / 800 ms pan moves Browse from Sources to Extensions
+  pills-with-badges.png       Default 12, up to date 9, binge 47, catch up 13, ech 24, hanga 66
+  pills-default-label.png     counts off again; the owner's setting is restored
+  A slow 300 pt / 900 ms pan moved the library from gallery to hanga. A left pan on the last tab
+  springs back, the same as Mihon's pager at the last page.
+
+Root cause found, 27 Oct 2026 13:05-13:16
+  The category tab row vanished after the library search and after other top-bar swaps: the header
+  sat under the bar, so the tabs could not be tapped or swiped.
+  Cause: YKViewController.installTopBar replaced the bar but never re-applied the bar height to
+  additionalSafeAreaInsets. viewDidLayoutSubviews only ran again by luck.
+  Fix: applyTopBarInset() is extracted and runs at the end of installTopBar after view.layoutIfNeeded().
+  Verified: search open, search close, then pills-after-search-final.png shows the tabs, and a slow
+  pan on the grid moves gallery -> hanga.
+
+Shared inset fix, other screens, 27 Oct 2026 14:10
+  Detail screen (Riverdale High - Study Hall): the bar, the cover block, the actions, the
+  Start reading button and the chapter list all sit below the bar after the bar swap.
+  detail-selection-bar.png, detail-after-selection.png
+  Library sheets checked against mihonapp/mihon v0.21.2 LibrarySettingsDialog.kt: the Filter rows
+  (Downloaded, Unread, Started, Bookmarked, Completed), the Sort options (all ten) and the Display
+  page (four modes, columns, five overlay toggles, two tab toggles) match. Empty states use Mihon's
+  three messages and keys.
+
+Chapter settings, mihon ChapterSettingsDialog.kt, 27 Oct 2026 14:21
+  The sheet had two tabs; Mihon has three. Added the Display tab: Source title / Chapter number,
+  applied live and stored per manga. YKChapterDisplay and its consumer were already in the code.
+  Filter page row order now follows Mihon: Downloaded, Unread, Bookmarked, Scanlator.
+  Chapter number mode with a missing number fell back to null ("Chapter ?"); Mihon falls back to
+  the source title. title(display:) now returns the name, then "Chapter".
+  Device: chapter-settings-three-tabs.png, chapter-display-tab.png, chapter-display-number.png,
+  chapter-filter-order.png, chapter-number-applied.png, chapter-number-fallback.png (row reads
+  "Chapter", the reader subtitle reads "Chapter").
+  Side effect: the fallback check opened chapter 4 of Riverdale High - Study Hall in the reader,
+  so the history store has a new entry for it.
+
+Detail header and reader filter audit, 27 Oct 2026 14:29
+  MangaInfoHeader.kt MangaActionRow has four buttons: in_library, next update days
+  (null -> not_applicable, 0 -> manga_interval_expected_update_soon), tracking, web_view.
+  The app has the same four, the same three interval cases and the same labels.
+  ReaderSettingsDialog.kt has three tabs (reading mode, general, custom filter). The app keeps one
+  scroll sheet with an Advanced section, which holds the same custom filter controls and keys:
+  custom brightness + slider, colour filter + four component sliders + blend mode, grayscale,
+  inverts. YKReaderEffects applies them; applyBrightnessAndFilters reacts to every change.
+  Open issue seen on the Downloads screen: "DEAD Tube - take. 92 - The downloaded files do not
+  match the page list." A download validation failure that needs a look.
+
+Download page-list failure, 27 Oct 2026 14:32
+  Cause: existingPage(prefix:) matched any name that starts with "NNN.", so a leftover 025.part
+  with a JPEG header counted as a finished page. The job then reported success, skipped the fetch,
+  and the staged image set lacked those pages (25-29). Every retry repeated it.
+  Fix: existingPage now requires an image extension, so a .part or .tmp never counts. The
+  "do not match the page list" error also names the missing and extra page numbers.
+  Device: Failed row -> Retry -> queue empty, Recently Downloaded 578 -> 579, DEAD Tube listed
+  with 47 chapters. download-retry-fixed.png, download-published-list.png.
+
+History and Updates audit, 27 Oct 2026 14:40
+  HistoryScreen.kt: search, clear-history ranges (last hour, today, today and yesterday, all), date
+  headers, cover -> detail, resume, delete, favourite, empty states with information_no_recent_manga
+  and no_results_found. The app has all of them, plus selection mode.
+  UpdatesScreen.kt: title label_recent_updates ("Updates"), filter, view upcoming, update library,
+  last-updated header, select all and invert, empty states error_no_match and information_no_recent.
+  The app has all of them. Fixed: the filtered empty state now uses error_no_match ("No match found").
+  Build, ui-lint clean, installed on the iPhone 11.
+
+Browse and extension audit, 27 Oct 2026 14:52
+  SourcesScreen.kt: source rows with icon, name, language, Latest shortcut and a pin control.
+  BrowseSourceToolbar.kt: display mode (comfortable grid, grid, list), open in web view, source settings.
+  The app has every one (YKSourceSearchViewController menu = web view, display modes, source settings).
+  ExtensionsScreen.kt: updates-pending header with Update all, extension stores, install/update/retry,
+  trust for an untrusted package, settings for a loaded one, follow redirects, language and version
+  facts, content warning pills, clear cookies and incognito. The app has all of these.
+  Two Mihon pills are absent on purpose: "Private" and "Orphaned" need the store each extension came
+  from and the current store index; the registry records neither. A schema change for a label is not
+  worth it without the owner's word.
+  Engine: compat-check-modules.sh PASS, 17170 classes, no forbidden runtime module.
+
+Reader bars audit, 27 Oct 2026 14:58
+  ReaderTopBar.kt: back, manga title, chapter subtitle, bookmark toggle, overflow with open in web
+  view, open in browser and share. ReaderBottomBar.kt: viewer, rotation, crop borders, settings.
+  The app has the same top row (back, title stack, bookmark, more) and the same four bottom controls.
+  Added "Open in web view" to the reader overflow, plus a fallback to the title page when the chapter
+  URL is not absolute. Limit found on the device: a DOWNLOADED chapter's stored record carries no
+  absolute source URL, so the two web items stay hidden there (the reader menu on a downloaded
+  chapter shows Chapters, Bookmark, Reader settings, Tap zone map, Share chapter, Delete download).
+  reader-more-menu-final.png. ReaderBehaviorCheck: 134 checks passed.
+
+Reader web target, 27 Oct 2026 15:02
+  A source can answer with a relative chapter or title path. The reader now reads the source site from
+  the registry and resolves both against it, so "Open in WebView" and "Open in browser" appear for a
+  network chapter, and Share chapter carries the resolved link.
+  Device: Umeko J - Gemma (Monster Hunter), history resume, page 33/94, menu shows Open in browser,
+  Open in WebView, Share chapter. reader-menu-web-items.png. A downloaded chapter still has no source
+  URL in its stored record.
+
+Statistics sections, 27 Oct 2026 15:07
+  StatsScreenContent.kt has four cards: overview (library count, read duration, completed entries),
+  entries (global update, started, local), chapters (total, read, downloaded), trackers.
+  The app had the reading time and the per-title list only. Added the Library and Chapters cards with
+  Mihon's labels and keys, and the no-reading-time case now shows a card instead of a whole-screen
+  empty state. Tracker card stays out: no tracking service is signed in.
+  Device: In library 220, Completed entries 152, Started 172, Local 0; Total 32769, Read 7273,
+  Downloaded 579 (matches the Downloads screen), reading time 138h 13m. stats-sections.png.
+  The load takes about 7 s on this 33k-chapter store.

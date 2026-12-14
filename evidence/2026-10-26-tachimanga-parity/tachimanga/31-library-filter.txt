@@ -1,0 +1,18 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 12 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Scrim"
+@e3 [other] "Filter
+Tab 1 of 3"
+@e4 [text] "Sort
+Tab 2 of 3"
+@e5 [text] "Display
+Tab 3 of 3"
+@e6 [other] "Sources"
+@e7 [other] "Unread"
+@e8 [scroll-area] [scrollable]
+@e9 [button] "Unread"
+@e10 [button] "Completed"
+@e11 [button] "Downloaded"
+@e12 [button] "Sources"

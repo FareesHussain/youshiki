@@ -1,0 +1,25 @@
+Duo simulator build attempt, 26 Oct 2026 12:35
+Device: iPhone Duo (iPhone19,4), simulated, UDID CF890C24-455C-45A6-BD74-97876DF56647
+
+Command:
+  xcodebuild -project Youshiki.xcodeproj -scheme Youshiki -configuration Debug
+    -destination 'platform=iOS Simulator,id=CF890C24-455C-45A6-BD74-97876DF56647'
+    -derivedDataPath build/dd-sim build
+
+Result: BUILD FAILED
+  Vendor/OpenJDK.xcframework:1:1: error: While building for iOS Simulator,
+  no library for this platform was found in
+  '/Users/farees/dev/indie/youshiki/Vendor/OpenJDK.xcframework'.
+
+Cause:
+  Vendor/OpenJDK.xcframework/Info.plist has one entry:
+    SupportedPlatform "ios", LibraryIdentifier "ios-arm64"
+  Vendor/OpenJDK.xcframework/ios-arm64/libdevice.a is a thin arm64 device
+  archive. No simulator slice exists.
+
+iPad:
+  project.yml sets TARGETED_DEVICE_FAMILY "1,2".
+  No iPad appears in `xcrun devicectl list devices`, so no iPad device check ran.
+  The regular-width layout (side rail, two panes, fold-clear chrome) was checked
+  on the iPhone 11 in landscape instead; that is a layout check, not a Duo pose
+  or iPad device check.

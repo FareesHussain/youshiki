@@ -1,0 +1,297 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "y": 0,
+          "x": 0,
+          "width": 414,
+          "height": 896
+        },
+        "label": "Tachimanga",
+        "index": 0,
+        "ref": "e1"
+      },
+      {
+        "depth": 1,
+        "enabled": true,
+        "type": "Other",
+        "hittable": true,
+        "rect": {
+          "y": 0,
+          "x": 0,
+          "width": 414,
+          "height": 896
+        },
+        "parentIndex": 0,
+        "label": "Reading Mode\nWebtoon",
+        "index": 1,
+        "ref": "e2"
+      },
+      {
+        "depth": 4,
+        "index": 2,
+        "hittable": true,
+        "type": "NavigationBar",
+        "parentIndex": 1,
+        "enabled": true,
+        "label": "Back",
+        "rect": {
+          "y": 48,
+          "x": 0,
+          "width": 414,
+          "height": 56
+        },
+        "ref": "e3"
+      },
+      {
+        "depth": 5,
+        "index": 3,
+        "hittable": true,
+        "type": "Button",
+        "parentIndex": 2,
+        "enabled": true,
+        "label": "Back",
+        "rect": {
+          "y": 52,
+          "x": 24,
+          "width": 36,
+          "height": 36
+        },
+        "ref": "e4"
+      },
+      {
+        "depth": 4,
+        "index": 4,
+        "hittable": true,
+        "type": "Other",
+        "parentIndex": 1,
+        "enabled": true,
+        "label": "Reader",
+        "rect": {
+          "y": 48,
+          "x": 0,
+          "width": 414,
+          "height": 56
+        },
+        "ref": "e5"
+      },
+      {
+        "depth": 2,
+        "index": 5,
+        "hittable": true,
+        "type": "ScrollView",
+        "parentIndex": 1,
+        "enabled": true,
+        "rect": {
+          "height": 896,
+          "y": 0,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e6"
+      },
+      {
+        "depth": 2,
+        "index": 6,
+        "hittable": true,
+        "type": "Button",
+        "parentIndex": 1,
+        "enabled": true,
+        "label": "Reading Mode\nWebtoon",
+        "rect": {
+          "height": 72,
+          "y": 104,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e7"
+      },
+      {
+        "depth": 2,
+        "index": 7,
+        "hittable": true,
+        "type": "Button",
+        "parentIndex": 1,
+        "enabled": true,
+        "label": "Page Layout\nSingle Page",
+        "rect": {
+          "height": 72,
+          "y": 176,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e8"
+      },
+      {
+        "depth": 2,
+        "index": 8,
+        "hittable": true,
+        "type": "Button",
+        "parentIndex": 1,
+        "enabled": true,
+        "label": "Tap zones\nDisabled",
+        "rect": {
+          "height": 72,
+          "y": 248,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e9"
+      },
+      {
+        "depth": 2,
+        "index": 9,
+        "hittable": true,
+        "type": "Button",
+        "parentIndex": 1,
+        "enabled": true,
+        "label": "Bottom Toolbar\nClassic",
+        "rect": {
+          "height": 72,
+          "y": 320,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e10"
+      },
+      {
+        "depth": 2,
+        "index": 10,
+        "hittable": true,
+        "type": "Button",
+        "parentIndex": 1,
+        "enabled": true,
+        "label": "Background color\nBlack",
+        "rect": {
+          "height": 72,
+          "y": 392,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e11"
+      },
+      {
+        "depth": 3,
+        "index": 11,
+        "hittable": true,
+        "type": "Switch",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Auto Webtoon Mode",
+        "rect": {
+          "height": 64,
+          "y": 464,
+          "width": 414,
+          "x": 0
+        },
+        "value": "0",
+        "ref": "e12"
+      },
+      {
+        "depth": 2,
+        "index": 12,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Side padding",
+        "rect": {
+          "height": 56,
+          "y": 528,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e13"
+      },
+      {
+        "depth": 2,
+        "index": 13,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Skip duplicate chapters\nShow only the highest-priority scanlator per chapter based on your settings.",
+        "rect": {
+          "height": 74,
+          "y": 584,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e14"
+      },
+      {
+        "depth": 3,
+        "index": 14,
+        "hittable": true,
+        "type": "Switch",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Image saved and shared with watermark",
+        "rect": {
+          "height": 64,
+          "y": 658,
+          "width": 414,
+          "x": 0
+        },
+        "value": "0",
+        "ref": "e15"
+      },
+      {
+        "depth": 2,
+        "index": 15,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Advanced\nGestures, display, and reader controls.",
+        "rect": {
+          "height": 72,
+          "y": 722,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e16"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 16,
+      "totalNodeCount": 16,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 282.0310592651367,
+        "presentationMs": 0.5660057067871094
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 110,
+        "p50Ms": 441,
+        "p95Ms": 516,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 110
+        }
+      }
+    },
+    "refsGeneration": 626367
+  }
+}

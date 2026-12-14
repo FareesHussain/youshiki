@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "enabled": true,
+        "label": "Tachimanga",
+        "hittable": false,
+        "type": "Application",
+        "depth": 0,
+        "index": 0,
+        "rect": {
+          "height": 896,
+          "width": 414,
+          "y": 0,
+          "x": 0
+        },
+        "ref": "e1"
+      },
+      {
+        "enabled": true,
+        "label": "(˘･_･˘)",
+        "hittable": true,
+        "type": "Other",
+        "depth": 1,
+        "parentIndex": 0,
+        "index": 1,
+        "rect": {
+          "height": 896,
+          "width": 414,
+          "y": 0,
+          "x": 0
+        },
+        "ref": "e2"
+      },
+      {
+        "enabled": true,
+        "label": "Back",
+        "hittable": true,
+        "type": "NavigationBar",
+        "depth": 4,
+        "parentIndex": 1,
+        "index": 2,
+        "rect": {
+          "height": 56,
+          "width": 414,
+          "y": 48,
+          "x": 0
+        },
+        "ref": "e3"
+      },
+      {
+        "enabled": true,
+        "label": "Back",
+        "hittable": true,
+        "type": "Button",
+        "depth": 5,
+        "parentIndex": 2,
+        "index": 3,
+        "rect": {
+          "height": 36,
+          "width": 36,
+          "y": 52,
+          "x": 24
+        },
+        "ref": "e4"
+      },
+      {
+        "enabled": true,
+        "label": "Reading Insights",
+        "hittable": true,
+        "type": "Other",
+        "depth": 4,
+        "parentIndex": 1,
+        "index": 4,
+        "rect": {
+          "height": 56,
+          "y": 48,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e5"
+      },
+      {
+        "enabled": true,
+        "label": "Nothing read recently.",
+        "hittable": true,
+        "type": "StaticText",
+        "depth": 2,
+        "parentIndex": 1,
+        "index": 5,
+        "rect": {
+          "height": 24,
+          "y": 498,
+          "width": 174.62261962890625,
+          "x": 119.6886978149414
+        },
+        "ref": "e6"
+      },
+      {
+        "enabled": true,
+        "label": "Refresh",
+        "hittable": true,
+        "type": "Button",
+        "depth": 2,
+        "parentIndex": 1,
+        "index": 6,
+        "rect": {
+          "height": 48,
+          "y": 522,
+          "width": 76.86927795410156,
+          "x": 168.5653533935547
+        },
+        "ref": "e7"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 7,
+      "totalNodeCount": 7,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 245.62597274780273,
+        "presentationMs": 0.35703182220458984
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 183,
+        "p50Ms": 426,
+        "p95Ms": 513,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 183
+        }
+      }
+    },
+    "refsGeneration": 626442
+  }
+}

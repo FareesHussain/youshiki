@@ -1,0 +1,199 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "height": 896,
+          "width": 414,
+          "y": 0,
+          "x": 0
+        },
+        "label": "Tachimanga",
+        "index": 0,
+        "ref": "e1"
+      },
+      {
+        "label": "Scrim",
+        "type": "Other",
+        "rect": {
+          "height": 896,
+          "width": 414,
+          "y": 0,
+          "x": 0
+        },
+        "depth": 1,
+        "parentIndex": 0,
+        "hittable": true,
+        "enabled": true,
+        "index": 1,
+        "ref": "e2"
+      },
+      {
+        "label": "Filter\nTab 1 of 2",
+        "type": "Other",
+        "rect": {
+          "height": 896,
+          "width": 414,
+          "y": 0,
+          "x": 0
+        },
+        "depth": 2,
+        "parentIndex": 1,
+        "hittable": true,
+        "enabled": true,
+        "index": 2,
+        "ref": "e3"
+      },
+      {
+        "label": "Sort\nTab 2 of 2",
+        "type": "StaticText",
+        "rect": {
+          "height": 48,
+          "width": 207,
+          "y": 392,
+          "x": 207
+        },
+        "depth": 4,
+        "parentIndex": 2,
+        "hittable": true,
+        "enabled": true,
+        "index": 3,
+        "ref": "e4"
+      },
+      {
+        "label": "Show menu",
+        "type": "Button",
+        "rect": {
+          "height": 48,
+          "width": 48,
+          "y": 392,
+          "x": 366
+        },
+        "depth": 4,
+        "parentIndex": 2,
+        "hittable": true,
+        "enabled": true,
+        "index": 4,
+        "ref": "e5"
+      },
+      {
+        "label": "Unread",
+        "type": "Other",
+        "rect": {
+          "height": 422,
+          "width": 414,
+          "y": 440,
+          "x": 0
+        },
+        "depth": 4,
+        "parentIndex": 2,
+        "hittable": true,
+        "enabled": true,
+        "index": 5,
+        "ref": "e6"
+      },
+      {
+        "type": "ScrollView",
+        "depth": 5,
+        "rect": {
+          "height": 422,
+          "width": 414,
+          "y": 440,
+          "x": 0
+        },
+        "parentIndex": 5,
+        "hittable": true,
+        "enabled": true,
+        "index": 6,
+        "ref": "e7"
+      },
+      {
+        "label": "Unread",
+        "type": "Button",
+        "rect": {
+          "height": 56,
+          "width": 414,
+          "y": 440,
+          "x": 0
+        },
+        "depth": 5,
+        "parentIndex": 5,
+        "hittable": true,
+        "enabled": true,
+        "index": 7,
+        "ref": "e8"
+      },
+      {
+        "label": "Bookmarked",
+        "type": "Button",
+        "rect": {
+          "height": 56,
+          "width": 414,
+          "y": 496,
+          "x": 0
+        },
+        "depth": 5,
+        "parentIndex": 5,
+        "hittable": true,
+        "enabled": true,
+        "index": 8,
+        "ref": "e9"
+      },
+      {
+        "label": "Downloaded",
+        "type": "Button",
+        "rect": {
+          "height": 56,
+          "width": 414,
+          "y": 552,
+          "x": 0
+        },
+        "depth": 5,
+        "parentIndex": 5,
+        "hittable": true,
+        "enabled": true,
+        "index": 9,
+        "ref": "e10"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 10,
+      "totalNodeCount": 10,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 256.80601596832275,
+        "presentationMs": 0.22399425506591797
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 296,
+        "p50Ms": 440,
+        "p95Ms": 704,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 296
+        }
+      }
+    },
+    "refsGeneration": 626551
+  }
+}

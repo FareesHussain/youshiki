@@ -1,0 +1,312 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/tachiyomi-all.nhentaicom-v1.6.2.apk",
+    "sha256": "1c27fdb0571e7b001ccb8a8c27746127e401656dbf897f9422d6be335139d98b",
+    "bytes": 68539,
+    "package": "eu.kanade.tachiyomi.extension.all.nhentaicom",
+    "versionName": "1.6.2",
+    "versionCode": 106002,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "1c27fdb0571e7b001ccb8a8c27746127e401656dbf897f9422d6be335139d98b"
+  },
+  "conversion": {
+    "dexClasses": 63,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=220 patchedSites=26 patchedClasses=21 ctorsAdded=26",
+    "jarSha256": "c443698cf32f4e8d3be996285831cc3d2a053729722ffc5cfaad6c2bdbc84287",
+    "jarBytes": 95106
+  },
+  "sources": [
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "all",
+      "id": 9165839893600661480,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "zh",
+      "id": 8504927104562262528,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "en",
+      "id": 5591830863732393712,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "ja",
+      "id": 8148939977393580424,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "other",
+      "id": 5817327335315373850,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "ar",
+      "id": 1773653553472615327,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "jv",
+      "id": 4984830439465026319,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "bg",
+      "id": 5355858532116403799,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "cs",
+      "id": 1144495813995437124,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "uk",
+      "id": 1872394332504252034,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "sk",
+      "id": 8189813976393792973,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "eo",
+      "id": 5464986831390726554,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "mn",
+      "id": 3640686393110022124,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "la",
+      "id": 6750311061190710079,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "ceb",
+      "id": 8306394815737846919,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "tl",
+      "id": 4352420071178605258,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "tr",
+      "id": 6423038744951581148,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "sr",
+      "id": 1001519209586733699,
+      "baseUrl": "https://nhentai.com"
+    },
+    {
+      "class": "i",
+      "name": "nHentai.com (unoriginal)",
+      "lang": "el",
+      "id": 6038464145206378323,
+      "baseUrl": "https://nhentai.com"
+    }
+  ],
+  "search": {
+    "query": "elf",
+    "count": 18,
+    "hasNextPage": true,
+    "first": [
+      "[Kawakami Masaki] Futanari no Elf Ch. 43 | /en/comic/kawakami-masaki-futanari-no-elf-ch-43",
+      "[Nendaiki] My Princess [English] | /en/comic/nendaiki-my-princess-english",
+      "[Umamusuko] Freiren and Fern Wedding🐴💍 (Sousou no Frieren) [English, Japanese] | /en/comic/umamusuko-freiren-and-fern-wedding-sousou-no-frieren-english-japanese",
+      "Hot Cakes CYOA porn comic | /en/comic/hot-cakes-cyoa-porn-comic",
+      "Tears of Lust The Legend of Zelda porn comic | /en/comic/tears-of-lust-the-legend-of-zelda-porn-comic",
+      "Good Morning, Honored Guest porn comic | /en/comic/good-morning-honored-guest-porn-comic",
+      "Dragon Age’s Leliana Based On A Conversation With A Certain Tevinter Magister porn comic | /en/comic/dragon-ages-leliana-based-on-a-conversation-with-a-certain-tevinter-magister-porn-comic",
+      "Spell [Moiarte3D] | /en/comic/spell-moiarte3d",
+      "Another World Hypnosis: Boy's Revenge Becoming An Evil Old Man's Sex Slave: Right Half | /en/comic/another-world-hypnosis-boys-revenge-becoming-an-evil-old-mans-sex-slave-right-half",
+      "No Villain Can Stand This Technique porn comic | /en/comic/no-villain-can-stand-this-technique-porn-comic"
+    ]
+  },
+  "details": {
+    "title": "[Kawakami Masaki] Futanari no Elf Ch. 43",
+    "url": "/en/comic/kawakami-masaki-futanari-no-elf-ch-43",
+    "author": "Kawakami Masaki",
+    "artist": "Kawakami Masaki",
+    "status": 2,
+    "genres": "Futanari, Elf, Small Penis, Dickgirl On Female",
+    "description": "Alternative Title: Futanari no Elf Ch. 43\n\nPages: 12\n\nCategory: Doujinshi\n\nLanguage: English\n\nParodies: Original"
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "Chapter",
+        "url": "kawakami-masaki-futanari-no-elf-ch-43",
+        "number": 1.0,
+        "dateUpload": 0
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Chapter",
+    "count": 12,
+    "first": [
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://cdn.nhentai.com/nhentai/storage/images/716680/1.webp"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://cdn.nhentai.com/nhentai/storage/images/716680/2.webp"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://cdn.nhentai.com/nhentai/storage/images/716680/3.webp"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://cdn.nhentai.com/nhentai/storage/images/716680/4.webp"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://cdn.nhentai.com/nhentai/storage/images/716680/5.webp"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://cdn.nhentai.com/nhentai/storage/images/716680/6.webp"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://cdn.nhentai.com/nhentai/storage/images/716680/7.webp"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://cdn.nhentai.com/nhentai/storage/images/716680/8.webp"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://cdn.nhentai.com/nhentai/storage/images/716680/9.webp"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://cdn.nhentai.com/nhentai/storage/images/716680/10.webp"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://cdn.nhentai.com/nhentai/storage/images/716680/11.webp"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://cdn.nhentai.com/nhentai/storage/images/716680/12.webp"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://cdn.nhentai.com/nhentai/storage/images/716680/1.webp",
+    "bytes": 190508,
+    "sha256": "55d4b2c8de5cf4137f45e257d4f0df32155610e3e23c6495e6b916d48148e1ca",
+    "path": "/tmp/compat-kav/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://nhentai.com/",
+      "Origin: https://nhentai.com",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 09:46:47 GMT",
+      "content-type: image/webp",
+      "content-length: 190508",
+      "server: cloudflare",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "accept-ranges: bytes",
+      "last-modified: Fri, 23 Oct 2026 09:16:09 GMT",
+      "x-rgw-object-type: Normal",
+      "etag: \"d38d9e62fcc2da7d4a62185ca383f426\"",
+      "cache-control: public, max-age=31536000, immutable",
+      "x-amz-request-id: tx00000eab0138ff0ec1a7d-006adb3877-1be4a-default",
+      "access-control-allow-origin: *",
+      "access-control-allow-methods: GET",
+      "access-control-expose-headers: Content-Type,ETag,Cache-Control",
+      "access-control-max-age: 3000",
+      "cf-cache-status: HIT",
+      "strict-transport-security: max-age=15552000; includeSubDomains; preload",
+      "speculation-rules: \"/cdn-cgi/speculation\"",
+      "vary: accept-encoding",
+      "server-timing: cfCacheStatus;desc=\"HIT\"",
+      "server-timing: cfEdge;dur=209,cfOrigin;dur=0",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=w7apqSe0SqOp4FzhKGui4Kc1myZ8UUbNpz9kiEEVjcGWXSSU6G3d4BsC4RE2iDPwo8W5o8JB4dsJDxdUajxneWM0rqMtOogidmIGubH%2BY9pN%2BlbDvDlD7LBJ2kNHsfZB772S50mKODcZ%2FyHA%2Fw%3D%3D\"}]}",
+      "cf-ray: a51903ef29597ef7-MAA",
+      "alt-svc: h3=\":443\"; ma=86400"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 3877
+}

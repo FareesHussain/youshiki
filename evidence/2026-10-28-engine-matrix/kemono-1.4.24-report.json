@@ -1,0 +1,321 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/all.kemono.apk",
+    "sha256": "1dc5026075273ec45b817d2d0bdca2657d1f687d71b5ec51fee05ce7b368783c",
+    "bytes": 74143,
+    "package": "eu.kanade.tachiyomi.extension.all.kemono",
+    "versionName": "1.4.24",
+    "versionCode": 24,
+    "minSdk": 21,
+    "targetSdk": 34,
+    "factory": ".Kemono",
+    "extensionLib": null,
+    "contentWarning": null,
+    "signatureSchemes": [
+      "v1",
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "1dc5026075273ec45b817d2d0bdca2657d1f687d71b5ec51fee05ce7b368783c"
+  },
+  "conversion": {
+    "dexClasses": 66,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=161 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "bddd8c6147d3f1a609630b12704495b8c93a96ecad91399078e0538715c78669",
+    "jarBytes": 116644
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.kemono.Kemono",
+      "name": "Kemono",
+      "lang": "all",
+      "id": 2011050813940802605,
+      "baseUrl": "https://kemono.cr"
+    }
+  ],
+  "search": {
+    "query": "elf",
+    "count": 50,
+    "hasNextPage": true,
+    "first": [
+      "SelfMindSources | /patreon/user/18849699",
+      "Luviagelita Edelfelt | /patreon/user/128665465",
+      "elfen | /fanbox/user/2922649",
+      "YelfTea | /patreon/user/4298377",
+      "elfheim | /patreon/user/17561467",
+      "krazyelf | /patreon/user/3821181",
+      "Elferan | /patreon/user/8740953",
+      "Lithium Elf | /patreon/user/161434896",
+      "elf.k | /fantia/user/16367",
+      "elfk | /fanbox/user/3272461"
+    ]
+  },
+  "details": {
+    "title": "SelfMindSources",
+    "url": "/patreon/user/18849699",
+    "author": "Patreon",
+    "artist": "",
+    "status": 0,
+    "genres": "",
+    "description": "You can change how many posts to load in the extension preferences."
+  },
+  "chapters": {
+    "count": 49,
+    "first": [
+      {
+        "name": "Commander Shepard's crew humiliation | Unwatermarked",
+        "url": "/patreon/user/18849699/post/138688110",
+        "number": -2.0,
+        "dateUpload": 1757945010000
+      },
+      {
+        "name": "Commander Shepard's crew humiliation",
+        "url": "/patreon/user/18849699/post/137971522",
+        "number": -2.0,
+        "dateUpload": 1757945003000
+      },
+      {
+        "name": "Lara Croft caught, stealth fail | Unwatermarked",
+        "url": "/patreon/user/18849699/post/131461876",
+        "number": -2.0,
+        "dateUpload": 1757429623000
+      },
+      {
+        "name": "Lara Croft caught, stealth fail",
+        "url": "/patreon/user/18849699/post/131461455",
+        "number": -2.0,
+        "dateUpload": 1757429619000
+      },
+      {
+        "name": "Some early ME WIP sneakpeeks",
+        "url": "/patreon/user/18849699/post/136549848",
+        "number": -2.0,
+        "dateUpload": 1756988552000
+      },
+      {
+        "name": "Captured and silenced Tracer | Unwatermarked",
+        "url": "/patreon/user/18849699/post/137785493",
+        "number": -2.0,
+        "dateUpload": 1756820287000
+      },
+      {
+        "name": "Captured and silenced Tracer",
+        "url": "/patreon/user/18849699/post/137785311",
+        "number": -2.0,
+        "dateUpload": 1756820282000
+      },
+      {
+        "name": "Big booty ride - Ada/Jill/Sheva versions | Unwatermarked",
+        "url": "/patreon/user/18849699/post/133904596",
+        "number": -2.0,
+        "dateUpload": 1756207878000
+      },
+      {
+        "name": "Big booty ride - Ada/Jill/Sheva versions",
+        "url": "/patreon/user/18849699/post/133903938",
+        "number": -2.0,
+        "dateUpload": 1756207870000
+      },
+      {
+        "name": "Claire Redfield - Big booty ride | Unwatermarked",
+        "url": "/patreon/user/18849699/post/133904472",
+        "number": -2.0,
+        "dateUpload": 1755944054000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Commander Shepard's crew humiliation | Unwatermarked",
+    "count": 36,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/83/17/8317148b6097261a60eed75fe7305be54732b009a943064ead742e7dd2830e7f.png?f=CShepard-Crew-humiliation-EDI-Female-HighR-NO-WM.png"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/d4/e9/d4e9aa37503b0f98e3fa8584d932ed83334ea1adc8fb9ed8ea41f6991fa13300.png?f=CShepard-Crew-humiliation-EDI-Female-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/f3/ae/f3aec2a3ba42e5ea8e09db8f3e4a29b8c3448913ce6d21f86194c1eafc2b1298.png?f=CShepard-Crew-humiliation-Miranda-Female-HighR-NO-WM.png"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/90/3d/903d4e59dab38a22015698c22f37c1d6b8931757e5d60348975841838e1b15c0.png?f=CShepard-Crew-humiliation-Miranda-Female-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/49/c8/49c8f1295c29e7565c8f2265118aa86b9e3dc8d6a0ca45c5986005eaeafc2a9d.png?f=CShepard-Crew-humiliation-Liara-Female-HighR-NO-WM.png"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/1e/17/1e179dd64135fcd39e44104a5045cd5cd9ccdbcec68e2c27ab29cf23b9711346.png?f=CShepard-Crew-humiliation-Liara-Female-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/84/9d/849da6768fcf3d7124964ae33def9a5fb2b45c8c7e324ad02cb8c0bf5f0f6b5c.png?f=CShepard-Crew-humiliation-Femshep-Female-HighR-NO-WM.png"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/f0/d6/f0d61d3be8d5e84016e6d32cc92d27c9d29c13e1b281d3aca324ca5581fdbec1.png?f=CShepard-Crew-humiliation-Femshep-Female-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/19/06/1906208c4fb460fd520becd1601fe5bdde27fe1285e3b0a2217dacd1be22b7f5.png?f=CShepard-Crew-humiliation-Tali-Female-HighR-NO-WM.png"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/35/8a/358a4f0b2ce0c5dbe9571bac369ba36a48585319b3d46f5bfaf0e2c16809cbaa.png?f=CShepard-Crew-humiliation-Tali-Female-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/a0/97/a097ba48d5356fe976beafe11fc9a5acab14b68991135cdbef5ec0dab0c2fe89.png?f=CShepard-Crew-humiliation-Samara-Female-HighR-NO-WM.png"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/41/f5/41f54e92cd69687b8e90b874654f388ffd07e2d756ee5ff7bd82c6f5a350630d.png?f=CShepard-Crew-humiliation-Samara-Female-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/cd/57/cd57726cb69928a257bcf5241eec2d79a39934e1864b014cffe6fdb485063458.png?f=CShepard-Crew-humiliation-Ashley-Female-HighR-NO-WM.png"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/10/1b/101b39f52d0b80a86280487f50d7c6ad0514c77a8b7dd931e85508ffb6390655.png?f=CShepard-Crew-humiliation-Ashley-Female-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/0c/ea/0cea9a540c210a750eafc2dd9fa91774c200013d3bdc6018039a3c51726d646d.png?f=CShepard-Crew-humiliation-Kasumi-Female-HighR-NO-WM.png"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/92/3f/923f0cea9417f6b8dd94b980d220ceaea98fbf86bc1b324d89abd15caecc9c3f.png?f=CShepard-Crew-humiliation-Kasumi-Female-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/59/6e/596e44e29886c35c854b8f23acbea89846135a9e1d5f1fea0b4ae994e5bbebe9.png?f=CShepard-Crew-humiliation-Jack-Female-HighR-NO-WM.png"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/d5/a1/d5a1bdf2bc7e10ff75dc70a51ac283819df6229d6ddc34557b4b1b86a0199ec9.png?f=CShepard-Crew-humiliation-Jack-Female-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 18,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/30/4e/304ecca9f0f0c020a3c6644b951ee3a468f249ee1d56b9bb54ec470ee023de4b.png?f=CShepard-Crew-humiliation-EDI-Futa-HighR-NO-WM.png"
+      },
+      {
+        "index": 19,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/34/2a/342a1f18a0a433a4d01cc889b022a23ef1047598fde0ff505ff29419c3884a90.png?f=CShepard-Crew-humiliation-EDI-Futa-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 20,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/42/74/4274a0e80c9372fc0500ae7a7311327bb3e5c6daaf41e0605de9aa73cf5dfda8.png?f=CShepard-Crew-humiliation-Miranda-Futa-HighR-NO-WM.png"
+      },
+      {
+        "index": 21,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/10/d6/10d657ec1ad92f06e04fc79e7b6663281a9c009906055180afbe4da63888668f.png?f=CShepard-Crew-humiliation-Miranda-Futa-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 22,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/80/18/80187aec1ffc85e76502ce634e26afc93fd1d431838fa814766b15ba1222cc24.png?f=CShepard-Crew-humiliation-Liara-Futa-HighR-NO-WM.png"
+      },
+      {
+        "index": 23,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/0a/fe/0afeffc42d894ef28dae4f11955b32ab24dd69dade91c4c3d7b3ac70246eb50a.png?f=CShepard-Crew-humiliation-Liara-Futa-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 24,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/75/c3/75c3550b8de7c02286c797b8d8cf46588782ca79fc1aad9679c0884d9ae28fc5.png?f=CShepard-Crew-humiliation-Femshep-Futa-HighR-NO-WM.png"
+      },
+      {
+        "index": 25,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/f4/3a/f43a02d3667510074370d881202ff39ceb4abbaad6c6d9fa4b292bacea07a4bb.png?f=CShepard-Crew-humiliation-Femshep-Futa-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 26,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/56/ce/56ce92e96a2cbc2f87e2726fece26fd2747dc880592a2c58c098e7595980ae7b.png?f=CShepard-Crew-humiliation-Tali-Futa-HighR-NO-WM.png"
+      },
+      {
+        "index": 27,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/f9/fd/f9fde73fb1634bb6578760630f9ae0a268c47d11b1e71d814f6cb4221d58f9f5.png?f=CShepard-Crew-humiliation-Tali-Futa-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 28,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/96/d3/96d3b7cdeec19c01779800d56e400e6195110c27fe7c3ce58ffd5ea95bfaf7ca.png?f=CShepard-Crew-humiliation-Samara-Futa-HighR-NO-WM.png"
+      },
+      {
+        "index": 29,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/08/cd/08cd27e6e93671e09b4a292593060a5f534432beec301907eb514c7bd3ca1d7e.png?f=CShepard-Crew-humiliation-Samara-Futa-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 30,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/7b/a1/7ba1c64a6d381919e76e32bc76164b3d8edc003c0e4ba74f1c7f7de564f4cc28.png?f=CShepard-Crew-humiliation-Ashley-Futa-HighR-NO-WM.png"
+      },
+      {
+        "index": 31,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/23/41/2341973711060e100ac36bafa21311ab77b825ba8c49cfa90a5e4f6f41f0de13.png?f=CShepard-Crew-humiliation-Ashley-Futa-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 32,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/84/49/8449af547f11efabaed07b1da6cccfa953c24b0197ed3cf82ec8530237838df5.png?f=CShepard-Crew-humiliation-Kasumi-Futa-HighR-NO-WM.png"
+      },
+      {
+        "index": 33,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/b8/7b/b87b3b4c4f6408d12409bc368dbb0adfea64fe09c1ce65ab762398466b7ff6df.png?f=CShepard-Crew-humiliation-Kasumi-Futa-Text-HighR-NO-WM.png"
+      },
+      {
+        "index": 34,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/08/e8/08e804c4a86a34fd6d4219c0f13def5db12544bc4cffac648dda3e82717b9ca1.png?f=CShepard-Crew-humiliation-Jack-Futa-HighR-NO-WM.png"
+      },
+      {
+        "index": 35,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/f5/54/f554fe3e06b6fbc5821b8c842945a3633032fa90952c35a0991f4fe1d07bd07e.png?f=CShepard-Crew-humiliation-Jack-Futa-Text-HighR-NO-WM.png"
+      }
+    ]
+  },
+  "error": "java.io.IOException: Connect timed out",
+  "durationMs": 56734
+}

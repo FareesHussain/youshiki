@@ -1,0 +1,26 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 22 visible nodes
+@e1 [application] "Youshiki"
+@e2 [other] "More"
+@e3 [button] "Settings"
+@e4 [scroll-area] "Youshiki. Version 1.0 (1) · Mihon v0.21.2 parity" [scrollable]
+  [content below scroll-area hidden]
+@e5 [other] [same label as parent]
+@e6 [cell] "Downloaded only, Filters all entries in your library"
+@e7 [button] "Off"
+@e8 [button] "Incognito mode, Pauses reading history and tracker sync"
+@e9 [other] "Download queue"
+@e10 [button] "Download queue"
+@e11 [button] "Categories"
+@e12 [button] "Statistics"
+@e13 [button] "Data and storage"
+@e14 [cell] "Settings"
+@e15 [button] "Settings"
+@e16 [button] "Support Us"
+@e17 [other] "Library"
+@e18 [button] "Library"
+@e19 [button] "Updates"
+@e20 [button] "History"
+@e21 [button] "Browse"
+@e22 [button] "More" [selected]

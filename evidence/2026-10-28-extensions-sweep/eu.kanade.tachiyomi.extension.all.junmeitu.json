@@ -1,0 +1,43 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.junmeitu/106000/install-13086161662921226123/extension.apk",
+    "sha256": "3c5ae74faad6cbfd3dca9f5bfa7d3373e097c7754663970877bcc33422f2fdbe",
+    "bytes": 36555,
+    "package": "eu.kanade.tachiyomi.extension.all.junmeitu",
+    "versionName": "1.6.0",
+    "versionCode": 106000,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "3c5ae74faad6cbfd3dca9f5bfa7d3373e097c7754663970877bcc33422f2fdbe"
+  },
+  "conversion": {
+    "dexClasses": 25,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=87 patchedSites=8 patchedClasses=3 ctorsAdded=8",
+    "jarSha256": "0e0a2acf2b650be303b83407cf782660d54307859c19a99d132e13dd585c4f48",
+    "jarBytes": 39616
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "Junmeitu",
+      "lang": "all",
+      "id": 4721197766605490540,
+      "baseUrl": "https://meijuntu.com"
+    }
+  ],
+  "error": "java.lang.IllegalStateException: search returned no manga: a",
+  "durationMs": 1981
+}

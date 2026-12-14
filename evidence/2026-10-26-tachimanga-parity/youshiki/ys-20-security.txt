@@ -1,0 +1,19 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 16 nodes
+@e1 [application] "Youshiki"
+@e2 [button] "Back"
+@e3 [text] "Security and privacy"
+@e4 [scroll-area] "APP LOCK" [scrollable]
+@e5 [other] "APP LOCK"
+@e6 [other] "App lock, Ask for a passcode on open"
+@e7 [button] "Off"
+@e8 [button] "Lock type, Set in iOS Settings"
+@e9 [button] "Secure screen, Hide the app in the switcher"
+@e10 [button] "Hide notification content, No titles on the lock screen"
+@e11 [cell] "iOS asks for iPhone passcode or the iPhone passcode. The app never sees either."
+@e12 [other] "PRIVACY"
+@e13 [other] "Telemetry, Nothing leaves the device"
+@e14 [button] "Off"
+@e15 [cell] "No analytics, no account and no AI. Reads and library data stay on this iPhone."
+@e16 [cell] "iOS cannot block screenshots. Secure screen covers the app in the switcher and while the screen is recorded. No app on iOS can stop a screenshot."

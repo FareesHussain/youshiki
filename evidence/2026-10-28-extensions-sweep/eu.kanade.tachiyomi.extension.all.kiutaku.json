@@ -1,0 +1,167 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.kiutaku/106000/install-8882538647074892246/extension.apk",
+    "sha256": "f426bde7886e22495d544a1d2458320a8945e74047f3b12877a220f98e2193d9",
+    "bytes": 37879,
+    "package": "eu.kanade.tachiyomi.extension.all.kiutaku",
+    "versionName": "1.6.0",
+    "versionCode": 106000,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "f426bde7886e22495d544a1d2458320a8945e74047f3b12877a220f98e2193d9"
+  },
+  "conversion": {
+    "dexClasses": 17,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=57 patchedSites=2 patchedClasses=1 ctorsAdded=2",
+    "jarSha256": "5b92b86566348886c9e6952ab61a2272ede411e316b3b5aee070f60db19e38f6",
+    "jarBytes": 38351
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "Kiutaku",
+      "lang": "all",
+      "id": 3040035304874076216,
+      "baseUrl": "https://kiutaku.com"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 20,
+    "hasNextPage": true,
+    "first": [
+      "Hana Bunny - Daring Mommy - Mitaku | /7383",
+      "Neroko Kaigan - Nico Robin Baroque Works - Mitaku | /7384",
+      "Sayo Momo - Götz von Berlichingen (Azur Lane) - Mitaku | /7382",
+      "ShiroKitsune - Scathach - Mitaku | /7381",
+      "Umeko J - Little Mermaid Shell Princess (NIKKE) - Mitaku | /7380",
+      "Mime 弥美 - Rizu-kyun - Mitaku | /7379",
+      "Tiny Asa - Chisa Peach Parfait (Wuthering Waves) - Mitaku | /7378",
+      "Kalinka Fox - Sakura Haruno - Mitaku | /7377",
+      "Neppu ネップ - Cinderella Crystal Wave (NIKKE) - Mitaku | /7376",
+      "CyberlyCrush - Ty lee - Mitaku | /7375"
+    ]
+  },
+  "details": {
+    "title": "Hana Bunny - Daring Mommy - Mitaku",
+    "url": "/7383",
+    "author": "",
+    "artist": "",
+    "status": 2,
+    "genres": "Hana Bunny",
+    "description": ""
+  },
+  "chapters": {
+    "count": 2,
+    "first": [
+      {
+        "name": "Page 2",
+        "url": "/7383?page=2",
+        "number": 2.0,
+        "dateUpload": 0
+      },
+      {
+        "name": "Page 1",
+        "url": "/7383",
+        "number": 1.0,
+        "dateUpload": 0
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Page 2",
+    "count": 9,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/Hana-Bunny-Daring-Mommy-21.jpg"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/Hana-Bunny-Daring-Mommy-22.jpg"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/Hana-Bunny-Daring-Mommy-23.jpg"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/Hana-Bunny-Daring-Mommy-24.jpg"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/Hana-Bunny-Daring-Mommy-25.jpg"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/Hana-Bunny-Daring-Mommy-26.jpg"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/Hana-Bunny-Daring-Mommy-27.jpg"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/Hana-Bunny-Daring-Mommy-28.jpg"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/Hana-Bunny-Daring-Mommy-29.jpg"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://mitaku.net/wp-content/uploads/2026/10/Hana-Bunny-Daring-Mommy-21.jpg",
+    "bytes": 159559,
+    "sha256": "99d29d49bf3f4ac685f77532c38c0ab6868304b38ba2f7d3f6676c463a5e685e",
+    "path": "/tmp/extwork/eu.kanade.tachiyomi.extension.all.kiutaku/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Origin: https://kiutaku.com",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 07:01:57 GMT",
+      "content-type: image/jpeg",
+      "content-length: 159559",
+      "server: cloudflare",
+      "last-modified: Thu, 22 Oct 2026 23:27:01 GMT",
+      "accept-ranges: bytes",
+      "cf-apo-via: origin,nohtml",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cache-control: max-age=86400",
+      "cf-cache-status: HIT",
+      "server-timing: cfCacheStatus;desc=\"HIT\"",
+      "server-timing: cfEdge;dur=122,cfOrigin;dur=0",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5URDIMkKPuHFbmglHSZKbRqF1mlgM2LWdBL%2F%2FCs3EUwz184DEJSPDZwty270%2F6ZU2%2BtOs%2BNecnHgnOnN61bc2efOKH%2BbhjT5lJjFpGGU2zERAppPwE7K%2FviVbbp5CjCqfIb%2B8AI%2B1n17\"}]}",
+      "cf-ray: a5181278d83a25c6-NRT",
+      "alt-svc: h3=\":443\"; ma=86400"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 4716
+}

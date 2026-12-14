@@ -1,0 +1,439 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.ososedki/106000/install-18136230719182499660/extension.apk",
+    "sha256": "340d262c1785373b2fa438cbbec476da2a65ded7d3af713a540761ce801dc5a2",
+    "bytes": 81767,
+    "package": "eu.kanade.tachiyomi.extension.all.ososedki",
+    "versionName": "1.6.0",
+    "versionCode": 106000,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "340d262c1785373b2fa438cbbec476da2a65ded7d3af713a540761ce801dc5a2"
+  },
+  "conversion": {
+    "dexClasses": 20,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=68 patchedSites=3 patchedClasses=3 ctorsAdded=3",
+    "jarSha256": "bfe03486ca38193f87a98f9ebd1f2f2eb226fdfda2b2b0a33ed02810d0e84701",
+    "jarBytes": 83505
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "OSOSEDKI",
+      "lang": "all",
+      "id": 703138310497011533,
+      "baseUrl": "https://ososedki.com"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 24,
+    "hasNextPage": true,
+    "first": [
+      "Alina Becker - Seiko Ayase - Dandadan | -10000001_10008263",
+      "algelmar | -203975240_295121081",
+      "Tanya Bayer (@tbcos) | -10000001_10004754",
+      "Alina Becker | Makima | -208100798_281776023",
+      "Alina Becker - Fern - Sousou No Frieren | Frieren Beyond Journeys End | -10000001_10008136",
+      "[OnlyFans] Christin Black / christin.black / christin__black | -174324859_295855154",
+      "Tiny Asa - Mary - Goddess Of Victory Nikke | -10000001_10009433",
+      "lerabuns | -10000001_10000847",
+      "Caticornplay - Yuki Suou - Tokidoki Bosotto Russia-go De Dereru Tonari No Alya-san | -10000001_10009423",
+      "Hannapunzel | -10000001_10005576"
+    ]
+  },
+  "details": {
+    "title": "Alina Becker - Seiko Ayase - Dandadan",
+    "url": "-10000001_10008263",
+    "author": "Alina Becker",
+    "artist": "Seiko Ayase",
+    "status": 2,
+    "genres": "Alina Becker, Seiko Ayase, Dandadan",
+    "description": ""
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "Gallery",
+        "url": "-10000001_10008263",
+        "number": 0.0,
+        "dateUpload": 1732826526000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Gallery",
+    "count": 64,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/1.webp"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/2.webp"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/3.webp"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/4.webp"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/5.webp"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/6.webp"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/7.webp"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/8.webp"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/9.webp"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/10.webp"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/11.webp"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/12.webp"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/13.webp"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/14.webp"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/15.webp"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/16.webp"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/17.webp"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/18.webp"
+      },
+      {
+        "index": 18,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/19.webp"
+      },
+      {
+        "index": 19,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/20.webp"
+      },
+      {
+        "index": 20,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/21.webp"
+      },
+      {
+        "index": 21,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/22.webp"
+      },
+      {
+        "index": 22,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/23.webp"
+      },
+      {
+        "index": 23,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/24.webp"
+      },
+      {
+        "index": 24,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/25.webp"
+      },
+      {
+        "index": 25,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/26.webp"
+      },
+      {
+        "index": 26,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/27.webp"
+      },
+      {
+        "index": 27,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/28.webp"
+      },
+      {
+        "index": 28,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/29.webp"
+      },
+      {
+        "index": 29,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/30.webp"
+      },
+      {
+        "index": 30,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/31.webp"
+      },
+      {
+        "index": 31,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/32.webp"
+      },
+      {
+        "index": 32,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/33.webp"
+      },
+      {
+        "index": 33,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/34.webp"
+      },
+      {
+        "index": 34,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/35.webp"
+      },
+      {
+        "index": 35,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/36.webp"
+      },
+      {
+        "index": 36,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/37.webp"
+      },
+      {
+        "index": 37,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/38.webp"
+      },
+      {
+        "index": 38,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/39.webp"
+      },
+      {
+        "index": 39,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/40.webp"
+      },
+      {
+        "index": 40,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/41.webp"
+      },
+      {
+        "index": 41,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/42.webp"
+      },
+      {
+        "index": 42,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/43.webp"
+      },
+      {
+        "index": 43,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/44.webp"
+      },
+      {
+        "index": 44,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/45.webp"
+      },
+      {
+        "index": 45,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/46.webp"
+      },
+      {
+        "index": 46,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/47.webp"
+      },
+      {
+        "index": 47,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/48.webp"
+      },
+      {
+        "index": 48,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/49.webp"
+      },
+      {
+        "index": 49,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/50.webp"
+      },
+      {
+        "index": 50,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/51.webp"
+      },
+      {
+        "index": 51,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/52.webp"
+      },
+      {
+        "index": 52,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/53.webp"
+      },
+      {
+        "index": 53,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/54.webp"
+      },
+      {
+        "index": 54,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/55.webp"
+      },
+      {
+        "index": 55,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/56.webp"
+      },
+      {
+        "index": 56,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/57.webp"
+      },
+      {
+        "index": 57,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/58.webp"
+      },
+      {
+        "index": 58,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/59.webp"
+      },
+      {
+        "index": 59,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/60.webp"
+      },
+      {
+        "index": 60,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/61.webp"
+      },
+      {
+        "index": 61,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/62.webp"
+      },
+      {
+        "index": 62,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/63.webp"
+      },
+      {
+        "index": 63,
+        "url": "",
+        "imageUrl": "https://ososedki.com/images/a/1280/-10000001/10008263/64.webp"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://ososedki.com/images/a/1280/-10000001/10008263/1.webp",
+    "bytes": 70274,
+    "sha256": "a3bbf8af18a5445ccdd28608edb5fc2228b0c73a8792079655ce2252514648c3",
+    "path": "/tmp/extwork/eu.kanade.tachiyomi.extension.all.ososedki/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://ososedki.com/",
+      "Origin: https://ososedki.com",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 07:00:52 GMT",
+      "content-type: image/webp",
+      "content-length: 70274",
+      "server: cloudflare",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "last-modified: Thu, 28 Nov 2024 20:41:39 GMT",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=PrDFgy9xphi3xUWAxst4kw79S4KLwTyZH%2FgIIYzqw0NBo0MRlkyiw9AVGXra3mMNUSLg%2BSg%2BJhbaDCvQxSYuaRld7WopkFjKm0HcO1sJYtQkqF%2FARRDfxd0SKfdH2bwx1RIfNOWJfp6ctkM%3D\"}]}",
+      "etag: \"6748d583-11282\"",
+      "expires: Thu, 29 Oct 2026 06:09:28 GMT",
+      "cache-control: public, max-age=2592000, immutable",
+      "accept-ranges: bytes",
+      "age: 2508684",
+      "cf-cache-status: HIT",
+      "server-timing: cfCacheStatus;desc=\"HIT\"",
+      "server-timing: cfEdge;dur=18,cfOrigin;dur=0",
+      "cf-ray: a51810e30996c08d-MAA",
+      "alt-svc: h3=\":443\"; ma=86400"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 2955
+}

@@ -1,0 +1,17 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 10 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Require unlock
+Off"
+@e3 [navigation-bar] "Back"
+@e4 [button] "Back"
+@e5 [other] "Security"
+@e6 [scroll-area] [scrollable]
+@e7 [button] "Require unlock
+Off"
+@e8 [switch] "Incognito mode
+Pauses reading history"
+@e9 [button] "Secure screen
+Off"
+@e10 [text] "Secure screen hides app contents when switching apps"

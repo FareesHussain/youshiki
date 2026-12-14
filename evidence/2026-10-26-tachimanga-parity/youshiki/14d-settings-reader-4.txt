@@ -1,0 +1,26 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 21 visible nodes
+@e1 [application] "Youshiki"
+@e2 [button] "Back"
+@e3 [text] "Reader"
+@e4 [scroll-area] "READER" [scrollable]
+  [content above scroll-area hidden]
+  [content below scroll-area hidden]
+@e5 [other] "READER"
+@e6 [other] "READING"
+@e7 [other] "Skip read chapters"
+@e8 [button] "Skip read chapters"
+@e9 [button] "Skip filtered chapters"
+@e10 [button] "Skip duplicate chapters"
+@e11 [button] "Always show chapter transition"
+@e12 [other] "PAGER VIEWER"
+@e13 [other] "Navigation layout, Tap zones"
+@e14 [button] "Default"
+@e15 [button] "Invert tapping"
+@e16 [button] "Image scale type"
+@e17 [button] "Zoom start position"
+@e18 [button] "Crop borders"
+@e19 [button] "Landscape zoom, Fill the screen in landscape"
+@e20 [button] "Pan before page turn"
+@e21 [button] "Dual page split, Split a wide image into two pages"

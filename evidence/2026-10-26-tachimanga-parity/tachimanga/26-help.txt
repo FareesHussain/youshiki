@@ -1,0 +1,18 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 14 nodes
+This snapshot shows a system web sign-in sheet presented over the app (hosted out of the app process), not app content. Its controls are real and interactive; complete or dismiss the sheet to return to app content.
+@e1 [application] "Safari"
+@e2 [other] "Toolbar"
+@e3 [other] "Close"
+@e4 [button] "Close"
+@e5 [button] "Address"
+@e6 [button] "Format Options"
+@e7 [toolbar] "Toolbar"
+@e8 [button] "Back" [disabled]
+@e9 [other] "Share"
+@e10 [button] "Share"
+@e11 [other] "Stop"
+@e12 [button] "Stop"
+@e13 [other] "Open in Safari"
+@e14 [button] "Open in Safari"

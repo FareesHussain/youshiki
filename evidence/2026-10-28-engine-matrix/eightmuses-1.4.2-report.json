@@ -1,0 +1,74 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/en.eightmuses.apk",
+    "sha256": "0c0cd57b830710d143746fd89ffe9351c7f951ab7806dd138456fd4466c580c3",
+    "bytes": 65209,
+    "package": "eu.kanade.tachiyomi.extension.en.eightmuses",
+    "versionName": "1.4.2",
+    "versionCode": 2,
+    "minSdk": 21,
+    "targetSdk": 34,
+    "factory": ".EightMuses",
+    "extensionLib": null,
+    "contentWarning": null,
+    "signatureSchemes": [
+      "v1",
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "0c0cd57b830710d143746fd89ffe9351c7f951ab7806dd138456fd4466c580c3"
+  },
+  "conversion": {
+    "dexClasses": 31,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=167 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "056f36ddd92153b56a39626e68ba606bb05aa9e701266dcce8a989c799060dc4",
+    "jarBytes": 72806
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.en.eightmuses.EightMuses",
+      "name": "8Muses",
+      "lang": "en",
+      "id": 1802675169972965535,
+      "baseUrl": "https://comics.8muses.com"
+    }
+  ],
+  "search": {
+    "query": "elf",
+    "count": 72,
+    "hasNextPage": true,
+    "first": [
+      "Elf Slave | /porn/album/Affect3D-Comics/Jared999D/Elf-Slave",
+      "Milf Mercy - Melfy | /porn/album/ShadBase-Comics/Milf-Mercy-Melfy",
+      "Elf with Horse | /porn/album/Renderotica-Comics/Gerasya/Elf-with-Horse",
+      "Mandy I Shrunk Myself | /porn/album/Giantess-Fan-Comics/Mandy-I-Shrunk-Myself",
+      "Prove Thy Self | /porn/album/Y3DF-Your3DFantasy_com-Comics/Prove-Thy-Self",
+      "Troll VS Elf - Riding Contest | /porn/album/Fred-Perry-Comics/Troll-VS-Elf-Riding-Contest",
+      "Elf with the Wolfman | /porn/album/Renderotica-Comics/Gerasya/Elf-with-the-Wolfman",
+      "Selfless Love | /porn/album/Jay-Naylor-Furry-Comics/Adult-Comix/Selfless-Love",
+      "Futa Selfie | /porn/album/Renderotica-Comics/Shassai/Futa-Selfie",
+      "Tatianas Selfsuck Debut | /porn/album/Affect3D-Comics/TheDude3DX/Tatianas-Selfsuck-Debut"
+    ]
+  },
+  "details": {
+    "title": "",
+    "url": "/porn/album/Affect3D-Comics/Jared999D/Elf-Slave",
+    "author": "Affect3D Comics",
+    "artist": "",
+    "status": 0,
+    "genres": "",
+    "description": ""
+  },
+  "chapters": {
+    "count": 0,
+    "first": []
+  },
+  "error": "java.lang.IllegalStateException: source returned no chapters",
+  "durationMs": 42008
+}

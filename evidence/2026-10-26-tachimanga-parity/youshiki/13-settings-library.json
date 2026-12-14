@@ -1,0 +1,333 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "label": "Youshiki",
+        "rect": {
+          "width": 414,
+          "y": 0,
+          "x": 0,
+          "height": 896
+        },
+        "type": "Application",
+        "hittable": false,
+        "index": 0,
+        "depth": 0,
+        "enabled": true,
+        "ref": "e1"
+      },
+      {
+        "identifier": "topbar.back",
+        "label": "Back",
+        "rect": {
+          "width": 44,
+          "y": 48,
+          "x": 20,
+          "height": 44
+        },
+        "type": "Button",
+        "hittable": true,
+        "index": 1,
+        "depth": 4,
+        "parentIndex": 0,
+        "enabled": true,
+        "ref": "e2"
+      },
+      {
+        "label": "Library",
+        "rect": {
+          "width": 62.5,
+          "y": 48,
+          "x": 176,
+          "height": 44
+        },
+        "type": "StaticText",
+        "hittable": true,
+        "index": 2,
+        "depth": 4,
+        "parentIndex": 0,
+        "enabled": true,
+        "ref": "e3"
+      },
+      {
+        "label": "CATEGORIES",
+        "rect": {
+          "width": 414,
+          "y": 0,
+          "x": 0,
+          "height": 896
+        },
+        "type": "ScrollView",
+        "hittable": true,
+        "index": 3,
+        "depth": 3,
+        "parentIndex": 0,
+        "hiddenContentBelow": true,
+        "enabled": true,
+        "ref": "e4"
+      },
+      {
+        "label": "CATEGORIES",
+        "rect": {
+          "width": 374,
+          "y": 104,
+          "x": 20,
+          "height": 792
+        },
+        "type": "Other",
+        "hittable": true,
+        "index": 4,
+        "depth": 4,
+        "parentIndex": 3,
+        "enabled": true,
+        "ref": "e5"
+      },
+      {
+        "label": "Edit categories",
+        "rect": {
+          "width": 374,
+          "y": 126.5,
+          "x": 20,
+          "height": 235
+        },
+        "type": "Other",
+        "hittable": true,
+        "index": 5,
+        "depth": 6,
+        "parentIndex": 4,
+        "enabled": true,
+        "ref": "e6"
+      },
+      {
+        "identifier": "settings.library.editCategories",
+        "label": "Edit categories",
+        "rect": {
+          "width": 374,
+          "y": 126.5,
+          "x": 20,
+          "height": 72
+        },
+        "type": "Button",
+        "hittable": true,
+        "index": 6,
+        "depth": 7,
+        "parentIndex": 5,
+        "enabled": true,
+        "value": "0 categories",
+        "ref": "e7"
+      },
+      {
+        "identifier": "settings.library.defaultCategory",
+        "label": "Default category, The category for a new library entry",
+        "rect": {
+          "width": 374,
+          "y": 206.5,
+          "x": 20,
+          "height": 73.5
+        },
+        "type": "Button",
+        "hittable": true,
+        "index": 7,
+        "depth": 7,
+        "parentIndex": 5,
+        "enabled": true,
+        "value": "Default category",
+        "ref": "e8"
+      },
+      {
+        "identifier": "settings.library.categorizedDisplay",
+        "label": "Categorized display settings, Show each category with its own sort and filters",
+        "rect": {
+          "width": 374,
+          "y": 288,
+          "x": 20,
+          "height": 73.5
+        },
+        "type": "Button",
+        "hittable": true,
+        "index": 8,
+        "depth": 7,
+        "parentIndex": 5,
+        "enabled": true,
+        "value": "Off",
+        "ref": "e9"
+      },
+      {
+        "label": "GLOBAL UPDATE",
+        "rect": {
+          "width": 374,
+          "y": 385.5,
+          "x": 20,
+          "height": 510.5
+        },
+        "type": "Other",
+        "hittable": true,
+        "index": 9,
+        "depth": 5,
+        "parentIndex": 4,
+        "enabled": true,
+        "ref": "e10"
+      },
+      {
+        "label": "Update interval, Automatic library update",
+        "rect": {
+          "width": 374,
+          "y": 408,
+          "x": 20,
+          "height": 488
+        },
+        "type": "Other",
+        "hittable": true,
+        "index": 10,
+        "depth": 6,
+        "parentIndex": 9,
+        "enabled": true,
+        "ref": "e11"
+      },
+      {
+        "identifier": "settings.library.interval",
+        "rect": {
+          "width": 374,
+          "y": 408,
+          "x": 20,
+          "height": 72
+        },
+        "type": "Button",
+        "hittable": true,
+        "index": 11,
+        "depth": 7,
+        "parentIndex": 10,
+        "enabled": true,
+        "value": "Never",
+        "ref": "e12",
+        "inheritsLabel": true
+      },
+      {
+        "identifier": "settings.library.updateCategories",
+        "label": "Categories, Choose which categories the global update visits",
+        "rect": {
+          "width": 374,
+          "y": 488,
+          "x": 20,
+          "height": 87.5
+        },
+        "type": "Button",
+        "hittable": true,
+        "index": 12,
+        "depth": 7,
+        "parentIndex": 10,
+        "enabled": true,
+        "value": "All categories",
+        "ref": "e13"
+      },
+      {
+        "identifier": "settings.library.updateMetadata",
+        "label": "Refresh metadata, Update details and covers during a library update",
+        "rect": {
+          "width": 374,
+          "y": 583.5,
+          "x": 20,
+          "height": 73.5
+        },
+        "type": "Button",
+        "hittable": true,
+        "index": 13,
+        "depth": 7,
+        "parentIndex": 10,
+        "enabled": true,
+        "value": "Off",
+        "ref": "e14"
+      },
+      {
+        "identifier": "settings.library.smartUpdate",
+        "label": "Smart update, Only update entries that match",
+        "rect": {
+          "width": 374,
+          "y": 665,
+          "x": 20,
+          "height": 85
+        },
+        "type": "Button",
+        "hittable": true,
+        "index": 14,
+        "depth": 7,
+        "parentIndex": 10,
+        "enabled": true,
+        "value": "Only completely read, Only non-completed, Only started, Only in release period",
+        "ref": "e15"
+      },
+      {
+        "identifier": "settings.library.updateBadge",
+        "label": "Show updates count badge, A badge on the Updates destination",
+        "rect": {
+          "width": 374,
+          "y": 758,
+          "x": 20,
+          "height": 72
+        },
+        "type": "Button",
+        "hittable": true,
+        "index": 15,
+        "depth": 7,
+        "parentIndex": 10,
+        "enabled": true,
+        "value": "On",
+        "ref": "e16"
+      },
+      {
+        "identifier": "settings.library.updateNow",
+        "label": "Update library now, Start one manual update",
+        "rect": {
+          "width": 374,
+          "y": 838,
+          "x": 20,
+          "height": 58
+        },
+        "type": "Button",
+        "hittable": true,
+        "index": 16,
+        "depth": 7,
+        "parentIndex": 10,
+        "enabled": true,
+        "ref": "e17"
+      }
+    ],
+    "truncated": false,
+    "appName": "app.farees.youshiki",
+    "appBundleId": "app.farees.youshiki",
+    "visibility": {
+      "partial": true,
+      "visibleNodeCount": 17,
+      "totalNodeCount": 17,
+      "reasons": [
+        "scroll-hidden-below"
+      ]
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 250.108003616333,
+        "presentationMs": 0.46896934509277344
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 5,
+        "p50Ms": 407,
+        "p95Ms": 6688,
+        "maxMs": 6688,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 5
+        }
+      }
+    },
+    "refsGeneration": 841250
+  }
+}

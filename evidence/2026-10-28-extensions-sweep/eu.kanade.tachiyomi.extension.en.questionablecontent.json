@@ -1,0 +1,43 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.en.questionablecontent/106000/install-5465652223483689986/extension.apk",
+    "sha256": "21b7b7a8f1c4e11a0f3b929a9665d283abd39c80da287ee41136a08bb6865f4b",
+    "bytes": 51275,
+    "package": "eu.kanade.tachiyomi.extension.en.questionablecontent",
+    "versionName": "1.6.0",
+    "versionCode": 106000,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "0",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "21b7b7a8f1c4e11a0f3b929a9665d283abd39c80da287ee41136a08bb6865f4b"
+  },
+  "conversion": {
+    "dexClasses": 16,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=64 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "fb5b6d51f81fba47ceb23dca9d3a44c87a0edd73c61a19a66daa48e204e8fb3b",
+    "jarBytes": 51805
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "Questionable Content",
+      "lang": "en",
+      "id": 5564060716297760161,
+      "baseUrl": "https://www.questionablecontent.net"
+    }
+  ],
+  "error": "java.lang.IllegalStateException: search returned no manga: a",
+  "durationMs": 449
+}

@@ -1,0 +1,16 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 13 nodes
+@e1 [application] "Youshiki"
+@e2 [button] "Back"
+@e3 [text] "Browse"
+@e4 [scroll-area] "SOURCES" [scrollable]
+@e5 [other] "SOURCES"
+@e6 [cell] "Hide in library items, Hide entries that are already in the library"
+@e7 [button] "Off"
+@e8 [button] "Extension stores, Add and refresh extension index URLs"
+@e9 [other] "EXTENSIONS"
+@e10 [other] "Allowed content warnings, Extensions with another warning do not load"
+@e11 [button] "Safe, Mixed, NSFW"
+@e12 [button] "Apply content warnings to installed extensions, Filter already installed sources too"
+@e13 [cell] "Changing a warning or turning off the filter asks for device authentication first."

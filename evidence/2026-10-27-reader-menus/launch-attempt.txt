@@ -1,0 +1,10 @@
+Launch measurement attempts, 27 Oct 2026, iPhone 11 UDID 00008030-001524113E51402E
+1. xcrun xctrace record --template 'App Launch' --device … --time-limit 25s --launch -- app.farees.youshiki
+   Reached the time limit, then produced no .trace bundle. The second run (12 s limit) and the process
+   were killed after 300 s; the tool never returned. Instruments is not usable on this host session.
+2. xcrun devicectl device process launch --console --terminate-existing (three runs, timestamped)
+   The console attach hung for more than 240 s on every run; no "YK library-ready" line arrived.
+Existing in-app measurement (unchanged path): first frame 0.46-0.60 s, library content 2.16-2.31 s
+(evidence/2026-10-26-engine-repair/launch-timings.txt). The launch code did not change on 27 Oct.
+Decision: no speculative launch cut. The library renders entries before the source list; the
+reconnect migration already runs in its own task after the first frame.

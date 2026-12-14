@@ -1,0 +1,1295 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "y": 0,
+          "width": 414,
+          "x": 0,
+          "height": 896
+        },
+        "label": "Safari",
+        "index": 0,
+        "ref": "e1"
+      },
+      {
+        "enabled": true,
+        "label": "Toolbar",
+        "hittable": true,
+        "type": "Other",
+        "depth": 1,
+        "parentIndex": 0,
+        "index": 1,
+        "rect": {
+          "y": 0,
+          "width": 414,
+          "x": 0,
+          "height": 896
+        },
+        "ref": "e2"
+      },
+      {
+        "enabled": true,
+        "label": "Close",
+        "hittable": true,
+        "identifier": "TopBrowserBar",
+        "type": "Other",
+        "depth": 4,
+        "parentIndex": 1,
+        "index": 2,
+        "rect": {
+          "y": 48,
+          "width": 414,
+          "x": 0,
+          "height": 54
+        },
+        "ref": "e3"
+      },
+      {
+        "enabled": true,
+        "label": "Close",
+        "hittable": true,
+        "identifier": "Close",
+        "type": "Button",
+        "depth": 5,
+        "parentIndex": 2,
+        "index": 3,
+        "rect": {
+          "y": 48,
+          "width": 44,
+          "x": 16,
+          "height": 44
+        },
+        "ref": "e4"
+      },
+      {
+        "value": "‎tachimanga.app",
+        "enabled": true,
+        "label": "Address",
+        "hittable": true,
+        "identifier": "URL",
+        "type": "Button",
+        "depth": 5,
+        "parentIndex": 2,
+        "index": 4,
+        "rect": {
+          "y": 48,
+          "width": 362,
+          "x": 26,
+          "height": 44
+        },
+        "ref": "e5"
+      },
+      {
+        "enabled": true,
+        "label": "Format Options",
+        "hittable": true,
+        "identifier": "PageFormatMenuButton",
+        "type": "Button",
+        "depth": 6,
+        "parentIndex": 4,
+        "index": 5,
+        "rect": {
+          "y": 48,
+          "width": 44,
+          "x": 354,
+          "height": 44
+        },
+        "ref": "e6"
+      },
+      {
+        "enabled": true,
+        "label": "Frequently Asked Questions | Tachimanga",
+        "hittable": true,
+        "type": "WebView",
+        "depth": 6,
+        "parentIndex": 1,
+        "index": 6,
+        "rect": {
+          "y": 0,
+          "width": 414,
+          "x": 0,
+          "height": 896
+        },
+        "ref": "e7"
+      },
+      {
+        "parentIndex": 6,
+        "index": 7,
+        "enabled": true,
+        "hittable": true,
+        "type": "Other",
+        "depth": 8,
+        "rect": {
+          "y": 102,
+          "width": 414,
+          "x": 0,
+          "height": 794
+        },
+        "ref": "e8",
+        "inheritsLabel": true
+      },
+      {
+        "parentIndex": 7,
+        "index": 8,
+        "enabled": true,
+        "hittable": true,
+        "type": "Other",
+        "depth": 10,
+        "focused": true,
+        "rect": {
+          "y": 102,
+          "width": 414,
+          "x": 0,
+          "height": 58
+        },
+        "label": "banner",
+        "ref": "e9"
+      },
+      {
+        "parentIndex": 8,
+        "index": 9,
+        "enabled": true,
+        "hittable": true,
+        "type": "Link",
+        "depth": 11,
+        "focused": true,
+        "rect": {
+          "y": 113,
+          "width": 35,
+          "x": 64,
+          "height": 36
+        },
+        "label": "Tachimanga",
+        "ref": "e10"
+      },
+      {
+        "parentIndex": 9,
+        "index": 10,
+        "enabled": true,
+        "hittable": true,
+        "type": "Image",
+        "depth": 12,
+        "focused": true,
+        "rect": {
+          "y": 113,
+          "width": 35,
+          "x": 64,
+          "height": 36
+        },
+        "label": "Tachimanga",
+        "ref": "e11"
+      },
+      {
+        "parentIndex": 8,
+        "index": 11,
+        "enabled": true,
+        "hittable": true,
+        "type": "TextField",
+        "depth": 12,
+        "rect": {
+          "width": 42,
+          "y": 113,
+          "height": 35,
+          "x": 364
+        },
+        "focused": true,
+        "label": "Search",
+        "ref": "e12"
+      },
+      {
+        "parentIndex": 7,
+        "index": 12,
+        "enabled": true,
+        "hittable": true,
+        "type": "Other",
+        "depth": 10,
+        "rect": {
+          "width": 263,
+          "y": 102,
+          "height": 718,
+          "x": 0
+        },
+        "focused": true,
+        "label": "complementary",
+        "ref": "e13"
+      },
+      {
+        "parentIndex": 12,
+        "index": 13,
+        "enabled": true,
+        "hittable": true,
+        "type": "Other",
+        "depth": 11,
+        "rect": {
+          "width": 414,
+          "y": 159,
+          "height": 212,
+          "x": 0
+        },
+        "focused": true,
+        "label": "navigation",
+        "ref": "e14"
+      },
+      {
+        "parentIndex": 13,
+        "index": 14,
+        "enabled": true,
+        "hittable": true,
+        "type": "Link",
+        "depth": 13,
+        "rect": {
+          "width": 47,
+          "y": 176,
+          "height": 21,
+          "x": 0
+        },
+        "focused": true,
+        "label": "Home",
+        "ref": "e15"
+      },
+      {
+        "parentIndex": 13,
+        "index": 15,
+        "enabled": true,
+        "hittable": true,
+        "type": "Link",
+        "depth": 13,
+        "rect": {
+          "width": 121,
+          "y": 214,
+          "height": 21,
+          "x": 0
+        },
+        "focused": true,
+        "label": "Getting Started",
+        "ref": "e16"
+      },
+      {
+        "parentIndex": 13,
+        "index": 16,
+        "enabled": true,
+        "hittable": true,
+        "type": "Link",
+        "depth": 13,
+        "rect": {
+          "width": 33,
+          "y": 252,
+          "height": 21,
+          "x": 0
+        },
+        "focused": true,
+        "label": "FAQ",
+        "ref": "e17"
+      },
+      {
+        "parentIndex": 13,
+        "index": 17,
+        "enabled": true,
+        "hittable": true,
+        "type": "Button",
+        "depth": 12,
+        "rect": {
+          "width": 65,
+          "y": 289,
+          "height": 23,
+          "x": 0
+        },
+        "focused": true,
+        "label": "Guides",
+        "ref": "e18"
+      },
+      {
+        "parentIndex": 13,
+        "index": 18,
+        "enabled": true,
+        "hittable": true,
+        "type": "Button",
+        "depth": 12,
+        "rect": {
+          "width": 53,
+          "y": 327,
+          "height": 23,
+          "x": 0
+        },
+        "focused": true,
+        "label": "Links",
+        "ref": "e19"
+      },
+      {
+        "focused": true,
+        "depth": 13,
+        "label": "Home",
+        "hittable": true,
+        "parentIndex": 12,
+        "enabled": true,
+        "type": "Link",
+        "index": 19,
+        "rect": {
+          "width": 48,
+          "y": 396,
+          "height": 21,
+          "x": 0
+        },
+        "ref": "e20"
+      },
+      {
+        "focused": true,
+        "depth": 13,
+        "label": "FAQ",
+        "hittable": true,
+        "parentIndex": 12,
+        "enabled": true,
+        "type": "Link",
+        "index": 20,
+        "rect": {
+          "width": 34,
+          "y": 447,
+          "height": 21,
+          "x": 0
+        },
+        "ref": "e21"
+      },
+      {
+        "focused": true,
+        "depth": 15,
+        "label": "Getting Started",
+        "hittable": true,
+        "parentIndex": 12,
+        "enabled": true,
+        "type": "Link",
+        "index": 21,
+        "rect": {
+          "width": 102,
+          "y": 480,
+          "height": 19,
+          "x": 0
+        },
+        "ref": "e22"
+      },
+      {
+        "focused": true,
+        "depth": 15,
+        "label": "Extensions",
+        "hittable": true,
+        "parentIndex": 12,
+        "enabled": true,
+        "type": "Link",
+        "index": 22,
+        "rect": {
+          "width": 72,
+          "y": 507,
+          "height": 19,
+          "x": 0
+        },
+        "ref": "e23"
+      },
+      {
+        "focused": true,
+        "depth": 15,
+        "label": "Reader",
+        "hittable": true,
+        "parentIndex": 12,
+        "enabled": true,
+        "type": "Link",
+        "index": 23,
+        "rect": {
+          "width": 47,
+          "y": 534,
+          "height": 19,
+          "x": 0
+        },
+        "ref": "e24"
+      },
+      {
+        "focused": true,
+        "depth": 15,
+        "label": "Downloads",
+        "hittable": true,
+        "parentIndex": 12,
+        "enabled": true,
+        "type": "Link",
+        "index": 24,
+        "rect": {
+          "width": 73,
+          "y": 561,
+          "height": 19,
+          "x": 0
+        },
+        "ref": "e25"
+      },
+      {
+        "rect": {
+          "height": 19,
+          "y": 588,
+          "width": 59,
+          "x": 0
+        },
+        "depth": 15,
+        "label": "Premium",
+        "hittable": true,
+        "parentIndex": 12,
+        "enabled": true,
+        "type": "Link",
+        "index": 25,
+        "focused": true,
+        "ref": "e26"
+      },
+      {
+        "depth": 13,
+        "index": 26,
+        "hittable": true,
+        "type": "Link",
+        "enabled": true,
+        "parentIndex": 12,
+        "label": "Changelogs",
+        "rect": {
+          "height": 21,
+          "y": 633,
+          "width": 96,
+          "x": 0
+        },
+        "focused": true,
+        "ref": "e27"
+      },
+      {
+        "depth": 12,
+        "index": 27,
+        "hittable": true,
+        "type": "StaticText",
+        "enabled": true,
+        "parentIndex": 12,
+        "label": "Guides",
+        "rect": {
+          "height": 40,
+          "y": 675,
+          "width": 414,
+          "x": 0
+        },
+        "focused": true,
+        "ref": "e28"
+      },
+      {
+        "depth": 10,
+        "index": 28,
+        "hittable": true,
+        "type": "Other",
+        "enabled": true,
+        "parentIndex": 7,
+        "label": "main",
+        "rect": {
+          "height": 794,
+          "y": 102,
+          "width": 414,
+          "x": 0
+        },
+        "focused": true,
+        "ref": "e29"
+      },
+      {
+        "depth": 11,
+        "index": 29,
+        "hittable": true,
+        "type": "Other",
+        "enabled": true,
+        "parentIndex": 28,
+        "label": "Language Translate Widget",
+        "rect": {
+          "height": 33,
+          "y": 183,
+          "width": 366,
+          "x": 24
+        },
+        "focused": true,
+        "ref": "e30"
+      },
+      {
+        "depth": 12,
+        "index": 30,
+        "hittable": true,
+        "type": "StaticText",
+        "enabled": true,
+        "parentIndex": 29,
+        "label": "Powered by",
+        "rect": {
+          "height": 14,
+          "y": 193,
+          "width": 68,
+          "x": 176
+        },
+        "focused": true,
+        "value": "Powered by",
+        "ref": "e31"
+      },
+      {
+        "depth": 12,
+        "index": 31,
+        "hittable": true,
+        "type": "Link",
+        "enabled": true,
+        "parentIndex": 29,
+        "label": "Google Translate Translate",
+        "rect": {
+          "height": 16,
+          "y": 192,
+          "width": 93,
+          "x": 243
+        },
+        "focused": true,
+        "ref": "e32"
+      },
+      {
+        "depth": 11,
+        "index": 32,
+        "hittable": true,
+        "type": "Other",
+        "enabled": true,
+        "parentIndex": 28,
+        "label": "# Frequently Asked Questions",
+        "rect": {
+          "height": 148,
+          "y": 166,
+          "width": 389,
+          "x": 1
+        },
+        "focused": true,
+        "value": "1",
+        "ref": "e33"
+      },
+      {
+        "depth": 12,
+        "index": 33,
+        "hittable": true,
+        "type": "Link",
+        "enabled": true,
+        "parentIndex": 32,
+        "label": "#",
+        "rect": {
+          "height": 33,
+          "y": 242,
+          "width": 17,
+          "x": 1
+        },
+        "focused": true,
+        "value": "1",
+        "ref": "e34"
+      },
+      {
+        "depth": 12,
+        "index": 34,
+        "hittable": true,
+        "type": "StaticText",
+        "enabled": true,
+        "parentIndex": 32,
+        "label": "Frequently Asked Questions",
+        "rect": {
+          "height": 75,
+          "y": 239,
+          "width": 241,
+          "x": 24
+        },
+        "focused": true,
+        "value": "Frequently Asked Questions",
+        "ref": "e35"
+      },
+      {
+        "depth": 11,
+        "index": 35,
+        "hittable": true,
+        "type": "Other",
+        "enabled": true,
+        "parentIndex": 28,
+        "label": "# Getting Started",
+        "rect": {
+          "height": 112,
+          "y": 264,
+          "width": 386,
+          "x": 4
+        },
+        "focused": true,
+        "value": "2",
+        "ref": "e36"
+      },
+      {
+        "depth": 12,
+        "index": 36,
+        "hittable": true,
+        "type": "Link",
+        "enabled": true,
+        "parentIndex": 35,
+        "label": "#",
+        "rect": {
+          "height": 29,
+          "y": 340,
+          "width": 15,
+          "x": 4
+        },
+        "focused": true,
+        "value": "2",
+        "ref": "e37"
+      },
+      {
+        "depth": 12,
+        "index": 37,
+        "hittable": true,
+        "type": "StaticText",
+        "enabled": true,
+        "parentIndex": 35,
+        "label": "Getting Started",
+        "rect": {
+          "height": 34,
+          "y": 336,
+          "width": 185,
+          "x": 24
+        },
+        "focused": true,
+        "value": "Getting Started",
+        "ref": "e38"
+      },
+      {
+        "depth": 11,
+        "index": 38,
+        "hittable": true,
+        "type": "Other",
+        "enabled": true,
+        "parentIndex": 28,
+        "label": "See the",
+        "rect": {
+          "height": 28,
+          "y": 391,
+          "width": 366,
+          "x": 24
+        },
+        "focused": true,
+        "ref": "e39"
+      },
+      {
+        "label": "Getting Started",
+        "rect": {
+          "height": 21,
+          "y": 394,
+          "width": 115,
+          "x": 83
+        },
+        "parentIndex": 38,
+        "index": 39,
+        "enabled": true,
+        "depth": 12,
+        "focused": true,
+        "type": "Link",
+        "hittable": true,
+        "ref": "e40"
+      },
+      {
+        "label": "for instructions.",
+        "rect": {
+          "height": 21,
+          "y": 394,
+          "width": 119,
+          "x": 197
+        },
+        "parentIndex": 38,
+        "value": "for instructions.",
+        "index": 40,
+        "enabled": true,
+        "depth": 12,
+        "focused": true,
+        "type": "StaticText",
+        "hittable": true,
+        "ref": "e41"
+      },
+      {
+        "label": "# Extensions",
+        "rect": {
+          "height": 113,
+          "y": 384,
+          "width": 386,
+          "x": 4
+        },
+        "parentIndex": 28,
+        "value": "2",
+        "index": 41,
+        "enabled": true,
+        "depth": 11,
+        "focused": true,
+        "type": "Other",
+        "hittable": true,
+        "ref": "e42"
+      },
+      {
+        "label": "#",
+        "rect": {
+          "height": 29,
+          "y": 461,
+          "width": 15,
+          "x": 4
+        },
+        "parentIndex": 41,
+        "value": "2",
+        "index": 42,
+        "enabled": true,
+        "depth": 12,
+        "focused": true,
+        "type": "Link",
+        "hittable": true,
+        "ref": "e43"
+      },
+      {
+        "label": "Extensions",
+        "rect": {
+          "height": 34,
+          "y": 457,
+          "width": 132,
+          "x": 24
+        },
+        "parentIndex": 41,
+        "value": "Extensions",
+        "index": 43,
+        "enabled": true,
+        "depth": 12,
+        "focused": true,
+        "type": "StaticText",
+        "hittable": true,
+        "ref": "e44"
+      },
+      {
+        "label": "All FAQs related to extensions can be found",
+        "rect": {
+          "height": 28,
+          "y": 512,
+          "width": 366,
+          "x": 24
+        },
+        "parentIndex": 28,
+        "index": 44,
+        "enabled": true,
+        "depth": 11,
+        "focused": true,
+        "type": "Other",
+        "hittable": true,
+        "ref": "e45"
+      },
+      {
+        "label": "here",
+        "rect": {
+          "height": 21,
+          "y": 515,
+          "width": 34,
+          "x": 342
+        },
+        "parentIndex": 44,
+        "index": 45,
+        "enabled": true,
+        "depth": 12,
+        "focused": true,
+        "type": "Link",
+        "hittable": true,
+        "ref": "e46"
+      },
+      {
+        "label": ".",
+        "rect": {
+          "height": 21,
+          "y": 515,
+          "width": 6,
+          "x": 375
+        },
+        "parentIndex": 44,
+        "value": ".",
+        "index": 46,
+        "enabled": true,
+        "depth": 12,
+        "focused": true,
+        "type": "StaticText",
+        "hittable": true,
+        "ref": "e47"
+      },
+      {
+        "label": "# Reader",
+        "rect": {
+          "height": 113,
+          "y": 505,
+          "width": 386,
+          "x": 4
+        },
+        "parentIndex": 28,
+        "value": "2",
+        "index": 47,
+        "enabled": true,
+        "depth": 11,
+        "focused": true,
+        "type": "Other",
+        "hittable": true,
+        "ref": "e48"
+      },
+      {
+        "label": "#",
+        "rect": {
+          "height": 29,
+          "y": 581,
+          "width": 15,
+          "x": 4
+        },
+        "parentIndex": 47,
+        "value": "2",
+        "index": 48,
+        "enabled": true,
+        "depth": 12,
+        "focused": true,
+        "type": "Link",
+        "hittable": true,
+        "ref": "e49"
+      },
+      {
+        "label": "Reader",
+        "rect": {
+          "y": 578,
+          "width": 86,
+          "height": 34,
+          "x": 24
+        },
+        "parentIndex": 47,
+        "value": "Reader",
+        "enabled": true,
+        "index": 49,
+        "depth": 12,
+        "focused": true,
+        "type": "StaticText",
+        "hittable": true,
+        "ref": "e50"
+      },
+      {
+        "label": "All FAQs related to reader can be found",
+        "rect": {
+          "y": 632,
+          "width": 366,
+          "height": 28,
+          "x": 24
+        },
+        "parentIndex": 28,
+        "enabled": true,
+        "index": 50,
+        "depth": 11,
+        "focused": true,
+        "type": "Other",
+        "hittable": true,
+        "ref": "e51"
+      },
+      {
+        "label": "here",
+        "rect": {
+          "y": 635,
+          "width": 35,
+          "height": 21,
+          "x": 311
+        },
+        "parentIndex": 50,
+        "enabled": true,
+        "index": 51,
+        "depth": 12,
+        "focused": true,
+        "type": "Link",
+        "hittable": true,
+        "ref": "e52"
+      },
+      {
+        "label": ".",
+        "rect": {
+          "y": 635,
+          "width": 5,
+          "height": 21,
+          "x": 345
+        },
+        "parentIndex": 50,
+        "value": ".",
+        "enabled": true,
+        "index": 52,
+        "depth": 12,
+        "focused": true,
+        "type": "StaticText",
+        "hittable": true,
+        "ref": "e53"
+      },
+      {
+        "index": 53,
+        "label": "# Downloads",
+        "value": "2",
+        "enabled": true,
+        "rect": {
+          "y": 626,
+          "width": 386,
+          "height": 112,
+          "x": 4
+        },
+        "focused": true,
+        "hittable": true,
+        "parentIndex": 28,
+        "type": "Other",
+        "depth": 11,
+        "ref": "e54"
+      },
+      {
+        "index": 54,
+        "label": "#",
+        "value": "2",
+        "enabled": true,
+        "rect": {
+          "y": 702,
+          "width": 15,
+          "height": 29,
+          "x": 4
+        },
+        "focused": true,
+        "hittable": true,
+        "parentIndex": 53,
+        "type": "Link",
+        "depth": 12,
+        "ref": "e55"
+      },
+      {
+        "index": 55,
+        "label": "Downloads",
+        "value": "Downloads",
+        "enabled": true,
+        "rect": {
+          "y": 698,
+          "width": 135,
+          "height": 34,
+          "x": 24
+        },
+        "focused": true,
+        "hittable": true,
+        "parentIndex": 53,
+        "type": "StaticText",
+        "depth": 12,
+        "ref": "e56"
+      },
+      {
+        "index": 56,
+        "label": "All FAQs related to downloads can be found",
+        "rect": {
+          "y": 753,
+          "width": 366,
+          "height": 28,
+          "x": 24
+        },
+        "enabled": true,
+        "hittable": true,
+        "focused": true,
+        "parentIndex": 28,
+        "type": "Other",
+        "depth": 11,
+        "ref": "e57"
+      },
+      {
+        "index": 57,
+        "label": "here",
+        "rect": {
+          "y": 756,
+          "width": 34,
+          "height": 21,
+          "x": 343
+        },
+        "enabled": true,
+        "hittable": true,
+        "focused": true,
+        "parentIndex": 56,
+        "type": "Link",
+        "depth": 12,
+        "ref": "e58"
+      },
+      {
+        "index": 58,
+        "label": ".",
+        "value": ".",
+        "enabled": true,
+        "rect": {
+          "y": 756,
+          "width": 5,
+          "height": 21,
+          "x": 376
+        },
+        "focused": true,
+        "hittable": true,
+        "parentIndex": 56,
+        "type": "StaticText",
+        "depth": 12,
+        "ref": "e59"
+      },
+      {
+        "index": 59,
+        "label": "# Premium",
+        "value": "2",
+        "enabled": true,
+        "rect": {
+          "y": 747,
+          "width": 386,
+          "height": 112,
+          "x": 4
+        },
+        "focused": true,
+        "hittable": true,
+        "parentIndex": 28,
+        "type": "Other",
+        "depth": 11,
+        "ref": "e60"
+      },
+      {
+        "index": 60,
+        "label": "#",
+        "value": "2",
+        "enabled": true,
+        "rect": {
+          "y": 823,
+          "width": 15,
+          "height": 29,
+          "x": 4
+        },
+        "focused": true,
+        "hittable": false,
+        "parentIndex": 59,
+        "type": "Link",
+        "depth": 12,
+        "interactionBlocked": "covered",
+        "presentationHints": [
+          "covered"
+        ],
+        "ref": "e61"
+      },
+      {
+        "index": 61,
+        "label": "Premium",
+        "value": "Premium",
+        "enabled": true,
+        "rect": {
+          "y": 819,
+          "width": 107,
+          "height": 34,
+          "x": 24
+        },
+        "focused": true,
+        "hittable": false,
+        "parentIndex": 59,
+        "type": "StaticText",
+        "depth": 12,
+        "interactionBlocked": "covered",
+        "presentationHints": [
+          "covered"
+        ],
+        "ref": "e62"
+      },
+      {
+        "index": 62,
+        "label": "For plans, subscription management, restoring purchases, and Family Sharing troubleshooting, see the",
+        "rect": {
+          "y": 874,
+          "width": 366,
+          "height": 22,
+          "x": 24
+        },
+        "enabled": true,
+        "hittable": false,
+        "focused": true,
+        "parentIndex": 28,
+        "type": "StaticText",
+        "depth": 11,
+        "ref": "e63"
+      },
+      {
+        "index": 63,
+        "rect": {
+          "y": 760,
+          "width": 414,
+          "height": 136,
+          "x": 0
+        },
+        "enabled": true,
+        "hittable": false,
+        "identifier": "AdditionalDimmingOverlay",
+        "parentIndex": 1,
+        "type": "Image",
+        "depth": 6,
+        "interactionBlocked": "covered",
+        "presentationHints": [
+          "covered"
+        ],
+        "ref": "e64"
+      },
+      {
+        "index": 64,
+        "label": "Toolbar",
+        "rect": {
+          "y": 820,
+          "width": 400,
+          "height": 48,
+          "x": 7
+        },
+        "enabled": true,
+        "hittable": true,
+        "identifier": "BottomBrowserToolbar",
+        "parentIndex": 1,
+        "type": "Toolbar",
+        "depth": 4,
+        "ref": "e65"
+      },
+      {
+        "parentIndex": 64,
+        "type": "Button",
+        "label": "Back",
+        "identifier": "BackButton",
+        "rect": {
+          "y": 825,
+          "width": 38,
+          "height": 38,
+          "x": 32
+        },
+        "enabled": false,
+        "index": 65,
+        "hittable": false,
+        "depth": 7,
+        "ref": "e66"
+      },
+      {
+        "parentIndex": 64,
+        "type": "Other",
+        "label": "Share",
+        "rect": {
+          "y": 820,
+          "width": 159.5,
+          "height": 48,
+          "x": 227.5
+        },
+        "enabled": true,
+        "hittable": true,
+        "index": 66,
+        "depth": 5,
+        "ref": "e67"
+      },
+      {
+        "parentIndex": 66,
+        "type": "Button",
+        "label": "Share",
+        "identifier": "ShareButton",
+        "rect": {
+          "y": 825,
+          "width": 40.5,
+          "height": 38,
+          "x": 232.5
+        },
+        "enabled": true,
+        "index": 67,
+        "hittable": true,
+        "depth": 8,
+        "ref": "e68"
+      },
+      {
+        "parentIndex": 66,
+        "type": "Other",
+        "label": "Reload",
+        "rect": {
+          "y": 820,
+          "width": 49,
+          "height": 48,
+          "x": 282
+        },
+        "enabled": true,
+        "hittable": true,
+        "index": 68,
+        "depth": 6,
+        "ref": "e69"
+      },
+      {
+        "parentIndex": 68,
+        "type": "Button",
+        "label": "Reload",
+        "identifier": "ReloadButton",
+        "rect": {
+          "height": 38,
+          "y": 825,
+          "width": 39,
+          "x": 287
+        },
+        "enabled": true,
+        "index": 69,
+        "hittable": true,
+        "depth": 8,
+        "ref": "e70"
+      },
+      {
+        "parentIndex": 66,
+        "type": "Other",
+        "label": "Open in Safari",
+        "rect": {
+          "x": 335,
+          "height": 48,
+          "width": 52,
+          "y": 820
+        },
+        "enabled": true,
+        "index": 70,
+        "hittable": true,
+        "depth": 6,
+        "ref": "e71"
+      },
+      {
+        "parentIndex": 70,
+        "type": "Button",
+        "label": "Open in Safari",
+        "identifier": "OpenInSafariButton",
+        "rect": {
+          "x": 340,
+          "height": 38,
+          "width": 42,
+          "y": 825
+        },
+        "enabled": true,
+        "index": 71,
+        "hittable": true,
+        "depth": 8,
+        "ref": "e72"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 72,
+      "totalNodeCount": 72,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 876.554012298584,
+        "presentationMs": 0.8100271224975586
+      }
+    },
+    "warnings": [
+      "This snapshot shows a system web sign-in sheet presented over the app (hosted out of the app process), not app content. Its controls are real and interactive; complete or dismiss the sheet to return to app content."
+    ],
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 207,
+        "p50Ms": 423,
+        "p95Ms": 519,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 207
+        }
+      }
+    },
+    "refsGeneration": 626465
+  }
+}

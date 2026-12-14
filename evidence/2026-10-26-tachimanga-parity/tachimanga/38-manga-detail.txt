@@ -1,0 +1,38 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 30 nodes
+@e1 [application] "Tachimanga"
+@e2 [navigation-bar] "Back"
+@e3 [button] "Back"
+@e4 [button] "Downloads"
+@e5 [button] "More"
+@e6 [other] "Unknown Author
+Completed"
+@e7 [scroll-area] [scrollable]
+@e8 [scroll-area] [scrollable]
+@e9 [text] "Byoru - Cinderella Crystal Wave (NIKKE) - Mitaku"
+@e10 [text] "https://kiutaku.com/7370"
+@e11 [button] "Global Search"
+@e12 [text] "• Kiutaku (ALL)"
+@e13 [button] "Add to Library"
+@e14 [button] "Tracking"
+@e15 [button] "Web View"
+@e16 [other] "Byoru"
+@e17 [scroll-area] [scrollable]
+@e18 [other] "NIKKE"
+@e19 [other] "Cinderella"
+@e20 [button] "Continue reading Page 3"
+@e21 [other] "3 Chapters"
+@e22 [button]
+@e23 [button]
+@e24 [button]
+@e25 [button] "Page 3
+Today
+ • Page: 17"
+@e26 [button]
+@e27 [button] "Page 2
+Today"
+@e28 [button]
+@e29 [button] "Page 1
+Today"
+@e30 [button]

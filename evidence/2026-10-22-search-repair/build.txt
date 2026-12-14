@@ -1,0 +1,20 @@
+2026-10-22 — signed iPhone 11 repair build
+
+xcodebuild -quiet -project Youshiki.xcodeproj -scheme Youshiki -destination id=00008030-001524113E51402E -derivedDataPath /tmp/youshiki-dd -allowProvisioningUpdates DEVELOPMENT_TEAM=JVVUN7BSSF CODE_SIGN_STYLE=Automatic IPHONEOS_DEPLOYMENT_TARGET=26.2 build
+Exit 0. No compiler or linker warnings in the final build.
+The existing JVM archive sets the minimum device deployment to iOS 26.2. No warning was suppressed. project.yml remains unchanged.
+The build also replaces deprecated UIScreen.main.scale with the view traitCollection.displayScale for the existing one-pixel border.
+
+codesign -dvv:
+Identifier=app.farees.youshiki
+TeamIdentifier=JVVUN7BSSF
+Authority=Apple Development: fareezzhussain@gmail.com (F8BSQ634JS)
+Signed Time=22 Oct 2026 at 7:38:00 PM
+MinimumOSVersion=26.2
+
+Bundled and source engine SHA-256 both:
+b1162e2d7c7c033239be70d95665fadfc1bec2c905877ac26aba55a871e32852
+
+Installed on iPhone 11, UDID 00008030-001524113E51402E.
+Installation URL: B429A8B1-ED24-4877-B6D0-5795C010918E/Youshiki.app
+No uninstall, reset, or extension reinstall occurred.

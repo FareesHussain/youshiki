@@ -1,0 +1,34 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/ext/mitaku-1.6.4.apk",
+    "sha256": "d9ea22bc1a9d413afcfbcb2d9acc259a3b9a008156192676a19da0fef37b602d",
+    "bytes": 86835,
+    "package": "eu.kanade.tachiyomi.extension.all.mitaku",
+    "versionName": "1.6.4",
+    "versionCode": 106004,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "d9ea22bc1a9d413afcfbcb2d9acc259a3b9a008156192676a19da0fef37b602d"
+  },
+  "conversion": {
+    "dexClasses": 19,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=70 patchedSites=2 patchedClasses=1 ctorsAdded=2",
+    "jarSha256": "ecae2cbb890d2f852eec7d2ec5c6127694be379b4e3649e1c677955b2d460b3b",
+    "jarBytes": 89141
+  },
+  "error": "java.lang.VerifyError: Bad <init> method call\nException Details:\n  Location:\n    keiyoushi/source/Generated.<init>()V @1: invokespecial\n  Reason:\n    Type 'h' is not assignable to 'keiyoushi/source/Generated'\n  Bytecode:\n    0000000: 2ab7 0019 b1                           \n",
+  "durationMs": 448
+}

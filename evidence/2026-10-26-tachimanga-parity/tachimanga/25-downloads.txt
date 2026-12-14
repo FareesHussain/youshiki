@@ -1,0 +1,17 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 14 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Recently Downloaded"
+@e3 [other] "Downloads will pause when you leave the app or lock your device. Tap to enable background download."
+@e4 [navigation-bar] "Back"
+@e5 [button] "Back"
+@e6 [button] "Settings"
+@e7 [button] "More"
+@e8 [other] "Downloads"
+@e9 [button]
+@e10 [button] "Recently Downloaded"
+@e11 [button] "Resume"
+@e12 [button] "Concurrent downloads: 1"
+@e13 [text] "ಥ_ಥ"
+@e14 [text] "No Downloads"

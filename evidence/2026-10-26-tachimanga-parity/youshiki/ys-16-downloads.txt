@@ -1,0 +1,21 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 17 visible nodes
+@e1 [application] "Youshiki"
+@e2 [button] "Back"
+@e3 [text] "Downloads"
+@e4 [scroll-area] "DOWNLOADS" [scrollable]
+  [content below scroll-area hidden]
+@e5 [other] "DOWNLOADS"
+@e6 [other] "Connected to Wi-Fi, Download only on a Wi-Fi network"
+@e7 [button] "On"
+@e8 [button] "Save as CBZ archive"
+@e9 [button] "Split tall images, Improves reader performance"
+@e10 [button] "Concurrent source downloads"
+@e11 [button] "Concurrent page downloads, Pages downloaded simultaneously per source"
+@e12 [other] "DELETE CHAPTERS"
+@e13 [other] "Remove after marked as read"
+@e14 [button] "Off"
+@e15 [button] "Remove after read"
+@e16 [button] "Remove bookmarked chapters"
+@e17 [button] "Excluded categories, Never delete read chapters in these categories"

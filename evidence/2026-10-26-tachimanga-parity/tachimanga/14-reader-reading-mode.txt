@@ -1,0 +1,16 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 13 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Dismiss"
+@e3 [other] "Reading Mode"
+@e4 [other] "Paged (left to right)"
+@e5 [scroll-area] [scrollable]
+@e6 [button] "Paged (left to right)"
+@e7 [button] "Paged (right to left)"
+@e8 [button] "Paged (vertical)"
+@e9 [button] "Continuous (left to right)"
+@e10 [button] "Continuous (right to left)"
+@e11 [button] "Continuous (vertical)"
+@e12 [button] "Webtoon" [selected]
+@e13 [button] "Cancel"

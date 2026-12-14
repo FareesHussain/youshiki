@@ -1,0 +1,20 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 17 nodes
+@e1 [application] "Youshiki"
+@e2 [button] "Back"
+@e3 [text] "Appearance"
+@e4 [scroll-area] "THEME" [scrollable]
+@e5 [other] "THEME"
+@e6 [other] "Theme, The colour palette"
+@e7 [button] "Catppuccin"
+@e8 [button] "Theme mode, System, light or dark"
+@e9 [button] "Pure black dark mode, Black background and white text in the dark scheme"
+@e10 [cell] "All Mihon palettes are available. Dynamic uses the system colours. The owner default is Catppuccin dark."
+@e11 [other] "DISPLAY"
+@e12 [other] "App language, Native Mihon translations. Restart-free rebuild."
+@e13 [button] "System"
+@e14 [button] "Tablet UI, Automatic follows the window size"
+@e15 [button] "Date format, Used by history, updates and manga details"
+@e16 [button] "Relative timestamps, Show “Today” instead of the date"
+@e17 [button] "Images in description, Render images inside a manga description"

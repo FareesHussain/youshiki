@@ -1,0 +1,22 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 19 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Tab Bar"
+@e3 [other] "Settings"
+@e4 [navigation-bar] "Settings"
+@e5 [button] "Settings"
+@e6 [button] "More"
+@e7 [other] "Updates"
+@e8 [button] "Sync Settings"
+@e9 [other] "Σ(ಠ_ಠ)"
+@e10 [scroll-area] [scrollable]
+@e11 [text] "No recent chapters"
+@e12 [button] "Refresh"
+@e13 [tab-bar] "Tab Bar"
+@e14 [other] "Library"
+@e15 [button] "Library"
+@e16 [button] "Updates" [selected]
+@e17 [button] "Browse"
+@e18 [button] "History"
+@e19 [button] "More"

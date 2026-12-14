@@ -1,0 +1,19 @@
+Youshiki parity API smoke
+2026-10-22T18:43:45Z
+PASS bundled Roboto and Dynamic Type: 17.0/48.0
+PASS browse merge and filter state checks
+PASS isolated download manifest, queue and recovery checks
+sources: 13
+library before: 1
+PASS .weebcentral search: 5 records, next=false
+PASS .weebcentral filter tree: 9 roots, 5 results
+PASS popular: 32 records, next=true
+PASS latest: 32 records, next=true
+PASS detail/chapters/pages: 1196/57
+PASS page decode: 1066x1600
+PASS cover decode: 400x600
+PASS repeated cache read
+PASS .nhentaito search: 24 records, next=true
+PASS .nhentaito filter tree: 6 roots, 24 results
+PASS owner library preserved
+UI, radio-off, gesture and authenticated tracking checks are separate device checks.

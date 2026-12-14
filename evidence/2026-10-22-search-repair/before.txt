@@ -1,0 +1,21 @@
+2026-10-22 — existing device evidence, before repair
+Device: iPhone 11, UDID 00008030-001524113E51402E
+Bundle: app.farees.youshiki
+
+User reports both installed extensions fail during search. The existing UI and runner log name the same codec:
+java.io.IOException: canceled due to java.lang.NoClassDefFoundError: Could not initialize class com.squareup.zstd.JniZstdKt
+cause: java.lang.ExceptionInInitializerError: java.lang.IllegalStateException: Unsupported OS: darwin (arch=aarch64)
+
+Weeb Central existing error: ~/.agent-device/sessions/cwd_2ea1f67e1992e67c_default/runner.log:2873-2876, OkHttp https://weebcentral.com/...
+NHentai.to existing error: current accessibility snapshot, OkHttp https://nhentai.to/...
+No failed search was rerun merely to confirm the user's report.
+
+Installed APK records, copied read-only from the phone:
+Weeb Central 1.6.25 / 106025
+eu.kanade.tachiyomi.extension.en.weebcentral
+SHA-256 04331a9b4bb878325dfca1079757c9152cdf66916f7859d0dddf41cf26553d30
+NHentai.to 1.6.10 / 106010
+eu.kanade.tachiyomi.extension.all.nhentaito
+SHA-256 a5bcc5fd5d4239ab9ff56460461883dc2b537ea2a36377072f88476daf647d8d
+Both signer SHA-256 9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2
+Host copies of the original APKs match these hashes.

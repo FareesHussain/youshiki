@@ -1,0 +1,416 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "y": 0,
+          "width": 414,
+          "height": 896,
+          "x": 0
+        },
+        "index": 0,
+        "label": "Tachimanga",
+        "ref": "e1"
+      },
+      {
+        "depth": 1,
+        "enabled": true,
+        "type": "Other",
+        "hittable": true,
+        "rect": {
+          "y": 0,
+          "width": 414,
+          "height": 896,
+          "x": 0
+        },
+        "parentIndex": 0,
+        "index": 1,
+        "label": "Gestures",
+        "ref": "e2"
+      },
+      {
+        "label": "Back",
+        "index": 2,
+        "hittable": true,
+        "parentIndex": 1,
+        "enabled": true,
+        "rect": {
+          "y": 48,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "type": "NavigationBar",
+        "depth": 4,
+        "ref": "e3"
+      },
+      {
+        "label": "Back",
+        "index": 3,
+        "hittable": true,
+        "parentIndex": 2,
+        "enabled": true,
+        "rect": {
+          "y": 52,
+          "width": 36,
+          "height": 36,
+          "x": 24
+        },
+        "type": "Button",
+        "depth": 5,
+        "ref": "e4"
+      },
+      {
+        "label": "Reset",
+        "index": 4,
+        "hittable": true,
+        "parentIndex": 2,
+        "enabled": true,
+        "rect": {
+          "y": 52,
+          "width": 68.5,
+          "height": 36,
+          "x": 321.5
+        },
+        "type": "Button",
+        "depth": 5,
+        "ref": "e5"
+      },
+      {
+        "label": "Advanced",
+        "index": 5,
+        "hittable": true,
+        "parentIndex": 1,
+        "enabled": true,
+        "rect": {
+          "y": 48,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "type": "Other",
+        "depth": 4,
+        "ref": "e6"
+      },
+      {
+        "index": 6,
+        "hittable": true,
+        "parentIndex": 1,
+        "enabled": true,
+        "rect": {
+          "height": 896,
+          "y": 0,
+          "width": 414,
+          "x": 0
+        },
+        "type": "ScrollView",
+        "depth": 2,
+        "ref": "e7"
+      },
+      {
+        "label": "Swipe right to go back\nAlways",
+        "index": 7,
+        "hittable": true,
+        "parentIndex": 1,
+        "enabled": true,
+        "rect": {
+          "height": 72,
+          "y": 20,
+          "width": 414,
+          "x": 0
+        },
+        "type": "Button",
+        "depth": 2,
+        "ref": "e8"
+      },
+      {
+        "label": "Double tap to zoom in",
+        "index": 8,
+        "hittable": true,
+        "parentIndex": 1,
+        "enabled": true,
+        "value": "1",
+        "type": "Switch",
+        "rect": {
+          "height": 56,
+          "y": 92,
+          "width": 414,
+          "x": 0
+        },
+        "depth": 3,
+        "ref": "e9"
+      },
+      {
+        "depth": 2,
+        "index": 9,
+        "hittable": true,
+        "type": "Other",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Press and hold to scroll\nOnly available in Webtoon and Continuous Reading modes.",
+        "rect": {
+          "height": 74,
+          "y": 148,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e10"
+      },
+      {
+        "depth": 3,
+        "index": 10,
+        "hittable": true,
+        "type": "Switch",
+        "enabled": true,
+        "parentIndex": 9,
+        "label": "0",
+        "rect": {
+          "height": 40,
+          "y": 165,
+          "width": 60,
+          "x": 344
+        },
+        "value": "0",
+        "ref": "e11"
+      },
+      {
+        "depth": 3,
+        "index": 11,
+        "hittable": true,
+        "type": "Switch",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Long press action menu\nDisabled when \"Press and hold to scroll\" is on.",
+        "rect": {
+          "height": 74,
+          "y": 222,
+          "width": 414,
+          "x": 0
+        },
+        "value": "1",
+        "ref": "e12"
+      },
+      {
+        "depth": 3,
+        "index": 12,
+        "hittable": true,
+        "type": "Switch",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Limit zoom range\nRestrict zoom to a fixed range and disable edge bounce.",
+        "rect": {
+          "height": 74,
+          "y": 296,
+          "width": 414,
+          "x": 0
+        },
+        "value": "0",
+        "ref": "e13"
+      },
+      {
+        "depth": 2,
+        "index": 13,
+        "hittable": true,
+        "type": "StaticText",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Display",
+        "rect": {
+          "height": 35,
+          "y": 370,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e14"
+      },
+      {
+        "depth": 3,
+        "index": 14,
+        "hittable": true,
+        "type": "Switch",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Keep screen on",
+        "rect": {
+          "height": 56,
+          "y": 405,
+          "width": 414,
+          "x": 0
+        },
+        "value": "0",
+        "ref": "e15"
+      },
+      {
+        "depth": 3,
+        "index": 15,
+        "hittable": true,
+        "type": "Switch",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Show status bar",
+        "rect": {
+          "height": 56,
+          "y": 461,
+          "width": 414,
+          "x": 0
+        },
+        "value": "0",
+        "ref": "e16"
+      },
+      {
+        "depth": 3,
+        "index": 16,
+        "hittable": true,
+        "type": "Switch",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Scroll indicator\nShow scroll position in Webtoon and Continuous Reading modes.",
+        "rect": {
+          "height": 74,
+          "y": 517,
+          "width": 414,
+          "x": 0
+        },
+        "value": "0",
+        "ref": "e17"
+      },
+      {
+        "depth": 3,
+        "index": 17,
+        "hittable": true,
+        "type": "Switch",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Show page progress\nShow the current page and total pages at the bottom.",
+        "rect": {
+          "height": 74,
+          "y": 591,
+          "width": 414,
+          "x": 0
+        },
+        "value": "1",
+        "ref": "e18"
+      },
+      {
+        "depth": 2,
+        "index": 18,
+        "hittable": true,
+        "type": "StaticText",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "General",
+        "rect": {
+          "height": 35,
+          "y": 665,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e19"
+      },
+      {
+        "depth": 3,
+        "index": 19,
+        "hittable": true,
+        "type": "Switch",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Classic start button\nShow a floating Start Reading button on the manga details screen.",
+        "rect": {
+          "height": 74,
+          "y": 700,
+          "width": 414,
+          "x": 0
+        },
+        "value": "0",
+        "ref": "e20"
+      },
+      {
+        "depth": 2,
+        "index": 20,
+        "hittable": true,
+        "type": "Other",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Mouse wheel speed\n1.00",
+        "rect": {
+          "height": 88,
+          "y": 774,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e21"
+      },
+      {
+        "depth": 3,
+        "index": 21,
+        "hittable": true,
+        "type": "Other",
+        "enabled": true,
+        "parentIndex": 20,
+        "label": "1.00",
+        "rect": {
+          "height": 48,
+          "y": 806,
+          "width": 255.6015625,
+          "x": 56
+        },
+        "value": "1.00",
+        "ref": "e22"
+      },
+      {
+        "depth": 3,
+        "index": 22,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 20,
+        "rect": {
+          "height": 48,
+          "y": 782,
+          "width": 48,
+          "x": 356
+        },
+        "ref": "e23"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 23,
+      "totalNodeCount": 23,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 306.39398097991943,
+        "presentationMs": 0.25904178619384766
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 106,
+        "p50Ms": 441,
+        "p95Ms": 515,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 106
+        }
+      }
+    },
+    "refsGeneration": 626363
+  }
+}

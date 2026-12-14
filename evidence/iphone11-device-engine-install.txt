@@ -1,0 +1,52 @@
+Youshiki runtime probe
+2026-10-22T06:49:02Z
+native elapsed: 3.93 s
+
+JVM: OpenJDK 64-Bit Zero VM / 28-internal-adhoc.farees.openjdk-mobile
+Runtime version: 28-internal-adhoc.farees.openjdk-mobile
+java.home: /private/var/containers/Bundle/Application/1ED01197-28E5-418B-8A4D-49A803B46DDA/Youshiki.app/lib
+writable: /var/mobile/Containers/Data/Application/F32362F0-DE88-4BAA-B79E-F66277E3C44F/Documents
+payload source: /private/var/containers/Bundle/Application/1ED01197-28E5-418B-8A4D-49A803B46DDA/Youshiki.app/ProbePayload.jar
+
+PASS copy external jar into writable container (20 ms)
+  /var/mobile/Containers/Data/Application/F32362F0-DE88-4BAA-B79E-F66277E3C44F/Documents/ProbePayload-copy.jar (863 bytes)
+PASS zip read (2 ms)
+  5 entries, Payload.class present=true
+PASS dynamic class load + reflection (196 ms)
+  value=youshiki-payload-ok, isolated=true, origin=file:/var/mobile/Containers/Data/Application/F32362F0-DE88-4BAA-B79E-F66277E3C44F/Documents/ProbePayload-copy.jar
+PASS unicode roundtrip (0 ms)
+  日本語 — manga ✓ 📖
+PASS worker thread join (1 ms)
+  value=thread-ok
+PASS HTTPS GET example.com (3586 ms)
+  status=200, bytes=256
+
+Module checks (needed by extension dependencies):
+PASS java.logging logger (0 ms)
+  handlers=0
+PASS java.xml parse (29 ms)
+  parser=DocumentBuilderFactoryImpl, text=yes
+PASS jdk.unsupported Unsafe (0 ms)
+  instance=true
+PASS jdk.zipfs jar filesystem (33 ms)
+  jar filesystem created and removed
+
+Informational:
+AVAILABLE java.util.logging.Logger in java.logging
+AVAILABLE javax.xml.parsers.DocumentBuilderFactory in java.xml
+UNAVAILABLE java.util.prefs.Preferences: java.lang.ClassNotFoundException: java.util.prefs.Preferences
+UNAVAILABLE java.awt.image.BufferedImage: java.lang.ClassNotFoundException: java.awt.image.BufferedImage
+AVAILABLE sun.security.ec.SunEC in java.base
+
+RESULT: 10 passed, 0 failed
+
+NATIVE STORE PASS (0.10 s)
+store: Keiyoushi [KEI] fingerprint 9add655a78e96c4e…
+extensions: 1420, sources: 2393, library versions: 1.6
+sample: Komga 1.6.74 lib 1.6 code 106074
+ENGINE DEVICE CHECK
+install ok: eu.kanade.tachiyomi.extension.all.webtoons 1.6.2
+sources: 7
+first source: Webtoons.com [eu.kanade.tachiyomi.extension.all.webtoons#0]
+search results: 0
+ENGINE DEVICE CHECK STOPPED: empty search

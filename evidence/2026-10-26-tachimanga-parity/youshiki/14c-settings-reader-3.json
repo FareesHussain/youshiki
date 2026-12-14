@@ -1,0 +1,436 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "hittable": false,
+        "type": "Application",
+        "label": "Youshiki",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 414,
+          "height": 896
+        },
+        "index": 0,
+        "depth": 0,
+        "enabled": true,
+        "ref": "e1"
+      },
+      {
+        "identifier": "topbar.back",
+        "label": "Back",
+        "type": "Button",
+        "rect": {
+          "x": 20,
+          "y": 48,
+          "width": 44,
+          "height": 44
+        },
+        "hittable": true,
+        "index": 1,
+        "depth": 4,
+        "parentIndex": 0,
+        "enabled": true,
+        "ref": "e2"
+      },
+      {
+        "hittable": true,
+        "type": "StaticText",
+        "label": "Reader",
+        "rect": {
+          "x": 175.5,
+          "y": 48,
+          "width": 63.5,
+          "height": 44
+        },
+        "index": 2,
+        "depth": 4,
+        "parentIndex": 0,
+        "enabled": true,
+        "ref": "e3"
+      },
+      {
+        "hittable": true,
+        "type": "ScrollView",
+        "label": "READER",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 414,
+          "height": 896
+        },
+        "index": 3,
+        "depth": 3,
+        "parentIndex": 0,
+        "hiddenContentAbove": true,
+        "hiddenContentBelow": true,
+        "enabled": true,
+        "ref": "e4"
+      },
+      {
+        "hittable": false,
+        "type": "Other",
+        "label": "READER",
+        "rect": {
+          "x": 20,
+          "y": 0,
+          "width": 374,
+          "height": 896
+        },
+        "index": 4,
+        "depth": 4,
+        "parentIndex": 3,
+        "enabled": true,
+        "ref": "e5"
+      },
+      {
+        "hittable": false,
+        "type": "Other",
+        "label": "DISPLAY",
+        "rect": {
+          "x": 20,
+          "y": 0,
+          "width": 374,
+          "height": 240.5
+        },
+        "index": 5,
+        "depth": 5,
+        "parentIndex": 4,
+        "enabled": true,
+        "ref": "e6"
+      },
+      {
+        "hittable": true,
+        "type": "Other",
+        "label": "Rotation",
+        "rect": {
+          "x": 20,
+          "y": 0,
+          "width": 374,
+          "height": 240.5
+        },
+        "index": 6,
+        "depth": 6,
+        "parentIndex": 5,
+        "enabled": true,
+        "ref": "e7"
+      },
+      {
+        "identifier": "settings.reader.fullscreen",
+        "label": "Fullscreen, Hide the status bar while reading",
+        "type": "Button",
+        "rect": {
+          "x": 20,
+          "y": 0,
+          "width": 374,
+          "height": 0.5
+        },
+        "hittable": false,
+        "index": 7,
+        "depth": 7,
+        "parentIndex": 6,
+        "enabled": true,
+        "value": "On",
+        "ref": "e8"
+      },
+      {
+        "identifier": "settings.reader.cutout",
+        "label": "Draw under display cutout",
+        "type": "Button",
+        "rect": {
+          "x": 20,
+          "y": 8.5,
+          "width": 374,
+          "height": 72
+        },
+        "hittable": true,
+        "index": 8,
+        "depth": 7,
+        "parentIndex": 6,
+        "enabled": true,
+        "value": "On",
+        "ref": "e9"
+      },
+      {
+        "identifier": "settings.reader.keepScreenOn",
+        "label": "Keep screen on",
+        "type": "Button",
+        "rect": {
+          "x": 20,
+          "y": 88.5,
+          "width": 374,
+          "height": 72
+        },
+        "hittable": true,
+        "index": 9,
+        "depth": 7,
+        "parentIndex": 6,
+        "enabled": true,
+        "value": "Off",
+        "ref": "e10"
+      },
+      {
+        "identifier": "settings.reader.pageNumber",
+        "label": "Show page number, Page counter while the menu is hidden",
+        "type": "Button",
+        "rect": {
+          "x": 20,
+          "y": 168.5,
+          "width": 374,
+          "height": 72
+        },
+        "hittable": true,
+        "index": 10,
+        "depth": 7,
+        "parentIndex": 6,
+        "enabled": true,
+        "value": "On",
+        "ref": "e11"
+      },
+      {
+        "hittable": true,
+        "type": "Cell",
+        "label": "E-INK",
+        "rect": {
+          "x": 20,
+          "y": 264.5,
+          "width": 374,
+          "height": 94.5
+        },
+        "index": 11,
+        "depth": 5,
+        "parentIndex": 4,
+        "enabled": true,
+        "ref": "e12"
+      },
+      {
+        "identifier": "settings.reader.flash",
+        "label": "Flash on page change, For e-ink screens",
+        "type": "Button",
+        "rect": {
+          "x": 20,
+          "y": 287,
+          "width": 374,
+          "height": 72
+        },
+        "hittable": true,
+        "index": 12,
+        "depth": 7,
+        "parentIndex": 11,
+        "enabled": true,
+        "value": "Off",
+        "ref": "e13"
+      },
+      {
+        "hittable": true,
+        "type": "Other",
+        "label": "READING",
+        "rect": {
+          "x": 20,
+          "y": 383,
+          "width": 374,
+          "height": 334.5
+        },
+        "index": 13,
+        "depth": 5,
+        "parentIndex": 4,
+        "enabled": true,
+        "ref": "e14"
+      },
+      {
+        "hittable": true,
+        "type": "Other",
+        "label": "Skip read chapters",
+        "rect": {
+          "x": 20,
+          "y": 405.5,
+          "width": 374,
+          "height": 312
+        },
+        "index": 14,
+        "depth": 6,
+        "parentIndex": 13,
+        "enabled": true,
+        "ref": "e15"
+      },
+      {
+        "identifier": "settings.reader.skipRead",
+        "label": "Skip read chapters",
+        "type": "Button",
+        "rect": {
+          "x": 20,
+          "y": 405.5,
+          "width": 374,
+          "height": 72
+        },
+        "hittable": true,
+        "index": 15,
+        "depth": 7,
+        "parentIndex": 14,
+        "enabled": true,
+        "value": "Off",
+        "ref": "e16"
+      },
+      {
+        "identifier": "settings.reader.skipFiltered",
+        "label": "Skip filtered chapters",
+        "type": "Button",
+        "rect": {
+          "x": 20,
+          "y": 485.5,
+          "width": 374,
+          "height": 72
+        },
+        "hittable": true,
+        "index": 16,
+        "depth": 7,
+        "parentIndex": 14,
+        "enabled": true,
+        "value": "On",
+        "ref": "e17"
+      },
+      {
+        "identifier": "settings.reader.skipDupe",
+        "label": "Skip duplicate chapters",
+        "type": "Button",
+        "rect": {
+          "x": 20,
+          "y": 565.5,
+          "width": 374,
+          "height": 72
+        },
+        "hittable": true,
+        "index": 17,
+        "depth": 7,
+        "parentIndex": 14,
+        "enabled": true,
+        "value": "Off",
+        "ref": "e18"
+      },
+      {
+        "identifier": "settings.reader.chapterTransition",
+        "label": "Always show chapter transition",
+        "type": "Button",
+        "rect": {
+          "x": 20,
+          "y": 645.5,
+          "width": 374,
+          "height": 72
+        },
+        "hittable": true,
+        "index": 18,
+        "depth": 7,
+        "parentIndex": 14,
+        "enabled": true,
+        "value": "On",
+        "ref": "e19"
+      },
+      {
+        "hittable": false,
+        "type": "Cell",
+        "label": "PAGER VIEWER",
+        "rect": {
+          "x": 20,
+          "y": 741.5,
+          "width": 374,
+          "height": 154.5
+        },
+        "index": 19,
+        "depth": 5,
+        "parentIndex": 4,
+        "enabled": true,
+        "ref": "e20"
+      },
+      {
+        "hittable": false,
+        "type": "Cell",
+        "label": "Navigation layout, Tap zones",
+        "rect": {
+          "x": 20,
+          "y": 764,
+          "width": 374,
+          "height": 132
+        },
+        "index": 20,
+        "depth": 6,
+        "parentIndex": 19,
+        "enabled": true,
+        "ref": "e21"
+      },
+      {
+        "identifier": "settings.reader.pagerNav",
+        "type": "Button",
+        "rect": {
+          "x": 20,
+          "y": 764,
+          "width": 374,
+          "height": 72
+        },
+        "hittable": true,
+        "index": 21,
+        "depth": 7,
+        "parentIndex": 20,
+        "enabled": true,
+        "value": "Default",
+        "ref": "e22",
+        "inheritsLabel": true
+      },
+      {
+        "identifier": "settings.reader.pagerInversion",
+        "label": "Invert tapping",
+        "type": "Button",
+        "rect": {
+          "x": 20,
+          "y": 844,
+          "width": 374,
+          "height": 52
+        },
+        "hittable": true,
+        "index": 22,
+        "depth": 7,
+        "parentIndex": 20,
+        "enabled": true,
+        "value": "None",
+        "ref": "e23"
+      }
+    ],
+    "truncated": false,
+    "appName": "app.farees.youshiki",
+    "appBundleId": "app.farees.youshiki",
+    "visibility": {
+      "partial": true,
+      "visibleNodeCount": 23,
+      "totalNodeCount": 23,
+      "reasons": [
+        "scroll-hidden-above",
+        "scroll-hidden-below"
+      ]
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 334.3390226364136,
+        "presentationMs": 0.3980398178100586
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 17,
+        "p50Ms": 502,
+        "p95Ms": 6688,
+        "maxMs": 6688,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 17
+        }
+      }
+    },
+    "refsGeneration": 841262
+  }
+}

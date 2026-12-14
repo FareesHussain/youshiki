@@ -1,0 +1,1530 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "index": 0,
+        "depth": 0,
+        "label": "Youshiki",
+        "rect": {
+          "y": 0,
+          "height": 896,
+          "x": 0,
+          "width": 414
+        },
+        "type": "Application",
+        "enabled": true,
+        "hittable": false,
+        "ref": "e1"
+      },
+      {
+        "index": 1,
+        "depth": 3,
+        "label": "Library",
+        "rect": {
+          "y": 0,
+          "height": 100,
+          "x": 0,
+          "width": 414
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "ref": "e2"
+      },
+      {
+        "index": 2,
+        "depth": 5,
+        "label": "Search",
+        "rect": {
+          "y": 48,
+          "height": 44,
+          "x": 246,
+          "width": 148
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "ref": "e3"
+      },
+      {
+        "index": 3,
+        "depth": 6,
+        "label": "Search",
+        "rect": {
+          "y": 48,
+          "height": 44,
+          "x": 246,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 2,
+        "identifier": "topbar.search",
+        "ref": "e4"
+      },
+      {
+        "index": 4,
+        "depth": 6,
+        "label": "Filter",
+        "rect": {
+          "y": 48,
+          "height": 44,
+          "x": 298,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 2,
+        "identifier": "topbar.filter",
+        "ref": "e5"
+      },
+      {
+        "index": 5,
+        "depth": 6,
+        "label": "More",
+        "rect": {
+          "y": 48,
+          "height": 44,
+          "x": 350,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 2,
+        "identifier": "topbar.more",
+        "ref": "e6"
+      },
+      {
+        "index": 6,
+        "depth": 3,
+        "label": "Baki The Grappler",
+        "rect": {
+          "y": 108,
+          "height": 788,
+          "x": 0,
+          "width": 414
+        },
+        "type": "CollectionView",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "hiddenContentBelow": true,
+        "ref": "e7"
+      },
+      {
+        "value": "371 Unread, In library",
+        "index": 7,
+        "label": "Baki The Grappler",
+        "rect": {
+          "y": 116,
+          "height": 160.78125,
+          "x": 20,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e8"
+      },
+      {
+        "index": 8,
+        "depth": 5,
+        "label": "371",
+        "rect": {
+          "y": 116,
+          "height": 160.78125,
+          "x": 20,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 7,
+        "ref": "e9"
+      },
+      {
+        "index": 9,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 197,
+          "height": 44,
+          "x": 58,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 8,
+        "identifier": "library.continue",
+        "ref": "e10"
+      },
+      {
+        "index": 10,
+        "depth": 6,
+        "label": "Baki The Grappler",
+        "rect": {
+          "y": 251,
+          "height": 26,
+          "x": 20,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 8,
+        "ref": "e11"
+      },
+      {
+        "index": 11,
+        "value": "147 Unread, In library",
+        "label": "Goodnight Punpun",
+        "rect": {
+          "y": 116,
+          "height": 160.78125,
+          "x": 116,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e12"
+      },
+      {
+        "index": 12,
+        "depth": 5,
+        "label": "147",
+        "rect": {
+          "y": 116,
+          "height": 160.78125,
+          "x": 116,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 11,
+        "ref": "e13"
+      },
+      {
+        "index": 13,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 197,
+          "height": 44,
+          "x": 154,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "identifier": "library.continue",
+        "ref": "e14"
+      },
+      {
+        "index": 14,
+        "depth": 6,
+        "label": "Goodnight Punpun",
+        "rect": {
+          "y": 251,
+          "height": 26,
+          "x": 116,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "ref": "e15"
+      },
+      {
+        "value": "147 Unread, In library",
+        "index": 15,
+        "label": "Nana & Kaoru",
+        "rect": {
+          "y": 116,
+          "height": 160.78125,
+          "x": 212,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e16"
+      },
+      {
+        "index": 16,
+        "depth": 5,
+        "label": "147",
+        "rect": {
+          "y": 116,
+          "height": 160.78125,
+          "x": 212,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 15,
+        "ref": "e17"
+      },
+      {
+        "index": 17,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 197,
+          "height": 44,
+          "x": 250,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 16,
+        "identifier": "library.continue",
+        "ref": "e18"
+      },
+      {
+        "index": 18,
+        "depth": 6,
+        "label": "Nana & Kaoru",
+        "rect": {
+          "y": 251,
+          "height": 13,
+          "x": 212,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 16,
+        "ref": "e19"
+      },
+      {
+        "index": 19,
+        "value": "170 Unread, In library",
+        "label": "The Climber",
+        "rect": {
+          "y": 116,
+          "height": 160.78125,
+          "x": 308,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e20"
+      },
+      {
+        "index": 20,
+        "depth": 5,
+        "label": "170",
+        "rect": {
+          "y": 116,
+          "height": 160.78125,
+          "x": 308,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 19,
+        "ref": "e21"
+      },
+      {
+        "index": 21,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 197,
+          "height": 44,
+          "x": 346,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 20,
+        "identifier": "library.continue",
+        "ref": "e22"
+      },
+      {
+        "index": 22,
+        "depth": 6,
+        "label": "The Climber",
+        "rect": {
+          "y": 251,
+          "height": 13,
+          "x": 308,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 20,
+        "ref": "e23"
+      },
+      {
+        "value": "6 Unread, Downloaded, In library",
+        "index": 23,
+        "label": "Liar Game - Roots of A",
+        "rect": {
+          "y": 289,
+          "height": 160.78125,
+          "x": 20,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e24"
+      },
+      {
+        "index": 24,
+        "depth": 5,
+        "label": "7",
+        "rect": {
+          "y": 289,
+          "height": 160.78125,
+          "x": 20,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 23,
+        "ref": "e25"
+      },
+      {
+        "index": 25,
+        "depth": 8,
+        "label": "6",
+        "rect": {
+          "y": 293,
+          "height": 20,
+          "x": 41.5,
+          "width": 17.5
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 24,
+        "ref": "e26"
+      },
+      {
+        "index": 26,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 370,
+          "height": 44,
+          "x": 58,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 24,
+        "identifier": "library.continue",
+        "ref": "e27"
+      },
+      {
+        "index": 27,
+        "depth": 6,
+        "label": "Liar Game - Roots of A",
+        "rect": {
+          "y": 424,
+          "height": 26,
+          "x": 20,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 24,
+        "ref": "e28"
+      },
+      {
+        "value": "181 Unread, Downloaded, In library",
+        "index": 28,
+        "label": "Tokyo Ghoul:re",
+        "rect": {
+          "y": 289,
+          "height": 160.78125,
+          "x": 116,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e29"
+      },
+      {
+        "index": 29,
+        "depth": 5,
+        "label": "181",
+        "rect": {
+          "y": 289,
+          "height": 160.78125,
+          "x": 116,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 28,
+        "ref": "e30"
+      },
+      {
+        "index": 30,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 370,
+          "height": 44,
+          "x": 154,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 29,
+        "identifier": "library.continue",
+        "ref": "e31"
+      },
+      {
+        "index": 31,
+        "depth": 6,
+        "label": "Tokyo Ghoul:re",
+        "rect": {
+          "y": 424,
+          "height": 13,
+          "x": 116,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 29,
+        "ref": "e32"
+      },
+      {
+        "value": "271 Unread, In library",
+        "index": 32,
+        "label": "Jujutsu Kaisen",
+        "rect": {
+          "y": 289,
+          "height": 160.78125,
+          "x": 212,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e33"
+      },
+      {
+        "index": 33,
+        "depth": 5,
+        "label": "271",
+        "rect": {
+          "y": 289,
+          "height": 160.78125,
+          "x": 212,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 32,
+        "ref": "e34"
+      },
+      {
+        "index": 34,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 370,
+          "height": 44,
+          "x": 250,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 33,
+        "identifier": "library.continue",
+        "ref": "e35"
+      },
+      {
+        "index": 35,
+        "depth": 6,
+        "label": "Jujutsu Kaisen",
+        "rect": {
+          "y": 424,
+          "height": 13,
+          "x": 212,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 33,
+        "ref": "e36"
+      },
+      {
+        "index": 36,
+        "value": "233 Unread, In library",
+        "label": "To Your Eternity",
+        "rect": {
+          "y": 289,
+          "height": 160.78125,
+          "x": 308,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e37"
+      },
+      {
+        "index": 37,
+        "depth": 5,
+        "label": "233",
+        "rect": {
+          "y": 289,
+          "height": 160.78125,
+          "x": 308,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 36,
+        "ref": "e38"
+      },
+      {
+        "index": 38,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 370,
+          "height": 44,
+          "x": 346,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 37,
+        "identifier": "library.continue",
+        "ref": "e39"
+      },
+      {
+        "index": 39,
+        "depth": 6,
+        "label": "To Your Eternity",
+        "rect": {
+          "y": 424,
+          "height": 13,
+          "x": 308,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 37,
+        "ref": "e40"
+      },
+      {
+        "value": "147 Unread, Downloaded, In library",
+        "index": 40,
+        "label": "Frieren - Beyond Journey's End",
+        "rect": {
+          "y": 461.5,
+          "height": 160.78125,
+          "x": 20,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e41"
+      },
+      {
+        "index": 41,
+        "depth": 5,
+        "label": "147",
+        "rect": {
+          "y": 461.5,
+          "height": 160.78125,
+          "x": 20,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 40,
+        "ref": "e42"
+      },
+      {
+        "index": 42,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 542.5,
+          "height": 44,
+          "x": 58,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 41,
+        "identifier": "library.continue",
+        "ref": "e43"
+      },
+      {
+        "index": 43,
+        "depth": 6,
+        "label": "Frieren - Beyond Journey's End",
+        "rect": {
+          "y": 596.5,
+          "height": 26,
+          "x": 20,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 41,
+        "ref": "e44"
+      },
+      {
+        "value": "Downloaded, In library",
+        "index": 44,
+        "label": "Hajime no Ippo",
+        "rect": {
+          "y": 461.5,
+          "height": 160.78125,
+          "x": 116,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e45"
+      },
+      {
+        "index": 45,
+        "depth": 5,
+        "label": "45",
+        "rect": {
+          "y": 461.5,
+          "height": 160.78125,
+          "x": 116,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 44,
+        "ref": "e46"
+      },
+      {
+        "index": 46,
+        "depth": 6,
+        "label": "Hajime no Ippo",
+        "rect": {
+          "y": 596.5,
+          "height": 13,
+          "x": 116,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 45,
+        "ref": "e47"
+      },
+      {
+        "value": "232 Unread, In library",
+        "index": 47,
+        "label": "Chainsaw Man",
+        "rect": {
+          "y": 461.5,
+          "height": 160.78125,
+          "x": 212,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e48"
+      },
+      {
+        "index": 48,
+        "depth": 5,
+        "label": "232",
+        "rect": {
+          "y": 461.5,
+          "height": 160.78125,
+          "x": 212,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 47,
+        "ref": "e49"
+      },
+      {
+        "index": 49,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 542.5,
+          "height": 44,
+          "x": 250,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 48,
+        "identifier": "library.continue",
+        "ref": "e50"
+      },
+      {
+        "index": 50,
+        "depth": 6,
+        "label": "Chainsaw Man",
+        "rect": {
+          "y": 596.5,
+          "height": 13,
+          "x": 212,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 48,
+        "ref": "e51"
+      },
+      {
+        "index": 51,
+        "value": "118 Unread, In library",
+        "label": "Record of Ragnarok",
+        "rect": {
+          "y": 461.5,
+          "height": 160.78125,
+          "x": 308,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e52"
+      },
+      {
+        "index": 52,
+        "depth": 5,
+        "label": "118",
+        "rect": {
+          "y": 461.5,
+          "height": 160.78125,
+          "x": 308,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 51,
+        "ref": "e53"
+      },
+      {
+        "index": 53,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 542.5,
+          "height": 44,
+          "x": 346,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 52,
+        "identifier": "library.continue",
+        "ref": "e54"
+      },
+      {
+        "index": 54,
+        "depth": 6,
+        "label": "Record of Ragnarok",
+        "rect": {
+          "y": 596.5,
+          "height": 26,
+          "x": 308,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 52,
+        "ref": "e55"
+      },
+      {
+        "value": "233 Unread, In library",
+        "index": 55,
+        "label": "Dandadan",
+        "rect": {
+          "y": 634.5,
+          "height": 160.78125,
+          "x": 20,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e56"
+      },
+      {
+        "index": 56,
+        "depth": 5,
+        "label": "233",
+        "rect": {
+          "y": 634.5,
+          "height": 160.78125,
+          "x": 20,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 55,
+        "ref": "e57"
+      },
+      {
+        "index": 57,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 715.5,
+          "height": 44,
+          "x": 58,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 56,
+        "identifier": "library.continue",
+        "ref": "e58"
+      },
+      {
+        "index": 58,
+        "depth": 6,
+        "label": "Dandadan",
+        "rect": {
+          "y": 769.5,
+          "height": 13,
+          "x": 20,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 56,
+        "ref": "e59"
+      },
+      {
+        "index": 59,
+        "value": "149 Unread, In library",
+        "label": "Spy x Family",
+        "rect": {
+          "y": 634.5,
+          "height": 160.78125,
+          "x": 116,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e60"
+      },
+      {
+        "index": 60,
+        "depth": 5,
+        "label": "149",
+        "rect": {
+          "y": 634.5,
+          "height": 160.78125,
+          "x": 116,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 59,
+        "ref": "e61"
+      },
+      {
+        "index": 61,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 715.5,
+          "height": 44,
+          "x": 154,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 60,
+        "identifier": "library.continue",
+        "ref": "e62"
+      },
+      {
+        "index": 62,
+        "depth": 6,
+        "label": "Spy x Family",
+        "rect": {
+          "y": 769.5,
+          "height": 13,
+          "x": 116,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 60,
+        "ref": "e63"
+      },
+      {
+        "value": "167 Unread, In library",
+        "index": 63,
+        "label": "Gachiakuta",
+        "rect": {
+          "y": 634.5,
+          "height": 160.78125,
+          "x": 212,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e64"
+      },
+      {
+        "index": 64,
+        "depth": 5,
+        "label": "167",
+        "rect": {
+          "y": 634.5,
+          "height": 160.78125,
+          "x": 212,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 63,
+        "ref": "e65"
+      },
+      {
+        "index": 65,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 715.5,
+          "height": 44,
+          "x": 250,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 64,
+        "identifier": "library.continue",
+        "ref": "e66"
+      },
+      {
+        "index": 66,
+        "depth": 6,
+        "label": "Gachiakuta",
+        "rect": {
+          "y": 769.5,
+          "height": 13,
+          "x": 212,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 64,
+        "ref": "e67"
+      },
+      {
+        "index": 67,
+        "value": "392 Unread, In library",
+        "label": "Black Clover",
+        "rect": {
+          "y": 634.5,
+          "height": 160.78125,
+          "x": 308,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e68"
+      },
+      {
+        "index": 68,
+        "depth": 5,
+        "label": "392",
+        "rect": {
+          "y": 634.5,
+          "height": 160.78125,
+          "x": 308,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 67,
+        "ref": "e69"
+      },
+      {
+        "index": 69,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 715.5,
+          "height": 44,
+          "x": 346,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 68,
+        "identifier": "library.continue",
+        "ref": "e70"
+      },
+      {
+        "index": 70,
+        "depth": 6,
+        "label": "Black Clover",
+        "rect": {
+          "y": 769.5,
+          "height": 13,
+          "x": 308,
+          "width": 86
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 68,
+        "ref": "e71"
+      },
+      {
+        "value": "161 Unread, Downloaded, In library",
+        "index": 71,
+        "label": "That Time I Got Reincarnated as a Slime",
+        "rect": {
+          "y": 807,
+          "height": 89,
+          "x": 20,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e72"
+      },
+      {
+        "index": 72,
+        "depth": 5,
+        "label": "3",
+        "rect": {
+          "y": 807,
+          "height": 89,
+          "x": 20,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 71,
+        "ref": "e73"
+      },
+      {
+        "index": 73,
+        "depth": 8,
+        "label": "161",
+        "rect": {
+          "y": 811,
+          "height": 20,
+          "x": 41.5,
+          "width": 30
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 72,
+        "ref": "e74"
+      },
+      {
+        "index": 74,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 888,
+          "height": 8,
+          "x": 58,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": false,
+        "parentIndex": 72,
+        "identifier": "library.continue",
+        "ref": "e75"
+      },
+      {
+        "index": 75,
+        "value": "133 Unread, In library",
+        "label": "Kagurabachi",
+        "rect": {
+          "y": 807,
+          "height": 89,
+          "x": 116,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e76"
+      },
+      {
+        "index": 76,
+        "depth": 5,
+        "label": "133",
+        "rect": {
+          "y": 807,
+          "height": 89,
+          "x": 116,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 75,
+        "ref": "e77"
+      },
+      {
+        "index": 77,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 888,
+          "height": 8,
+          "x": 154,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": false,
+        "parentIndex": 76,
+        "identifier": "library.continue",
+        "ref": "e78"
+      },
+      {
+        "index": 78,
+        "value": "Downloaded, In library",
+        "label": "Mushoku Tensei - Jobless Reincarnation",
+        "rect": {
+          "y": 807,
+          "height": 89,
+          "x": 212,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e79"
+      },
+      {
+        "index": 79,
+        "depth": 5,
+        "label": "8",
+        "rect": {
+          "y": 807,
+          "height": 89,
+          "x": 212,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 78,
+        "ref": "e80"
+      },
+      {
+        "value": "2 Unread, Downloaded, In library",
+        "index": 80,
+        "label": "Blue Lock",
+        "rect": {
+          "y": 807,
+          "height": 89,
+          "x": 308,
+          "width": 86
+        },
+        "depth": 4,
+        "type": "Cell",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 6,
+        "ref": "e81"
+      },
+      {
+        "index": 81,
+        "depth": 5,
+        "label": "10",
+        "rect": {
+          "y": 807,
+          "height": 89,
+          "x": 308,
+          "width": 86
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 80,
+        "ref": "e82"
+      },
+      {
+        "index": 82,
+        "depth": 8,
+        "label": "2",
+        "rect": {
+          "y": 811,
+          "height": 20,
+          "x": 336,
+          "width": 17.5
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 81,
+        "ref": "e83"
+      },
+      {
+        "index": 83,
+        "depth": 7,
+        "label": "Continue reading",
+        "rect": {
+          "y": 888,
+          "height": 8,
+          "x": 346,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": false,
+        "parentIndex": 81,
+        "identifier": "library.continue",
+        "ref": "e84"
+      },
+      {
+        "index": 84,
+        "depth": 2,
+        "label": "Library",
+        "rect": {
+          "y": 804,
+          "height": 92,
+          "x": 0,
+          "width": 414
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "ref": "e85"
+      },
+      {
+        "index": 85,
+        "selected": true,
+        "label": "Library",
+        "rect": {
+          "y": 812,
+          "height": 50,
+          "x": 12,
+          "width": 78
+        },
+        "depth": 4,
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 84,
+        "identifier": "tab.library",
+        "ref": "e86"
+      },
+      {
+        "index": 86,
+        "depth": 4,
+        "label": "Updates",
+        "rect": {
+          "y": 812,
+          "height": 50,
+          "x": 90,
+          "width": 78
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 84,
+        "identifier": "tab.updates",
+        "ref": "e87"
+      },
+      {
+        "index": 87,
+        "depth": 4,
+        "label": "History",
+        "rect": {
+          "y": 812,
+          "height": 50,
+          "x": 168,
+          "width": 78
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 84,
+        "identifier": "tab.history",
+        "ref": "e88"
+      },
+      {
+        "index": 88,
+        "depth": 4,
+        "label": "Browse",
+        "rect": {
+          "y": 812,
+          "height": 50,
+          "x": 246,
+          "width": 78
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 84,
+        "identifier": "tab.browse",
+        "ref": "e89"
+      },
+      {
+        "index": 89,
+        "depth": 4,
+        "label": "More",
+        "rect": {
+          "y": 812,
+          "height": 50,
+          "x": 324,
+          "width": 78
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 84,
+        "identifier": "tab.more",
+        "ref": "e90"
+      }
+    ],
+    "truncated": false,
+    "appName": "app.farees.youshiki",
+    "appBundleId": "app.farees.youshiki",
+    "visibility": {
+      "partial": true,
+      "visibleNodeCount": 90,
+      "totalNodeCount": 90,
+      "reasons": [
+        "scroll-hidden-below"
+      ]
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 510.5079412460327,
+        "presentationMs": 2.9549598693847656
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 2,
+        "p50Ms": 680,
+        "p95Ms": 1562,
+        "maxMs": 1562,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 2
+        }
+      }
+    },
+    "refsGeneration": 249535
+  }
+}

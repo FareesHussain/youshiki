@@ -1,0 +1,64 @@
+Note: /Users/farees/dev/indie/youshiki/engine/src/main/java/app/youshiki/Engine.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+[compat] apk=/tmp/ext/mitaku-1.6.4.apk
+[compat] apkSha256=d9ea22bc1a9d413afcfbcb2d9acc259a3b9a008156192676a19da0fef37b602d bytes=86835
+[compat] package=eu.kanade.tachiyomi.extension.all.mitaku version=1.6.4 code=106004 minSdk=26 targetSdk=37 factory=keiyoushi.source.Generated extensionLib={4:1070386381} contentWarning=2
+[compat] signature verified schemes=[v2] signerSha256=9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2
+[compat] apkSha256After=d9ea22bc1a9d413afcfbcb2d9acc259a3b9a008156192676a19da0fef37b602d
+[compat] dexClasses=19 dex2jar=/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work-mitaku3/dex2jar.jar extensionJar=/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work-mitaku3/extension.jar jarSha256=2bde1d9d27211abf053bab9d3dac63433f7242f78b1c119a209fcaba88ad12a4
+[compat] repair dexSites=70 patchedSites=3 patchedClasses=2 ctorsAdded=3
+[compat] source name=Mitaku lang=all id=7541045796029140694 class=keiyoushi.source.Generated
+[compat] chosen=Mitaku (all)
+[compat] filterList=FilterList(list=[eu.kanade.tachiyomi.source.model.Filter$Header@666ed85c, eu.kanade.tachiyomi.source.model.Filter$Separator@0, b@d4c702a2, q@27a7c6])
+kotlin-logging: initializing... active logger factory: Slf4jLoggerFactory
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.squareup.zstd.Zstd__JvmZstdKt in an unnamed module (file:/private/tmp/youshiki-suwayomi.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+23:06:46.062 [OkHttp https://mitaku.net/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- --> GET https://mitaku.net/page/1?s=test h2
+23:06:46.427 [OkHttp https://mitaku.net/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- <-- 200 https://mitaku.net/page/1?s=test (364ms, unknown-length body)
+[compat] search count=2 hasNext=false
+[compat] manga Bishoujo Mom – Lila Test | /ero-cosplay/bishoujo-mom-lila-test/
+[compat] manga Hidori Rose – Maria Naruse | /ero-cosplay/hidori-rose-maria-naruse/
+23:06:46.581 [OkHttp https://mitaku.net/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- --> GET https://mitaku.net/ero-cosplay/bishoujo-mom-lila-test/ h2
+23:06:46.803 [OkHttp https://mitaku.net/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- <-- 200 https://mitaku.net/ero-cosplay/bishoujo-mom-lila-test/ (222ms, unknown-length body)
+[compat] emptyChaptersResults=0
+[compat] details title=Bishoujo Mom – Lila Test author=null artist=null status=2 genres=Ero Cosplay, Nude, Bishoujo Mom, Johhny Test, Lila Test
+[compat] chapters=1
+[compat] chapter Gallery url=/ero-cosplay/bishoujo-mom-lila-test/
+23:06:46.851 [OkHttp https://mitaku.net/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- --> GET https://mitaku.net/ero-cosplay/bishoujo-mom-lila-test/ h2
+23:06:46.892 [OkHttp https://mitaku.net/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- <-- 304 https://mitaku.net/ero-cosplay/bishoujo-mom-lila-test/ (41ms, 0-byte body)
+[compat] pages=35 chapter=Gallery
+[compat] page index=0 image=https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-1.jpg
+[compat] page index=1 image=https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-2.jpg
+[compat] page index=2 image=https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-3.jpg
+[compat] page index=3 image=https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-4.jpg
+[compat] page index=4 image=https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-5.jpg
+23:06:46.905 [OkHttp https://mitaku.net/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- --> GET https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-1.jpg h2
+23:06:47.152 [OkHttp https://mitaku.net/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- <-- 200 https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-1.jpg (246ms, 172369-byte body)
+[compat] image status=200 url=https://mitaku.net/wp-content/uploads/2023/09/Bishoujo-Mom-Lila-Test-1.jpg
+[compat] image request headers:
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+Referer: https://mitaku.net/
+Origin: https://mitaku.net
+Accept-Encoding: br, gzip, zstd
+[compat] image response headers:
+date: Mon, 26 Oct 2026 17:36:47 GMT
+content-type: image/jpeg
+content-length: 172369
+server: cloudflare
+last-modified: Tue, 19 Sep 2023 12:54:08 GMT
+accept-ranges: bytes
+cf-apo-via: origin,nohtml
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cache-control: max-age=86400
+cf-cache-status: MISS
+server-timing: cfCacheStatus;desc="MISS"
+server-timing: cfEdge;dur=193,cfOrigin;dur=35
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=tZjYWOponoPNu7tvXUZuE42XPNOlclGSTqkydGvy%2B6G%2BxzDPIpJ447QOqp0r%2FEi%2Fu%2FQuJV9kdCSCCAFTFguqZ5Y6v33U%2ByMB%2BXyqT%2BLm%2FBV60YJn7d7DMZBfleSn6hjjbXsAbnKQZGPg"}]}
+cf-ray: a50b39a54957fc42-MAA
+alt-svc: h3=":443"; ma=86400
+[compat] image bytes=172369 sha256=d7dfdcd9436dd20387281c280bf22c0ef760bf759ee69c3e21451e5a9ad92634 path=/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work-mitaku3/image.bin
+[compat] cookies=[]
+[compat] report=/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work-mitaku3/report.json

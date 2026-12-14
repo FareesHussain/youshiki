@@ -1,0 +1,248 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/apks/en.weebcentral.apk",
+    "sha256": "d7470c075d0c85e6cec4d2168f807bbc0b2de1e8d24e6b3970e24a91049d62bf",
+    "bytes": 62180,
+    "package": "eu.kanade.tachiyomi.extension.en.weebcentral",
+    "versionName": "1.4.21",
+    "versionCode": 21,
+    "minSdk": 21,
+    "targetSdk": 34,
+    "factory": ".WeebCentral",
+    "extensionLib": null,
+    "contentWarning": null,
+    "signatureSchemes": [
+      "v1",
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "d7470c075d0c85e6cec4d2168f807bbc0b2de1e8d24e6b3970e24a91049d62bf"
+  },
+  "conversion": {
+    "dexClasses": 26,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=111 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "b3c42a587358643f3f7f449d05605767646a91d01bbd1211bcd8f03839e5d534",
+    "jarBytes": 62267
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.en.weebcentral.WeebCentral",
+      "name": "Weeb Central",
+      "lang": "en",
+      "id": 2131019126180322627,
+      "baseUrl": "https://weebcentral.com"
+    }
+  ],
+  "search": {
+    "query": "frieren",
+    "count": 1,
+    "hasNextPage": false,
+    "first": [
+      "Frieren - Beyond Journey's End | /series/01J76XYDGDQERFSK333582BNBZ/Sousou-no-Frieren"
+    ]
+  },
+  "details": {
+    "title": "Frieren - Beyond Journey's End",
+    "url": "/series/01J76XYDGDQERFSK333582BNBZ/Sousou-no-Frieren",
+    "author": "ABE Tsukasa, YAMADA Kanehito",
+    "artist": null,
+    "status": 1,
+    "genres": "Adventure, Drama, Fantasy, Shounen, Slice of Life, Manga",
+    "description": "Frieren is a member of the hero's party that defeated the demon king. Both a magician and an elf, those are the things that separates her from the other members. Being able to live longer than others, her feelings are...\n\nAssociated Name(s):\n• Sousou no Frieren"
+  },
+  "chapters": {
+    "count": 147,
+    "first": [
+      {
+        "name": "Chapter 147",
+        "url": "/chapters/01K7JP7T3V8ZVZJSGF99FFH55K",
+        "number": -1.0,
+        "dateUpload": 1760490154107
+      },
+      {
+        "name": "Chapter 146",
+        "url": "/chapters/01K6EFK2XZRN17SPNVFWJYCG1A",
+        "number": -1.0,
+        "dateUpload": 1759275223999
+      },
+      {
+        "name": "Chapter 145",
+        "url": "/chapters/01K5AK2ZYT0S0NEDBCA777V7AH",
+        "number": -1.0,
+        "dateUpload": 1758070931418
+      },
+      {
+        "name": "Chapter 144",
+        "url": "/chapters/01K46AEWHKQA3ZZX7N2MXGY61Y",
+        "number": -1.0,
+        "dateUpload": 1756853924403
+      },
+      {
+        "name": "Chapter 143",
+        "url": "/chapters/01K32W3HEATP9EGJ8HVZ5XDM5S",
+        "number": -1.0,
+        "dateUpload": 1755664467402
+      },
+      {
+        "name": "Chapter 142",
+        "url": "/chapters/01K1YFBCBH890DQJ8VD98BKJ0X",
+        "number": -1.0,
+        "dateUpload": 1754443133298
+      },
+      {
+        "name": "Chapter 141",
+        "url": "/chapters/01K0T98HV78K363K28GNGAQRH1",
+        "number": -1.0,
+        "dateUpload": 1753228789607
+      },
+      {
+        "name": "Chapter 140",
+        "url": "/chapters/01JFXTST4D9WC279DT2XG3P5MJ",
+        "number": -1.0,
+        "dateUpload": 1735094233231
+      },
+      {
+        "name": "Chapter 139",
+        "url": "/chapters/01JESHSNHRM0V3BJ03WFDQFYYW",
+        "number": -1.0,
+        "dateUpload": 1733876831801
+      },
+      {
+        "name": "Chapter 138",
+        "url": "/chapters/01JD3BYPVBHBHP22D81HND4QBN",
+        "number": -1.0,
+        "dateUpload": 1732058766188
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Chapter 147",
+    "count": 17,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-001.png"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-002.png"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-003.png"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-004.png"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-005.png"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-006.png"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-007.png"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-008.png"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-009.png"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-010.png"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-011.png"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-012.png"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-013.png"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-014.png"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-015.png"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-016.png"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-017.png"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://scans.lastation.us/manga/Sousou-no-Frieren/0147-001.png",
+    "bytes": 216589,
+    "sha256": "a0129916af2e2b516271f506cd5bbaccd5f3c81a6201544f1186cdeb50a10f5f",
+    "path": "/tmp/work-weeb/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://weebcentral.com/",
+      "Accept: image/avif,image/webp,*/*",
+      "Host: scans.lastation.us",
+      "Cache-Control: max-age=600"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 01:20:52 GMT",
+      "content-type: image/png",
+      "content-length: 216589",
+      "server: cloudflare",
+      "last-modified: Wed, 15 Oct 2025 01:01:30 GMT",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "etag: \"68eef26a-34e0d\"",
+      "expires: Thu, 31 Dec 2037 23:55:55 GMT",
+      "cache-control: max-age=315360000",
+      "accept-ranges: bytes",
+      "cf-cache-status: HIT",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=DbxMdpBqthvT%2Fc8q%2FPrBYUwIje33eMVXMdjuIXyMaKI0ZEGn75r0BsMPa%2FXC2D2Lc6l%2BzMiV6SdFmDA1YMBMhcu%2BpE2%2FFOOE45qtFGq5j7b2bpl%2BQA3obXq%2FeGgW%2FGkwuCbfOcwHI49BMThBotM%2BBXI%3D\"}]}",
+      "cf-ray: a5161ed3aaa93c13-BLR",
+      "alt-svc: h3=\":443\"; ma=86400"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 7309
+}

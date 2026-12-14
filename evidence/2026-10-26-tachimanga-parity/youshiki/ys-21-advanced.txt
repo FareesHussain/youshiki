@@ -1,0 +1,21 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 17 visible nodes
+@e1 [application] "Youshiki"
+@e2 [button] "Back"
+@e3 [text] "Advanced"
+@e4 [scroll-area] "DIAGNOSTICS" [scrollable]
+  [content below scroll-area hidden]
+@e5 [other] "DIAGNOSTICS"
+@e6 [other] "Export diagnostics, App, engine, storage and failure counts. No titles, URLs or tokens."
+@e7 [button] "settings.advanced.exportLogs"
+@e8 [button] "Verbose logging, Operation time and failure state only. No request data."
+@e9 [button] "Debug information, Live runtime probe and build details"
+@e10 [button] "Onboarding guide, The first-run flow"
+@e11 [button] "Manage notifications, Opens the real iOS settings for Youshiki"
+@e12 [cell] "iOS controls background refresh and battery use. An app cannot turn off battery optimization or keep a download service alive in the way Android does."
+@e13 [other] "DATA"
+@e14 [cell] "The iOS download manager checks its files on every start, so there is no separate cache to invalidate. The storage summary shows the real bytes."
+@e15 [button] "Clear reading history, Keeps library entries and chapter progress"
+@e16 [cell] "NETWORK"
+@e17 [button] "Clear cookies, Clears every source cookie in the engine"

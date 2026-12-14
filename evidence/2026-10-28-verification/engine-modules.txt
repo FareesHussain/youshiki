@@ -1,0 +1,2 @@
+[gate] jar=Java/YoushikiEngine.jar classes=17171
+[gate] PASS: no forbidden runtime module references

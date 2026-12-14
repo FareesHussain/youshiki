@@ -1,0 +1,312 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.en.myhentaigallery/106000/install-12780984335901267389/extension.apk",
+    "sha256": "e4409af8b0cd4201d8e4f711ee5738d8992223f99862eb5d29f2eb0373c75ae3",
+    "bytes": 104539,
+    "package": "eu.kanade.tachiyomi.extension.en.myhentaigallery",
+    "versionName": "1.6.0",
+    "versionCode": 106000,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "e4409af8b0cd4201d8e4f711ee5738d8992223f99862eb5d29f2eb0373c75ae3"
+  },
+  "conversion": {
+    "dexClasses": 25,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=207 patchedSites=3 patchedClasses=1 ctorsAdded=3",
+    "jarSha256": "1c8e9f8393fa1d6a62e76ce7af0cd33bbf0759113b3266c084d6c4f3647d3b71",
+    "jarBytes": 108612
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "MyHentaiGallery",
+      "lang": "en",
+      "id": 7327582601422280123,
+      "baseUrl": "https://myhentaigallery.com"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 23,
+    "hasNextPage": true,
+    "first": [
+      "The Lonely Mage | /a/64012",
+      "Velina's Test | /a/64011",
+      "Mira - Huntrix | /a/64010",
+      "Cleave Edge 3 | /a/64009",
+      "Interview With Elsa | /a/64008",
+      "Lewdies 77 - Nessie's Fantasies | /a/64007",
+      "Werehog Heat | /a/64006",
+      "Ojisan Meat Shop 5 | /a/64004",
+      "Lost In Pleasure 1 | /a/64002",
+      "Ruby x Yang | /a/64001"
+    ]
+  },
+  "details": {
+    "title": "The Lonely Mage",
+    "url": "/a/64012",
+    "author": "",
+    "artist": "Ripushko",
+    "status": 2,
+    "genres": "Forced, Gay | Yaoi, Crossdressing, Tentacles, Femboy | Tomgirl | Sissy, Artist: Ripushko",
+    "description": "Groups:\n- Western"
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "Chapter",
+        "url": "/a/64012",
+        "number": -1.0,
+        "dateUpload": 0
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Chapter",
+    "count": 38,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/001.jpg?22"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/002.jpg?22"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/003.jpg?22"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/004.jpg?22"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/005.jpg?22"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/006.jpg?22"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/007.jpg?22"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/008.jpg?22"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/009.jpg?22"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/010.jpg?22"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/011.jpg?22"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/012.jpg?22"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/013.jpg?22"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/014.jpg?22"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/015.jpg?22"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/016.jpg?22"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/017.jpg?22"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/018.jpg?22"
+      },
+      {
+        "index": 18,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/019.jpg?22"
+      },
+      {
+        "index": 19,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/020.jpg?22"
+      },
+      {
+        "index": 20,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/021.jpg?22"
+      },
+      {
+        "index": 21,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/022.jpg?22"
+      },
+      {
+        "index": 22,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/023.jpg?22"
+      },
+      {
+        "index": 23,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/024.jpg?22"
+      },
+      {
+        "index": 24,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/025.jpg?22"
+      },
+      {
+        "index": 25,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/026.jpg?22"
+      },
+      {
+        "index": 26,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/027.jpg?22"
+      },
+      {
+        "index": 27,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/028.jpg?22"
+      },
+      {
+        "index": 28,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/029.jpg?22"
+      },
+      {
+        "index": 29,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/030.jpg?22"
+      },
+      {
+        "index": 30,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/031.jpg?22"
+      },
+      {
+        "index": 31,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/032.jpg?22"
+      },
+      {
+        "index": 32,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/033.jpg?22"
+      },
+      {
+        "index": 33,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/034.jpg?22"
+      },
+      {
+        "index": 34,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/035.jpg?22"
+      },
+      {
+        "index": 35,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/036.jpg?22"
+      },
+      {
+        "index": 36,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/037.jpg?22"
+      },
+      {
+        "index": 37,
+        "url": "",
+        "imageUrl": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/038.jpg?22"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://cdn.myhentaicomics.com/mhc/images/The%20Lonely%20Mage/original/001.jpg?22",
+    "bytes": 288976,
+    "sha256": "e1cc8e6290e59b7e8dfb81f707bc4f3825c483fc67f977e784dacfba7615224c",
+    "path": "/tmp/extwork/eu.kanade.tachiyomi.extension.en.myhentaigallery/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://myhentaigallery.com/",
+      "Origin: https://myhentaigallery.com",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 07:03:01 GMT",
+      "content-type: image/jpeg",
+      "content-length: 288976",
+      "server: cloudflare",
+      "last-modified: Tue, 27 Oct 2026 21:59:05 GMT",
+      "accept-ranges: bytes",
+      "server-timing: cfCacheStatus;desc=\"HIT\"",
+      "server-timing: cfEdge;dur=203,cfOrigin;dur=0",
+      "access-control-allow-origin: (null)",
+      "access-control-allow-methods: GET, HEAD, OPTIONS",
+      "access-control-allow-headers: Content-Type",
+      "vary: accept-encoding",
+      "cf-polished: webp_bigger",
+      "priority: u=1;i=?0,cf-chb=(262;u=3;i=?0 23449;u=5;i 220429;u=6;i=?0)",
+      "speculation-rules: \"/cdn-cgi/speculation\"",
+      "cf-bgj: imgq:100,h2pri",
+      "cache-control: max-age=31536000",
+      "cf-cache-status: HIT",
+      "cf-ray: a5181409c96d3c1d-NRT",
+      "alt-svc: h3=\":443\"; ma=86400"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 4042
+}

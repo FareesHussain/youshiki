@@ -1,0 +1,212 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/all.kiutaku.apk",
+    "sha256": "171bd536c8727bc63cd3ad2f6519ca1797a09c44cb4d27fa94bba809a218f549",
+    "bytes": 37020,
+    "package": "eu.kanade.tachiyomi.extension.all.kiutaku",
+    "versionName": "1.4.5",
+    "versionCode": 5,
+    "minSdk": 21,
+    "targetSdk": 34,
+    "factory": ".Kiutaku",
+    "extensionLib": null,
+    "contentWarning": null,
+    "signatureSchemes": [
+      "v1",
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "171bd536c8727bc63cd3ad2f6519ca1797a09c44cb4d27fa94bba809a218f549"
+  },
+  "conversion": {
+    "dexClasses": 10,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=20 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "c583ddfc9078e74bda6791a7496dc5d1967d823d759f1ea5dac71b0b7f0e3646",
+    "jarBytes": 31408
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.kiutaku.Kiutaku",
+      "name": "Kiutaku",
+      "lang": "all",
+      "id": 3040035304874076216,
+      "baseUrl": "https://kiutaku.com"
+    }
+  ],
+  "search": {
+    "query": "elf",
+    "count": 20,
+    "hasNextPage": true,
+    "first": [
+      "Neppu ネップ - Lincia (Elf Mura) - Mitaku | /6120",
+      "Yuriko Tiger - Elfuda - Mitaku | /5822",
+      "Umeko J - Lincia (Elf Mura) - Mitaku | /5512",
+      "Andrasta - Blood Elf (WoW) - Mitaku | /5481",
+      "Arty Huang – Tsundere Elf Lingerie /mitaku.net/ | /4649",
+      "Yuriko Tiger – Bondage Elf /mitaku.net/ | /4559",
+      "Nookkizz – Elysia Miss Pink Elf (Honkai Impact 3rd) /mitaku.net/ | /4531",
+      "LovelySpaceKitten – Ambitious Elf Jinx /mitaku.net/ | /4343",
+      "Tsuki Desu – Nana (Elfen Lied) (mitaku.net) | /4162",
+      "Arty Huang – Tsundere Elf (mitaku.net) | /3773"
+    ]
+  },
+  "details": {
+    "title": "Neppu ネップ - Lincia (Elf Mura) - Mitaku",
+    "url": "/6120",
+    "author": "",
+    "artist": "",
+    "status": 2,
+    "genres": "Neppu ネップ, Lincia, Elf Mura",
+    "description": ""
+  },
+  "chapters": {
+    "count": 2,
+    "first": [
+      {
+        "name": "Page 2",
+        "url": "/6120?page=2",
+        "number": 2.0,
+        "dateUpload": 0
+      },
+      {
+        "name": "Page 1",
+        "url": "/6120",
+        "number": 1.0,
+        "dateUpload": 0
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Page 2",
+    "count": 18,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-21.jpg"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-22.jpg"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-23.jpg"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-24.jpg"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-25.jpg"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-26.jpg"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-27.jpg"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-28.jpg"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-29.jpg"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-30.jpg"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-31.jpg"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-32.jpg"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-33.jpg"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-34.jpg"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-35.jpg"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-36.jpg"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-37.jpg"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-ネップ-Lincia-Elf-Mura-38.jpg"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://mitaku.net/wp-content/uploads/2025/05/Neppu-%E3%83%8D%E3%83%83%E3%83%97-Lincia-Elf-Mura-21.jpg",
+    "bytes": 131068,
+    "sha256": "c339142c8846ee94d8061ac74ade0d9e9e0ca2e75450b2ca8b4cefc9b8b5b40a",
+    "path": "/tmp/compat-kiutaku/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Cache-Control: max-age=600"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 09:43:37 GMT",
+      "content-type: image/jpeg",
+      "content-length: 131068",
+      "server: cloudflare",
+      "last-modified: Thu, 29 May 2025 04:36:01 GMT",
+      "accept-ranges: bytes",
+      "cf-apo-via: origin,nohtml",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cache-control: max-age=86400",
+      "cf-cache-status: MISS",
+      "server-timing: cfCacheStatus;desc=\"MISS\"",
+      "server-timing: cfEdge;dur=75,cfOrigin;dur=28",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=vWfxW%2BzPf76ZDLPe49TxhwbxkCqdxa14DPzZzT%2Fm2UQEa4HYMFy0HLJKA0lgRwSpdS5aQDAutqcS1YiS5KKLpd9IDNTleMemMq4Vu5ZSQuGgFUt%2FDWe7AE4rQki0haKfD02Ie8Xu4NhH\"}]}",
+      "cf-ray: a518ff4958676091-MAA",
+      "alt-svc: h3=\":443\"; ma=86400"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 3207
+}

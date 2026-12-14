@@ -1,0 +1,36 @@
+2026-10-22 — search repair result
+Device: iPhone 11, UDID 00008030-001524113E51402E
+Installed app: app.farees.youshiki, signing team JVVUN7BSSF
+Engine SHA-256: b1162e2d7c7c033239be70d95665fadfc1bec2c905877ac26aba55a871e32852
+
+Cause: both installed extensions construct OkHttp CompressionInterceptor with Brotli, Gzip and Zstd. The native Zstd implementation cannot load on the iOS JVM (darwin/aarch64). The first initialization fails, and later source calls see NoClassDefFoundError.
+Repair: the shared interceptor negotiates only available codecs. Brotli and gzip decode normally. Caller-supplied Accept-Encoding and Range keep upstream precedence. Original APKs, TLS validation, cookies and trust remain unchanged.
+
+Device proof (device-probe.txt):
+Runtime: 10 passed, 0 failed.
+Installed sources listed: 13.
+Weeb Central 1.6.25: two searches returned 5 and 5 valid results. One Piece title present. Durations 1255 ms and 1721 ms.
+NHentai.to 1.6.10: two neutral-query searches returned 24 and 24 valid results. Durations 2178 ms and 661 ms.
+Both source checks pass in the same JVM process.
+
+Normal product UI proof:
+Weeb Central search: 5 results, including One Piece. Screenshot weebcentral-search.png.
+NHentai.to search: 24 results. Screenshot nhentaito-search.png. No gallery was opened.
+One Piece detail loaded with source data and 1196 chapter rows. The existing bookmark changed from outline to filled after the Add action.
+Library shows One Piece in the same session and after a clean process relaunch. Screenshots library-same-session.png and library-cold-launch.png.
+Saved sourceID: eu.kanade.tachiyomi.extension.en.weebcentral#0
+Saved title: One Piece
+The device had no library.json before this action. No data was seeded or reset.
+
+cmp library-after-add.json library-after-relaunch.json: exit 0.
+cmp index-before.json index-after.json: exit 0.
+The installed extension registry is byte-identical. No APK was replaced or reinstalled.
+
+Parent final gates:
+Storage check PASS, including stale-owner visibility and failed-write preservation.
+Compression check PASS, using a real local HTTP server with gzip and Brotli responses, repeated clients and caller headers.
+Module check PASS, no forbidden module references.
+UI lint exit 0.
+Final signed Xcode device build exit 0, no compiler/linker warnings. MinimumOSVersion 26.2 matches the pre-existing JVM archive. project.yml remains unchanged. See build-context.txt.
+
+Scope: this proves the two requested search paths and the requested library add. It does not claim all extension features or the full application plan are complete.

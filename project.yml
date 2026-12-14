@@ -1,0 +1,100 @@
+name: Youshiki
+options:
+  bundleIdPrefix: app.farees
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+packages:
+  MMKV:
+    url: https://github.com/Tencent/MMKV.git
+    exactVersion: "2.4.3"
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    DEVELOPMENT_TEAM: JVVUN7BSSF
+    CODE_SIGN_STYLE: Automatic
+    IPHONEOS_DEPLOYMENT_TARGET: "18.0"
+
+targets:
+  Youshiki:
+    type: application
+    platform: iOS
+    sources:
+      - path: Youshiki
+      - path: Runtime/lib
+        type: folder
+        buildPhase: resources
+      - path: Runtime/cacerts
+        buildPhase: resources
+      - path: Java/YoushikiEngine.jar
+        buildPhase: resources
+      - path: Java/ProbeEngine.jar
+        buildPhase: resources
+      - path: Java/ProbePayload.jar
+        buildPhase: resources
+    info:
+      path: build/Youshiki-Info.plist
+      properties:
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        ITSAppUsesNonExemptEncryption: false
+        UIAppFonts:
+          - Roboto-Regular.ttf
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        BGTaskSchedulerPermittedIdentifiers:
+          - app.farees.youshiki.refresh
+          - app.farees.youshiki.downloads
+          - app.farees.youshiki.backup
+        UIBackgroundModes:
+          - fetch
+          - processing
+        CFBundleURLTypes:
+          - CFBundleURLName: app.farees.youshiki.tracking
+            CFBundleURLSchemes:
+              - mihon
+              - app.mihon
+              - tachiyomi
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoadsInWebContent: true
+          NSAllowsLocalNetworking: true
+        NSFaceIDUsageDescription: "Unlock Youshiki and protect private settings."
+        NSPhotoLibraryAddUsageDescription: "Save a page or cover that you choose."
+        NSLocalNetworkUsageDescription: "Connect to the manga servers that you choose."
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+          UISceneConfigurations:
+            UIWindowSceneSessionRoleApplication:
+              - UISceneConfigurationName: Default
+                UISceneDelegateClassName: "$(PRODUCT_MODULE_NAME).SceneDelegate"
+    dependencies:
+      - framework: Vendor/OpenJDK.xcframework
+        embed: false
+      - package: MMKV
+        product: MMKV
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.farees.youshiki
+        PRODUCT_NAME: Youshiki
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "12"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES: "AppIconRedNurse AppIconBlueNurse AppIconBunny AppIconCat AppIconSootSprites AppIconPixelBook AppIconFlowerGirl AppIconFlowerDark"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Komikku
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        OTHER_LDFLAGS: "-lc++ -lz -liconv -Wl,-u,_loadfunctions -Wl,-all_load -Wl,-export_dynamic"
+        HEADER_SEARCH_PATHS: "$(SRCROOT)/Vendor/OpenJDK.xcframework/ios-arm64/Headers"
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        ENABLE_DEBUG_DYLIB: NO
+        STRIP_STYLE: non-global
+        SWIFT_OBJC_BRIDGING_HEADER: Youshiki/Youshiki-Bridging-Header.h
+        SWIFT_EMIT_LOC_STRINGS: NO

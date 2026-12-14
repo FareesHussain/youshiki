@@ -1,0 +1,19 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 15 nodes
+@e1 [application] "Tachimanga"
+@e2 [navigation-bar] "Back"
+@e3 [button] "Back"
+@e4 [other] "Bottom Toolbar"
+@e5 [scroll-area] [scrollable]
+@e6 [other] "Classic"
+@e7 [button] "Classic"
+@e8 [button] "Compact"
+@e9 [button] "Custom"
+@e10 [other] "3
+12"
+@e11 [button] "Bookmarked"
+@e12 [button] "Settings"
+@e13 [button] "Previous chapter"
+@e14 [other] "25%"
+@e15 [button] "Next chapter"

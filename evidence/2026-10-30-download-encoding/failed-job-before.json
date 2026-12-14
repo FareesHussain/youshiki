@@ -1,0 +1,7 @@
+{
+  "id": "eu.kanade.tachiyomi.extension.all.kiutaku#0\u001f/4503",
+  "state": "failed",
+  "error": "20 of 20 pages did not download. java.lang.IllegalArgumentException: relativePath is not a valid path: Kiutaku/Sweetie Fox \u2013 Chel _mitaku.net_/Page 1_22f110_tmp/002.part\ncause:  java.nio.file.InvalidPathException: Malformed input or input contains unmappable characters: Kiutaku/Sweetie Fox \u2013 Chel _mitaku.net_/Page 1_22f110_tmp/002.part",
+  "completedPages": 0,
+  "totalPages": 20
+}

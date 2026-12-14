@@ -1,0 +1,200 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "hittable": false,
+        "enabled": true,
+        "depth": 0,
+        "index": 0,
+        "label": "Tachimanga",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 414,
+          "height": 896
+        },
+        "type": "Application",
+        "ref": "e1"
+      },
+      {
+        "hittable": true,
+        "enabled": true,
+        "parentIndex": 0,
+        "depth": 1,
+        "index": 1,
+        "label": "Require unlock\nOff",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 414,
+          "height": 896
+        },
+        "type": "Other",
+        "ref": "e2"
+      },
+      {
+        "enabled": true,
+        "label": "Back",
+        "hittable": true,
+        "type": "NavigationBar",
+        "depth": 4,
+        "parentIndex": 1,
+        "index": 2,
+        "rect": {
+          "x": 0,
+          "y": 48,
+          "width": 414,
+          "height": 56
+        },
+        "ref": "e3"
+      },
+      {
+        "enabled": true,
+        "label": "Back",
+        "hittable": true,
+        "type": "Button",
+        "depth": 5,
+        "parentIndex": 2,
+        "index": 3,
+        "rect": {
+          "x": 24,
+          "y": 52,
+          "width": 36,
+          "height": 36
+        },
+        "ref": "e4"
+      },
+      {
+        "enabled": true,
+        "label": "Security",
+        "hittable": true,
+        "type": "Other",
+        "depth": 4,
+        "parentIndex": 1,
+        "index": 4,
+        "rect": {
+          "x": 0,
+          "y": 48,
+          "width": 414,
+          "height": 56
+        },
+        "ref": "e5"
+      },
+      {
+        "enabled": true,
+        "hittable": true,
+        "type": "ScrollView",
+        "depth": 2,
+        "parentIndex": 1,
+        "index": 5,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 414,
+          "height": 896
+        },
+        "ref": "e6"
+      },
+      {
+        "enabled": true,
+        "label": "Require unlock\nOff",
+        "hittable": true,
+        "type": "Button",
+        "depth": 2,
+        "parentIndex": 1,
+        "index": 6,
+        "rect": {
+          "height": 72,
+          "y": 104,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e7"
+      },
+      {
+        "value": "0",
+        "enabled": true,
+        "label": "Incognito mode\nPauses reading history",
+        "hittable": true,
+        "type": "Switch",
+        "depth": 3,
+        "parentIndex": 1,
+        "index": 7,
+        "rect": {
+          "height": 72,
+          "y": 192,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e8"
+      },
+      {
+        "enabled": true,
+        "label": "Secure screen\nOff",
+        "hittable": true,
+        "type": "Button",
+        "depth": 2,
+        "parentIndex": 1,
+        "index": 8,
+        "rect": {
+          "height": 72,
+          "y": 280,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e9"
+      },
+      {
+        "enabled": true,
+        "label": "Secure screen hides app contents when switching apps",
+        "hittable": true,
+        "type": "StaticText",
+        "depth": 2,
+        "parentIndex": 1,
+        "index": 9,
+        "rect": {
+          "height": 48,
+          "y": 352,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e10"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 10,
+      "totalNodeCount": 10,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 250.25606155395508,
+        "presentationMs": 0.4709959030151367
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 179,
+        "p50Ms": 427,
+        "p95Ms": 513,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 179
+        }
+      }
+    },
+    "refsGeneration": 626438
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/apks/all.kemono.apk",
+    "sha256": "1dc5026075273ec45b817d2d0bdca2657d1f687d71b5ec51fee05ce7b368783c",
+    "bytes": 74143,
+    "package": "eu.kanade.tachiyomi.extension.all.kemono",
+    "versionName": "1.4.24",
+    "versionCode": 24,
+    "minSdk": 21,
+    "targetSdk": 34,
+    "factory": ".Kemono",
+    "extensionLib": null,
+    "contentWarning": null,
+    "signatureSchemes": [
+      "v1",
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "1dc5026075273ec45b817d2d0bdca2657d1f687d71b5ec51fee05ce7b368783c"
+  },
+  "conversion": {
+    "dexClasses": 66,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=161 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "abd07c248e1f19a711b50298c72894a3f01949140ecc24b8e1a5254d094ad477",
+    "jarBytes": 116644
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.kemono.Kemono",
+      "name": "Kemono",
+      "lang": "all",
+      "id": 2011050813940802605,
+      "baseUrl": "https://kemono.cr"
+    }
+  ],
+  "search": {
+    "query": "fanbox",
+    "count": 42,
+    "hasNextPage": false,
+    "first": [
+      "黒月@FANBOX | /fanbox/user/515040",
+      "Murata_san_FANBOX | /patreon/user/94191980",
+      "fanbox7bshiki | /fanbox/user/1305019",
+      "小白天FANBOX | /fanbox/user/79281725",
+      "hayabusa-fanbox | /fanbox/user/4546023",
+      "AIde(エイド)🔞FANBOX | /fanbox/user/87582461",
+      "MACHI@Fanbox/Patreon | /gumroad/user/8734481294487",
+      "秘密倶楽部 舞花 PIXIV FANBOX支部（黒舞花） | /fanbox/user/167486",
+      "うらら Urara（３Dふたなり共和国） Fanbox | /fanbox/user/19883307",
+      "LogonisFANBOX | /fanbox/user/25139818"
+    ]
+  },
+  "details": {
+    "title": "黒月@FANBOX",
+    "url": "/fanbox/user/515040",
+    "author": "Pixiv Fanbox",
+    "artist": "",
+    "status": 0,
+    "genres": "",
+    "description": "You can change how many posts to load in the extension preferences."
+  },
+  "chapters": {
+    "count": 49,
+    "first": [
+      {
+        "name": "新しい立ち絵システム完成！The new character standing illustration system is complete!",
+        "url": "/fanbox/user/515040/post/11405525",
+        "number": -2.0,
+        "dateUpload": 1771025711000
+      },
+      {
+        "name": "謹賀新年！エッチな絵１００点～",
+        "url": "/fanbox/user/515040/post/11171181",
+        "number": -2.0,
+        "dateUpload": 1767232179000
+      },
+      {
+        "name": "【Abyss】ハロウィーン2025",
+        "url": "/fanbox/user/515040/post/10949284",
+        "number": -2.0,
+        "dateUpload": 1763956800000
+      },
+      {
+        "name": "ハロウィンチャレンジ!",
+        "url": "/fanbox/user/515040/post/10815884",
+        "number": -2.0,
+        "dateUpload": 1761789600000
+      },
+      {
+        "name": "Xmas Gifts",
+        "url": "/fanbox/user/515040/post/10749061",
+        "number": -2.0,
+        "dateUpload": 1760637677000
+      },
+      {
+        "name": "ビーチプレイ ・ Beach Play",
+        "url": "/fanbox/user/515040/post/10670618",
+        "number": -2.0,
+        "dateUpload": 1759453200000
+      },
+      {
+        "name": "自販機前",
+        "url": "/fanbox/user/515040/post/10670557",
+        "number": -2.0,
+        "dateUpload": 1759363200000
+      },
+      {
+        "name": "堕楽の都・Fallen City",
+        "url": "/fanbox/user/515040/post/10607129",
+        "number": -2.0,
+        "dateUpload": 1758424818000
+      },
+      {
+        "name": "😎",
+        "url": "/fanbox/user/515040/post/10568338",
+        "number": -2.0,
+        "dateUpload": 1757787520000
+      },
+      {
+        "name": "Discordチャンネル再開",
+        "url": "/fanbox/user/515040/post/10567887",
+        "number": -2.0,
+        "dateUpload": 1757787431000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "新しい立ち絵システム完成！The new character standing illustration system is complete!",
+    "count": 2,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/3e/d4/3ed42cc50baba511902786a9c67120f7af5db2b1815be77e670f9f2225014eca.jpg?f=MmHlROHLag0V17bVCMSdr3XT.jpeg"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://kemono.cr/data/62/3b/623b7b2d4bc0934c220f155e2010c3b2e4b78dc22bed5bcc5929d0241fdffe6e.jpg?f=szX7bNASFBeSPY3EhIadFMl9.jpeg"
+      }
+    ]
+  },
+  "error": "java.io.IOException: Connect timed out",
+  "durationMs": 58454
+}

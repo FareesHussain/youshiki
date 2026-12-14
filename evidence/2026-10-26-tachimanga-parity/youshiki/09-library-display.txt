@@ -1,0 +1,35 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 30 visible nodes
+Detected an overly complex or slow accessibility tree. Fell back to the tree snapshot backend. It is OK to continue; use --json to inspect snapshotQuality.reason if you need recovery details.
+@e1 [application] "Youshiki"
+@e2 [window] "Apply"
+@e3 [scroll-area] "Close" [scrollable]
+  [content below scroll-area hidden]
+@e4 [other] "Close"
+@e5 [button] "Close"
+@e6 [text] "Library"
+@e7 [scroll-area] "Display" [scrollable]
+@e8 [cell] "Display"
+@e9 [button] "Display" [selected]
+@e10 [button] "Filter"
+@e11 [other] "LAYOUT"
+@e12 [scroll-area] "Grid" [scrollable]
+@e13 [cell] "Grid"
+@e14 [button] "Grid"
+@e15 [button] "Comfortable grid" [selected]
+@e16 [button] "Cover only grid"
+@e17 [button] "List"
+@e18 [button] "Items per row, Columns in the library, 4"
+@e19 [text] "SORT"
+@e20 [button] "Sort by, Order inside a category, Last update"
+@e21 [button] "Direction, Ascending or descending, Ascending"
+@e22 [text] "BADGES"
+@e23 [button] "Unread chapters"
+@e24 [switch] "Unread chapters"
+@e25 [button] "Downloaded chapters"
+@e26 [switch] "Downloaded chapters"
+@e27 [button] "Local source"
+@e28 [switch] "Local source"
+@e29 [other] "Apply"
+@e30 [button] "Apply"

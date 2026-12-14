@@ -1,0 +1,43 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.metarthunter/106003/install-6322377211336903387/extension.apk",
+    "sha256": "9fbc2f2631f2b3a661b7c2ed79f2a8dd7093c81bd592c22ed11238d7b811c052",
+    "bytes": 42655,
+    "package": "eu.kanade.tachiyomi.extension.all.metarthunter",
+    "versionName": "1.6.3",
+    "versionCode": 106003,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "9fbc2f2631f2b3a661b7c2ed79f2a8dd7093c81bd592c22ed11238d7b811c052"
+  },
+  "conversion": {
+    "dexClasses": 27,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=90 patchedSites=5 patchedClasses=3 ctorsAdded=5",
+    "jarSha256": "274885b39167d71b670794af56948723be33fab70af8fd3b594cefce1e076edc",
+    "jarBytes": 47842
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "Metart Hunter",
+      "lang": "all",
+      "id": 3567512546321944475,
+      "baseUrl": "https://www.metarthunter.com"
+    }
+  ],
+  "error": "java.io.IOException: https://www.metarthunter.com/search/post/a/mpage/1/",
+  "durationMs": 1518
+}

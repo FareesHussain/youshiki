@@ -1,0 +1,153 @@
+Note: /Users/farees/dev/indie/youshiki/engine/src/main/java/app/youshiki/Engine.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+[compat] apk=/tmp/ext/mangadex-1.6.0.apk
+[compat] apkSha256=12fde77601d48c8b231340694db8446fba5a555ced4109b231c9d2e3000915fb bytes=98014
+[compat] package=eu.kanade.tachiyomi.extension.all.mangadex version=1.6.0 code=106000 minSdk=26 targetSdk=37 factory=keiyoushi.source.Generated extensionLib={4:1070386381} contentWarning=1
+[compat] signature verified schemes=[v2] signerSha256=9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2
+[compat] apkSha256After=12fde77601d48c8b231340694db8446fba5a555ced4109b231c9d2e3000915fb
+[compat] dexClasses=138 dex2jar=/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work/dex2jar.jar extensionJar=/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work/extension.jar jarSha256=da3d33453328bce4a2a6fc390ff6aa1b14f1535c1f1e728c10f74b0a895d6347
+[compat] repair dexSites=636 patchedSites=79 patchedClasses=66 ctorsAdded=62
+[compat] source name=MangaDex lang=af id=4638673959522768501 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=sq id=987803387023224960 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=ar id=3339599426223341161 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=az id=9127464796236242233 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=eu id=1553736397938752611 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=be id=3601180820582582605 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=bn id=4150470519566206911 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=bg id=5463447640980279236 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=my id=1347402746269051958 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=ca id=5860541308324630662 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=zh-Hans id=5148895169070562838 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=zh-Hant id=1493666528525752601 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=cv id=2072928884077964642 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=hr id=8548374501079910130 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=cs id=3578612018159256808 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=da id=425785191804166217 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=nl id=6750440049024086587 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=en id=2499283573021220255 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=eo id=2819252027406613931 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=et id=8773024089257004344 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=fil id=8578871918181236609 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=fi id=8254121249433835847 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=fr id=4505830566611664829 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=ka id=8952567078513962586 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=de id=5098537545549490547 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=el id=3260701926561129943 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=he id=1424273154577029558 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=hi id=6840513937945146538 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=hu id=4284949320785450865 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=ga id=3686775439235747344 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=id id=3807502156582598786 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=it id=1952071260038453057 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=ja id=1411768577036936240 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=jv id=1573550798452063564 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=kk id=8884149958776527952 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=ko id=3285208643537017688 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=la id=764587568075398530 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=lt id=737986167355114438 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=ms id=1471784905273036181 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=mn id=5967745367608513818 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=ne id=954368055061084457 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=no id=4872213291993424667 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=fa id=3781216447842245147 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=pl id=8033579885162383068 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=pt-BR id=2655149515337070132 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=pt id=5189216366882819742 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=ro id=4774459486579224459 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=ru id=2098905203823335614 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=sr id=3507378005483435886 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=sk id=2875503798326600410 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=es-419 id=4938773340256184018 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=es id=6400665728063187402 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=sv id=1145824452519314725 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=ta id=4273071356706429527 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=te id=6886894829142702925 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=th id=1713554459881080228 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=tr id=3846770256925560569 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=uk id=5779037855201976894 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=ur id=72800122520214493 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=uz id=2838715564514827672 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] source name=MangaDex lang=vi id=9194073792736219759 class=eu.kanade.tachiyomi.extension.all.mangadex.MangaDex
+[compat] chosen=MangaDex (en)
+[compat] filterList=FilterList(list=[f2@be8a1c92, c2@f59dbd34, c2@452f7cd7, c2@e05caad5, c2@7345bde0, h2@4c5d372, d2@2d4c3a8d, c2@5cf0f14a, c2@bdf94e82, c2@bf906307, c2@c6b3617b, c2@444ab549])
+kotlin-logging: initializing... active logger factory: Slf4jLoggerFactory
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.squareup.zstd.Zstd__JvmZstdKt in an unnamed module (file:/private/tmp/youshiki-suwayomi.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+22:39:15.540 [OkHttp https://api.mangadex.org/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- --> GET https://api.mangadex.org/manga?limit=20&offset=0&includes%5B%5D=cover_art&title=yuri&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&order%5Brelevance%5D=desc&includedTagsMode=AND&excludedTagsMode=OR h2
+22:39:15.756 [OkHttp https://api.mangadex.org/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- <-- 200 https://api.mangadex.org/manga?limit=20&offset=0&includes%5B%5D=cover_art&title=yuri&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&order%5Brelevance%5D=desc&includedTagsMode=AND&excludedTagsMode=OR (214ms, 12586-byte body)
+[compat] search count=20 hasNext=true
+[compat] manga Yuri!!! on Ice - Rinya's Summer Vacation 2019 | /manga/656ba3ec-f35a-46a5-936f-84661402a015
+[compat] manga Yuri!!! on Ice - Rinya's Summer Vacation (Doujinshi) | /manga/6def4767-6bf0-40dc-9fd1-f05c125fec6d
+[compat] manga Crimson Yuri Party | /manga/bdd49926-b65c-444b-a0c2-0a51eefe96cf
+[compat] manga Yuri!!! on Ice - Watashi no atarashiku dekita otouto wa totemo kawaidesu! (Doujinshi) | /manga/bc81b92a-19b5-4927-b13d-aab80da5a8b0
+[compat] manga Yuri!!! on Ice - Bokura no Isshuukan (Doujinshi) | /manga/a8fda502-47a7-412e-9769-9614fb3626eb
+[compat] manga Yuri!!! on ICE - A Promise to God (Doujinshi) | /manga/679a4ddd-df16-4e7a-bed6-04be85031423
+[compat] manga Yuribara-TS Yuri is a rose! | /manga/1e947c52-7a55-42b0-b6ec-b13a8dfb0d26
+[compat] manga Yuri!!! on Ice - Hasetsu's Troublemaker (Doujinshi) | /manga/9be884bf-f788-44f4-9d8f-3748e55ad76f
+22:39:15.842 [OkHttp https://api.mangadex.org/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- --> GET https://api.mangadex.org/manga/656ba3ec-f35a-46a5-936f-84661402a015?includes%5B%5D=cover_art&includes%5B%5D=author&includes%5B%5D=artist h2
+22:39:15.846 [OkHttp https://api.mangadex.org/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- --> GET https://api.mangadex.org/manga/656ba3ec-f35a-46a5-936f-84661402a015/feed?includes%5B%5D=scanlation_group&includes%5B%5D=user&limit=500&offset=0&translatedLanguage%5B%5D=en&order%5Bvolume%5D=desc&order%5Bchapter%5D=desc&includeFuturePublishAt=0&includeEmptyPages=0&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica&contentRating%5B%5D=pornographic&includeUnavailable=0 h2
+22:39:15.893 [OkHttp https://api.mangadex.org/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- <-- 200 https://api.mangadex.org/manga/656ba3ec-f35a-46a5-936f-84661402a015?includes%5B%5D=cover_art&includes%5B%5D=author&includes%5B%5D=artist (51ms, 1527-byte body)
+22:39:15.906 [main] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- --> GET https://api.mangadex.org/manga/656ba3ec-f35a-46a5-936f-84661402a015/aggregate?translatedLanguage[]=en h2
+22:39:16.029 [OkHttp https://api.mangadex.org/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- <-- 200 https://api.mangadex.org/manga/656ba3ec-f35a-46a5-936f-84661402a015/feed?includes%5B%5D=scanlation_group&includes%5B%5D=user&limit=500&offset=0&translatedLanguage%5B%5D=en&order%5Bvolume%5D=desc&order%5Bchapter%5D=desc&includeFuturePublishAt=0&includeEmptyPages=0&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica&contentRating%5B%5D=pornographic&includeUnavailable=0 (182ms, unknown-length body)
+22:39:16.690 [main] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- <-- 200 https://api.mangadex.org/manga/656ba3ec-f35a-46a5-936f-84661402a015/aggregate?translatedLanguage[]=en (783ms, 149-byte body)
+[compat] emptyChaptersResults=0
+[compat] details title=Yuri!!! on Ice - Rinya's Summer Vacation 2019 author=Kodaka Kazuma, K2Company (Circle) artist=Kodaka Kazuma, K2Company (Circle) status=2 genres=Doujinshi, Oneshot, Boy's Love, Japanese
+[compat] chapters=1
+[compat] chapter Oneshot url=/chapter/5313dccf-788c-497f-a45d-11ea0341b822
+22:39:16.709 [OkHttp https://api.mangadex.org/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- --> GET https://api.mangadex.org/at-home/server/5313dccf-788c-497f-a45d-11ea0341b822 h2
+22:39:17.024 [OkHttp https://api.mangadex.org/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- <-- 200 https://api.mangadex.org/at-home/server/5313dccf-788c-497f-a45d-11ea0341b822 (315ms, unknown-length body)
+[compat] pages=12 chapter=Oneshot
+[compat] page index=0 image=/data/3cf1ee70777d40533df059167100bc07/1-87b100d534f3e9a280a21066983474ea697be95e80e971b0bbad1caa3266cf18.jpg
+[compat] page index=1 image=/data/3cf1ee70777d40533df059167100bc07/2-ac42def8e9b21349e587fb915eea46577fe8a3fd4ffc201582c4dc7b295b3cbe.jpg
+[compat] page index=2 image=/data/3cf1ee70777d40533df059167100bc07/3-310dfa0ecbc6c7c87619c50f230c03565d322181cccebc3efb45167f39c40a93.jpg
+[compat] page index=3 image=/data/3cf1ee70777d40533df059167100bc07/4-5aad5017447782fea5f0e128d3a443205fb0907ceb42abb5fbcec445361e4a70.jpg
+[compat] page index=4 image=/data/3cf1ee70777d40533df059167100bc07/5-a18241896224dccfbb9a599eaae0ad83931f897fdc779f979908a749ec213ae6.jpg
+22:39:17.104 [OkHttp https://cmdxd98sb0x3yprd.mangadex.network/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- --> GET https://cmdxd98sb0x3yprd.mangadex.network/data/3cf1ee70777d40533df059167100bc07/1-87b100d534f3e9a280a21066983474ea697be95e80e971b0bbad1caa3266cf18.jpg h2
+22:39:17.166 [OkHttp https://cmdxd98sb0x3yprd.mangadex.network/...] DEBUG eu.kanade.tachiyomi.network.NetworkHelper -- <-- 200 https://cmdxd98sb0x3yprd.mangadex.network/data/3cf1ee70777d40533df059167100bc07/1-87b100d534f3e9a280a21066983474ea697be95e80e971b0bbad1caa3266cf18.jpg (62ms, 320806-byte body)
+[compat] image status=200 url=https://cmdxd98sb0x3yprd.mangadex.network/data/3cf1ee70777d40533df059167100bc07/1-87b100d534f3e9a280a21066983474ea697be95e80e971b0bbad1caa3266cf18.jpg
+[compat] image request headers:
+Referer: https://mangadex.org/
+Origin: https://mangadex.org
+User-Agent: Tachiyomi null
+Extra: Android/null Tachiyomi/2.4.2366 MangaDex/1.6.0 Keiyoushi
+Cache-Control: max-age=600
+Accept-Encoding: br, gzip, zstd
+[compat] image response headers:
+date: Mon, 26 Oct 2026 17:09:17 GMT
+content-type: image/jpeg
+content-length: 320806
+last-modified: Thu, 09 Jan 2025 14:55:53 GMT
+etag: "677fe379-4e526"
+cache-control: public, max-age=604800, immutable
+accept-ranges: bytes
+vary: Origin, Referer
+allow: GET, OPTIONS
+access-control-allow-credentials: true
+access-control-allow-headers: *
+access-control-allow-origin: https://mangadex.org
+access-control-allow-methods: GET, OPTIONS
+access-control-expose-headers: https://mangadex.org
+timing-allow-origin: https://mangadex.org
+server: cloudflare
+via: HTTP/1.1 AS-SOUTHEAST-S1x2
+x-request-id: 01a178fb-fa38-72e7-8220-ea6369686c80
+permissions-policy: fullscreen=(self)
+referrer-policy: strict-origin
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+x-frame-options: DENY
+cross-origin-embedder-policy: unsafe-none
+cross-origin-opener-policy: same-origin-allow-popups
+cross-origin-resource-policy: cross-origin
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+age: 3415
+cf-cache-status: HIT
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=1gECtvr8IEL1rfxkP9zTk9wMXRCVWCigFTR30%2FT3Zt6AFsb6SzP0laf1MgAMCdzxvHAUYt8KH9WVz%2FLtbcNuM7S0nbKXoJSfK4NzLQc6UyrGNOjf1N0UFet2%2FZ04wdEDA1YwPqSeD2b%2Bb7fqSabMJAjTvLGURQQuaVYWBY7gLw%3D%3D"}]}
+cf-ray: a50b115e29932476-MAA
+[compat] image bytes=320806 sha256=87b100d534f3e9a280a21066983474ea697be95e80e971b0bbad1caa3266cf18 path=/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work/image.bin
+[compat] cookies=[]
+[compat] report=/Users/farees/dev/indie/youshiki/evidence/2026-10-26-engine-repair/work/report.json

@@ -1,0 +1,32 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 19 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Categories"
+@e3 [navigation-bar] "Back"
+@e4 [button] "Back"
+@e5 [other] "Library"
+@e6 [scroll-area] [scrollable]
+@e7 [button] "Edit Category
+0 categories"
+@e8 [button] "Default category
+Always ask"
+@e9 [text] "Display"
+@e10 [button] "Display Mode
+Grid"
+@e11 [other] "Items per row
+2"
+@e12 [button] "Badges"
+@e13 [text] "Update"
+@e14 [button] "Skip updating titles
+With unread chapters, That haven't been read, With completed status"
+@e15 [button] "Excluded categories
+None"
+@e16 [button] "Updates continue in background
+Disable"
+@e17 [switch] "Automatic refresh
+Check for new chapters when viewing the title."
+@e18 [switch] "Automatically refresh metadata
+Check for new metadata when updating library."
+@e19 [button] "Refresh library covers
+Fetch covers again from source."

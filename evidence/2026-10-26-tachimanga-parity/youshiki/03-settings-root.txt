@@ -1,0 +1,19 @@
+Page: app.farees.youshiki
+App: app.farees.youshiki
+Snapshot: 16 nodes
+@e1 [application] "Youshiki"
+@e2 [button] "Back"
+@e3 [text] "Settings"
+@e4 [button] "Search settings"
+@e5 [scroll-area] "Appearance, Theme, date & time format" [scrollable]
+@e6 [other] [same label as parent]
+@e7 [button] "settings.group.appearance"
+@e8 [button] "Library, Categories, global update, chapter swipe"
+@e9 [button] "Reader, Reading mode, display, navigation"
+@e10 [button] "Downloads, Automatic download, download ahead"
+@e11 [button] "Tracking, One-way progress sync, enhanced sync"
+@e12 [button] "Browse, Sources, extensions, global search"
+@e13 [button] "Data and storage, Manual & automatic backups, storage space"
+@e14 [button] "Security and privacy, App lock, secure screen"
+@e15 [button] "Advanced, Dump crash logs, battery optimizations"
+@e16 [button] "About, Version, licenses, privacy, help"

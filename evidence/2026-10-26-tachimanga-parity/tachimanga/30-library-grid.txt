@@ -1,0 +1,23 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 18 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Tab Bar"
+@e3 [other] "Filter"
+@e4 [navigation-bar] "Filter"
+@e5 [button] "Filter"
+@e6 [button] "Search"
+@e7 [button] "More"
+@e8 [other] "Library"
+@e9 [button] "Sync Settings"
+@e10 [other] "ಥ_ಥ
+Your library is empty.
+Add manga from the browse tab."
+@e11 [button] "Browse"
+@e12 [tab-bar] "Tab Bar"
+@e13 [other] "Library"
+@e14 [button] "Library" [selected]
+@e15 [button] "Updates"
+@e16 [button] "Browse"
+@e17 [button] "History"
+@e18 [button] "More"

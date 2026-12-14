@@ -1,0 +1,13 @@
+2026-12-14 UI fix pass verification (coordinator)
+Build: xcodebuild Debug generic/platform=iOS derivedDataPath build/dd-verify
+  build-1: FAILED 1 error — YKReaderEffects.swift:180 tuple member rect
+  fix: labelled tuple type on result array in YKReaderImageTiling.tiles
+  build-2: BUILD SUCCEEDED
+Warnings: 993 total = 992 libdevice.a ld warnings + 1 AppIntents metadata
+  Matches known pre-existing baseline; 0 warnings in files changed today.
+ui-lint: clean exit 0 (both ios-harness paths)
+ReaderBehaviorCheck: 235 checks passed, exit 0
+Device: iPhone 11 00008030-001524113E51402E = available (paired), NOT connected.
+  iPhone 15 00008120-001229E11AC2601E = connected (TF9, user reading from it).
+  Per instructions: did NOT install over iPhone 15. No simulator gate. No screenshots.
+No commit, no TestFlight upload.

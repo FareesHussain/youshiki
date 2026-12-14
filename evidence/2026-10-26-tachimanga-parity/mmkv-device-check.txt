@@ -1,0 +1,18 @@
+MMKV preference store — device check
+Date: 2026-10-26 11:25 (Asia/Kolkata)
+Device: iPhone 11, UDID 00008030-001524113E51402E
+Build: Debug, app.farees.youshiki 1.0 (1), MMKV 2.4.3 (exactVersion)
+
+Install: devicectl install over the existing app. No uninstall, no data reset.
+Launch: devicectl process launch --terminate-existing. The app reached Library with the owner data.
+
+Store:
+- Path: Library/Application Support/Youshiki/Preferences/preferences (16 KB) plus preferences.crc.
+- Migration marker `meta.migrated_from_userdefaults.v1`: present.
+- `yk.*` keys in the store: 25 unique.
+- `yk.*` keys in the UserDefaults plist snapshot: 25.
+- The key sets match, so the one-time copy completed.
+
+Observed values that came from the old store: Catppuccin dark theme, four-column library, the 24-entry library and its covers render after launch.
+
+Pending on-device checks: a write through the UI and a relaunch, one backup export/restore, the corrupt-store path.

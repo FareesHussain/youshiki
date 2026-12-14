@@ -1,0 +1,13 @@
+{
+  "title": "Manga",
+  "description": "Newest chapters from cbz2xtch",
+  "browse": {
+    "url": "http://MAC-IP:8080/index.json",
+    "fields": { "author": "author", "url": "url" }
+  },
+  "download": {
+    "url": "http://MAC-IP:8080/{url}",
+    "dest_dir": "/Manga",
+    "filename": "{author} - {title}.xtch"
+  }
+}

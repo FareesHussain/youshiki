@@ -1,0 +1,501 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.cosplaytele/106000/install-11342025318104058507/extension.apk",
+    "sha256": "07597dfeae98751f8f0488e519f4ac10420d32e4fcf5b245ed3ebd70b2165b02",
+    "bytes": 48743,
+    "package": "eu.kanade.tachiyomi.extension.all.cosplaytele",
+    "versionName": "1.6.0",
+    "versionCode": 106000,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "07597dfeae98751f8f0488e519f4ac10420d32e4fcf5b245ed3ebd70b2165b02"
+  },
+  "conversion": {
+    "dexClasses": 38,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=112 patchedSites=11 patchedClasses=10 ctorsAdded=11",
+    "jarSha256": "13af356326ecbeaebd1ef467c035e374743ac247aeb0f17727fcb10606342460",
+    "jarBytes": 61167
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "CosplayTele",
+      "lang": "all",
+      "id": 7395748658970167454,
+      "baseUrl": "https://cosplaytele.com"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 12,
+    "hasNextPage": true,
+    "first": [
+      "Byoru (ビョル) cosplay Promeia – Zenless Zone Zero “77 photos and 23 videos” | /promeia-2/",
+      "筱田甜 (xiaotiantian617) cosplay Columbina – Genshin Impact “126 photos and 2 videos” | /columbina-7/",
+      "Umeko J cosplay Cantarella – Wuthering Waves “79 photos and 7 videos” | /cantarella-5/",
+      "Tokar 浵卡 (laurus0711) cosplay Hiyuki – Wuthering Waves “12 photos and 1 video” | /hiyuki-4/",
+      "徐婉 (seo_ahn) – Masturbation “20 photos and 1 video” | /masturbation-20/",
+      "嫩小兔 (nenxiaotu) cosplay Cartethyia – Wuthering Waves “24 photos and 1 video” | /cartethyia-9/",
+      "Unknown Cosplayer cosplay Moria Luluka – Pretty Cure “24 photos and 1 video” | /moria-luluka/",
+      "山崎怜Rei cosplay Alya – Alya Sometimes Hides Her Feelings in Russian “94 photos and 8 videos” | /alya-9/",
+      "Bangni邦尼 cosplay W – Arknights “117 photos and 1 video” | /w-2/",
+      "Tiny Asa アサ (tiny.asababy) cosplay Lynae – Wuthering Waves “59 photos and 1 video” | /lynae-10/"
+    ]
+  },
+  "details": {
+    "title": "Byoru (ビョル) cosplay Promeia – Zenless Zone Zero “77 photos and 23 videos”",
+    "url": "/promeia-2/",
+    "author": "",
+    "artist": "",
+    "status": 2,
+    "genres": "Byoru (ビョル), Zenless Zone Zero, Byoru (ビョル), Cosplay Ero, Cosplay Game, Video Cosplay, Zenless Zone Zero",
+    "description": "Byoru (ビョル) cosplay Promeia – Zenless Zone Zero “77 photos and 23 videos”"
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "Gallery",
+        "url": "/promeia-2/",
+        "number": -1.0,
+        "dateUpload": 1793039400000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Gallery",
+    "count": 77,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-1_result.webp"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-2_result.webp"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-3_result.webp"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-4_result.webp"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-5_result.webp"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-6_result.webp"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-7_result.webp"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-8_result.webp"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-9_result.webp"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-10_result.webp"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-11_result.webp"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-12_result.webp"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-13_result.webp"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-14_result.webp"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-15_result.webp"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-16_result.webp"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-17_result.webp"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-18_result.webp"
+      },
+      {
+        "index": 18,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-19_result.webp"
+      },
+      {
+        "index": 19,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-20_result.webp"
+      },
+      {
+        "index": 20,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-21_result.webp"
+      },
+      {
+        "index": 21,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-22_result.webp"
+      },
+      {
+        "index": 22,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-23_result.webp"
+      },
+      {
+        "index": 23,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-24_result.webp"
+      },
+      {
+        "index": 24,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-25_result.webp"
+      },
+      {
+        "index": 25,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-26_result.webp"
+      },
+      {
+        "index": 26,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-27_result.webp"
+      },
+      {
+        "index": 27,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-28_result.webp"
+      },
+      {
+        "index": 28,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-29_result.webp"
+      },
+      {
+        "index": 29,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-30_result.webp"
+      },
+      {
+        "index": 30,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-31_result.webp"
+      },
+      {
+        "index": 31,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-32_result.webp"
+      },
+      {
+        "index": 32,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-33_result.webp"
+      },
+      {
+        "index": 33,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-34_result.webp"
+      },
+      {
+        "index": 34,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-35_result.webp"
+      },
+      {
+        "index": 35,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-36_result.webp"
+      },
+      {
+        "index": 36,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-37_result.webp"
+      },
+      {
+        "index": 37,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-38_result.webp"
+      },
+      {
+        "index": 38,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-39_result.webp"
+      },
+      {
+        "index": 39,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-40_result.webp"
+      },
+      {
+        "index": 40,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-41_result.webp"
+      },
+      {
+        "index": 41,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-42_result.webp"
+      },
+      {
+        "index": 42,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-43_result.webp"
+      },
+      {
+        "index": 43,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-44_result.webp"
+      },
+      {
+        "index": 44,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-45_result.webp"
+      },
+      {
+        "index": 45,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-46_result.webp"
+      },
+      {
+        "index": 46,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-47_result.webp"
+      },
+      {
+        "index": 47,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-48_result.webp"
+      },
+      {
+        "index": 48,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-49_result.webp"
+      },
+      {
+        "index": 49,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-50_result.webp"
+      },
+      {
+        "index": 50,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-51_result.webp"
+      },
+      {
+        "index": 51,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-52_result.webp"
+      },
+      {
+        "index": 52,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-53_result.webp"
+      },
+      {
+        "index": 53,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-54_result.webp"
+      },
+      {
+        "index": 54,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-55_result.webp"
+      },
+      {
+        "index": 55,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-56_result.webp"
+      },
+      {
+        "index": 56,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-57_result.webp"
+      },
+      {
+        "index": 57,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-58_result.webp"
+      },
+      {
+        "index": 58,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-59_result.webp"
+      },
+      {
+        "index": 59,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-60_result.webp"
+      },
+      {
+        "index": 60,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-61_result.webp"
+      },
+      {
+        "index": 61,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-62_result.webp"
+      },
+      {
+        "index": 62,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-63_result.webp"
+      },
+      {
+        "index": 63,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-64_result.webp"
+      },
+      {
+        "index": 64,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-65_result.webp"
+      },
+      {
+        "index": 65,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-66_result.webp"
+      },
+      {
+        "index": 66,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-67_result.webp"
+      },
+      {
+        "index": 67,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-68_result.webp"
+      },
+      {
+        "index": 68,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-69_result.webp"
+      },
+      {
+        "index": 69,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-70_result.webp"
+      },
+      {
+        "index": 70,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-71_result.webp"
+      },
+      {
+        "index": 71,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-72_result.webp"
+      },
+      {
+        "index": 72,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-73_result.webp"
+      },
+      {
+        "index": 73,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-74_result.webp"
+      },
+      {
+        "index": 74,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-75_result.webp"
+      },
+      {
+        "index": 75,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-76_result.webp"
+      },
+      {
+        "index": 76,
+        "url": "",
+        "imageUrl": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-77_result.webp"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://cosplaytele.com/wp-content/uploads/2026/10/Byoru-cosplay-Promeia-Zenless-Zone-Zero-1_result.webp",
+    "bytes": 123110,
+    "sha256": "7c6e8ff4ae6cf30523ee3dc446d4732f32f2cd26dff2acc37b5683fcf8c4cdb0",
+    "path": "/tmp/extwork/eu.kanade.tachiyomi.extension.all.cosplaytele/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://cosplaytele.com/",
+      "Origin: https://cosplaytele.com",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 06:51:58 GMT",
+      "content-type: image/webp",
+      "content-length: 123110",
+      "cache-control: public, max-age=604800",
+      "expires: Tue, 03 Nov 2026 13:25:15 GMT",
+      "last-modified: Tue, 27 Oct 2026 12:21:06 GMT",
+      "accept-ranges: bytes",
+      "server: cloudflare",
+      "x-turbo-charged-by: LiteSpeed",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "age: 62802",
+      "cf-cache-status: HIT",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=hcGowreVscELySrm7famUKtgEukX0hnJUJS7%2Bambv0GIQBHF75TcFKdEpkfWPVrlfKv71BArtM1rkItZeKQJpWo1pwwYjWGArcb29UksLEpugKRRrmkJunGqlf24A7ayuyqVwPkJszY0rsT%2BlQ%3D%3D\"}]}",
+      "cf-ray: a51803da3ce20803-MAA"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 3446
+}

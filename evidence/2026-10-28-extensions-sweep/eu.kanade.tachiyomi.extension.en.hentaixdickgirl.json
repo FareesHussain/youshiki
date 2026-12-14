@@ -1,0 +1,194 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.en.hentaixdickgirl/106055/install-17170655203011417985/extension.apk",
+    "sha256": "5edf29ceaf2c8510ea8e925a30604fc8b4f6c25ba44f581e1faa435a680a6bb4",
+    "bytes": 154186,
+    "package": "eu.kanade.tachiyomi.extension.en.hentaixdickgirl",
+    "versionName": "1.6.55",
+    "versionCode": 106055,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "5edf29ceaf2c8510ea8e925a30604fc8b4f6c25ba44f581e1faa435a680a6bb4"
+  },
+  "conversion": {
+    "dexClasses": 45,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=192 patchedSites=18 patchedClasses=8 ctorsAdded=12",
+    "jarSha256": "3638feef69990c011ca084d9936d4e5aa0cd0cce2f1b9fe4993e5dd914d0e5d8",
+    "jarBytes": 171765
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "HentaiXDickgirl",
+      "lang": "en",
+      "id": 918523496924275699,
+      "baseUrl": "https://hentaixdickgirl.com"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 25,
+    "hasNextPage": true,
+    "first": [
+      "Ato | 5756",
+      "3-kai Shasei Shinai to Dame | 5810",
+      "Futanari Boukensha ga Doukeshi Goblin ni Shiborareru Yatsu | 5776",
+      "Luluhawa Futanari Beach | 5763",
+      "Toaru Neneki no Karada Dorobou | 5685",
+      "Futanari Shufu no Pakopako Tsurezuregusa 3 Kyokuri-chan de Asobo | 5700",
+      "Gold ship x Trainer | 5687",
+      "Senpai with itchy pussy has her futanari junior scrape it | 5680",
+      "Musume No Kanojo O Netoru Tanetsuke Mama | 5672",
+      "Akuochi Heroine no Futanari Chinpo ni Kanojo ga NTRte Sentouin Nisareru Hanashi | 5671"
+    ]
+  },
+  "details": {
+    "title": "Ato",
+    "url": "5756",
+    "author": "",
+    "artist": "",
+    "status": 2,
+    "genres": "G: Futanari, T: Doujinshi, Blowjob, Condom, Dickgirl On Female, Hairy, Kissing, Love Live Hasunosora Jogakuin School Idol Club, Sole Dickgirl, Sole Female",
+    "description": ""
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "Oneshot",
+        "url": "oneshot",
+        "number": -1.0,
+        "dateUpload": 1793116383473
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Oneshot",
+    "count": 14,
+    "first": [
+      {
+        "index": 0,
+        "url": "https://hentaixdickgirl.com/manga/ato/oneshot/",
+        "imageUrl": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_001.webp"
+      },
+      {
+        "index": 1,
+        "url": "https://hentaixdickgirl.com/manga/ato/oneshot/",
+        "imageUrl": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_003.webp"
+      },
+      {
+        "index": 2,
+        "url": "https://hentaixdickgirl.com/manga/ato/oneshot/",
+        "imageUrl": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_004.webp"
+      },
+      {
+        "index": 3,
+        "url": "https://hentaixdickgirl.com/manga/ato/oneshot/",
+        "imageUrl": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_005.webp"
+      },
+      {
+        "index": 4,
+        "url": "https://hentaixdickgirl.com/manga/ato/oneshot/",
+        "imageUrl": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_006.webp"
+      },
+      {
+        "index": 5,
+        "url": "https://hentaixdickgirl.com/manga/ato/oneshot/",
+        "imageUrl": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_007.webp"
+      },
+      {
+        "index": 6,
+        "url": "https://hentaixdickgirl.com/manga/ato/oneshot/",
+        "imageUrl": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_008.webp"
+      },
+      {
+        "index": 7,
+        "url": "https://hentaixdickgirl.com/manga/ato/oneshot/",
+        "imageUrl": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_009.webp"
+      },
+      {
+        "index": 8,
+        "url": "https://hentaixdickgirl.com/manga/ato/oneshot/",
+        "imageUrl": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_010.webp"
+      },
+      {
+        "index": 9,
+        "url": "https://hentaixdickgirl.com/manga/ato/oneshot/",
+        "imageUrl": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_011.webp"
+      },
+      {
+        "index": 10,
+        "url": "https://hentaixdickgirl.com/manga/ato/oneshot/",
+        "imageUrl": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_012.webp"
+      },
+      {
+        "index": 11,
+        "url": "https://hentaixdickgirl.com/manga/ato/oneshot/",
+        "imageUrl": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_013.webp"
+      },
+      {
+        "index": 12,
+        "url": "https://hentaixdickgirl.com/manga/ato/oneshot/",
+        "imageUrl": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_014.webp"
+      },
+      {
+        "index": 13,
+        "url": "https://hentaixdickgirl.com/manga/ato/oneshot/",
+        "imageUrl": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_016.webp"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://hentaixdickgirl.com/wp-content/uploads/WP-manga/data/manga_6adba91fb7835/43b2e5fac22b414d52d4ee08f049185b/PG_001.webp",
+    "bytes": 45158,
+    "sha256": "f0e236cb227bdcbca4bb3c9cf82b131631de7d129f784249a132cdefb83e9c01",
+    "path": "/tmp/extwork/eu.kanade.tachiyomi.extension.en.hentaixdickgirl/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Origin: https://hentaixdickgirl.com",
+      "Referer: https://hentaixdickgirl.com/manga/ato/oneshot/",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 06:53:05 GMT",
+      "content-type: image/webp",
+      "content-length: 45158",
+      "server: cloudflare",
+      "last-modified: Tue, 27 Oct 2026 15:13:46 GMT",
+      "etag: \"6ae0bfaa-b066\"",
+      "alt-svc: h3=\":443\"; ma=86400",
+      "strict-transport-security: max-age=31536000; includeSubdomains",
+      "x-frame-options: SAMEORIGIN",
+      "x-content-type-options: nosniff",
+      "referrer-policy: strict-origin-when-cross-origin",
+      "permissions-policy: geolocation=*, camera=(self 'https://example.com'), microphone=()",
+      "accept-ranges: bytes",
+      "cache-control: max-age=16070400",
+      "cf-cache-status: MISS",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "server-timing: cfCacheStatus;desc=\"MISS\"",
+      "server-timing: cfEdge;dur=53,cfOrigin;dur=679",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=bBbb3%2FAT6wRShKtJo4Y9JBdK8xkqYuHEhnacogaY3On9QXP7OF%2FqhyFgE7Ffykzkj9NqMS9gMzhiokzQbqzFV87xA9fRDEh6sZRRYeNoRcy8IgvLQ7YDMRuVApvpUykGcHpVRedh1et1U9NoFe%2BYU%2F%2Fn\"}]}",
+      "cf-ray: a51805792d397347-NRT"
+    ],
+    "setCookie": []
+  },
+  "cookies": [
+    "wpmanga-reading-history=W3siaWQiOjU3NTYsImMiOiIyNjE5IiwicCI6MSwiaSI6IiIsInQiOjE3OTMxNTU5ODN9XQ%3D%3D; domain=hentaixdickgirl.com; path=/; expiresAt=1795762384170"
+  ],
+  "durationMs": 7120
+}

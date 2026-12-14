@@ -1,0 +1,406 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "rect": {
+          "y": 0,
+          "x": 0,
+          "height": 896,
+          "width": 414
+        },
+        "hittable": false,
+        "type": "Application",
+        "label": "Youshiki",
+        "index": 0,
+        "depth": 0,
+        "enabled": true,
+        "ref": "e1"
+      },
+      {
+        "identifier": "topbar.back",
+        "rect": {
+          "y": 48,
+          "x": 20,
+          "height": 44,
+          "width": 44
+        },
+        "type": "Button",
+        "label": "Back",
+        "hittable": true,
+        "index": 1,
+        "depth": 4,
+        "parentIndex": 0,
+        "enabled": true,
+        "ref": "e2"
+      },
+      {
+        "rect": {
+          "y": 48,
+          "x": 175.5,
+          "height": 44,
+          "width": 63.5
+        },
+        "hittable": true,
+        "type": "StaticText",
+        "label": "Reader",
+        "index": 2,
+        "depth": 4,
+        "parentIndex": 0,
+        "enabled": true,
+        "ref": "e3"
+      },
+      {
+        "rect": {
+          "y": 0,
+          "x": 0,
+          "height": 896,
+          "width": 414
+        },
+        "hittable": true,
+        "type": "ScrollView",
+        "label": "READER",
+        "index": 3,
+        "depth": 3,
+        "parentIndex": 0,
+        "hiddenContentAbove": true,
+        "hiddenContentBelow": true,
+        "enabled": true,
+        "ref": "e4"
+      },
+      {
+        "rect": {
+          "y": 0,
+          "x": 20,
+          "height": 896,
+          "width": 374
+        },
+        "hittable": true,
+        "type": "Other",
+        "label": "READER",
+        "index": 4,
+        "depth": 4,
+        "parentIndex": 3,
+        "enabled": true,
+        "ref": "e5"
+      },
+      {
+        "rect": {
+          "y": 0,
+          "x": 20,
+          "height": 269,
+          "width": 374
+        },
+        "hittable": true,
+        "type": "Other",
+        "label": "READING",
+        "index": 5,
+        "depth": 5,
+        "parentIndex": 4,
+        "enabled": true,
+        "ref": "e6"
+      },
+      {
+        "rect": {
+          "y": 0,
+          "x": 20,
+          "height": 269,
+          "width": 374
+        },
+        "hittable": true,
+        "type": "Other",
+        "label": "Skip read chapters",
+        "index": 6,
+        "depth": 6,
+        "parentIndex": 5,
+        "enabled": true,
+        "ref": "e7"
+      },
+      {
+        "identifier": "settings.reader.skipRead",
+        "rect": {
+          "y": 0,
+          "x": 20,
+          "height": 29,
+          "width": 374
+        },
+        "type": "Button",
+        "label": "Skip read chapters",
+        "hittable": false,
+        "index": 7,
+        "depth": 7,
+        "parentIndex": 6,
+        "enabled": true,
+        "value": "Off",
+        "ref": "e8"
+      },
+      {
+        "identifier": "settings.reader.skipFiltered",
+        "rect": {
+          "y": 37,
+          "x": 20,
+          "height": 72,
+          "width": 374
+        },
+        "type": "Button",
+        "label": "Skip filtered chapters",
+        "hittable": true,
+        "index": 8,
+        "depth": 7,
+        "parentIndex": 6,
+        "enabled": true,
+        "value": "On",
+        "ref": "e9"
+      },
+      {
+        "identifier": "settings.reader.skipDupe",
+        "rect": {
+          "y": 117,
+          "x": 20,
+          "height": 72,
+          "width": 374
+        },
+        "type": "Button",
+        "label": "Skip duplicate chapters",
+        "hittable": true,
+        "index": 9,
+        "depth": 7,
+        "parentIndex": 6,
+        "enabled": true,
+        "value": "Off",
+        "ref": "e10"
+      },
+      {
+        "identifier": "settings.reader.chapterTransition",
+        "rect": {
+          "y": 197,
+          "x": 20,
+          "height": 72,
+          "width": 374
+        },
+        "type": "Button",
+        "label": "Always show chapter transition",
+        "hittable": true,
+        "index": 10,
+        "depth": 7,
+        "parentIndex": 6,
+        "enabled": true,
+        "value": "On",
+        "ref": "e11"
+      },
+      {
+        "rect": {
+          "y": 293,
+          "x": 20,
+          "height": 603,
+          "width": 374
+        },
+        "hittable": true,
+        "type": "Other",
+        "label": "PAGER VIEWER",
+        "index": 11,
+        "depth": 5,
+        "parentIndex": 4,
+        "enabled": true,
+        "ref": "e12"
+      },
+      {
+        "rect": {
+          "y": 315.5,
+          "x": 20,
+          "height": 580.5,
+          "width": 374
+        },
+        "hittable": true,
+        "type": "Other",
+        "label": "Navigation layout, Tap zones",
+        "index": 12,
+        "depth": 6,
+        "parentIndex": 11,
+        "enabled": true,
+        "ref": "e13"
+      },
+      {
+        "identifier": "settings.reader.pagerNav",
+        "rect": {
+          "y": 315.5,
+          "x": 20,
+          "height": 72,
+          "width": 374
+        },
+        "type": "Button",
+        "hittable": true,
+        "index": 13,
+        "depth": 7,
+        "parentIndex": 12,
+        "enabled": true,
+        "value": "Default",
+        "ref": "e14",
+        "inheritsLabel": true
+      },
+      {
+        "identifier": "settings.reader.pagerInversion",
+        "rect": {
+          "y": 395.5,
+          "x": 20,
+          "height": 72,
+          "width": 374
+        },
+        "type": "Button",
+        "label": "Invert tapping",
+        "hittable": true,
+        "index": 14,
+        "depth": 7,
+        "parentIndex": 12,
+        "enabled": true,
+        "value": "None",
+        "ref": "e15"
+      },
+      {
+        "identifier": "settings.reader.imageScale",
+        "rect": {
+          "y": 475.5,
+          "x": 20,
+          "height": 72,
+          "width": 374
+        },
+        "type": "Button",
+        "label": "Image scale type",
+        "hittable": true,
+        "index": 15,
+        "depth": 7,
+        "parentIndex": 12,
+        "enabled": true,
+        "value": "Fit screen",
+        "ref": "e16"
+      },
+      {
+        "identifier": "settings.reader.zoomStart",
+        "rect": {
+          "y": 555.5,
+          "x": 20,
+          "height": 72,
+          "width": 374
+        },
+        "type": "Button",
+        "label": "Zoom start position",
+        "hittable": true,
+        "index": 16,
+        "depth": 7,
+        "parentIndex": 12,
+        "enabled": true,
+        "value": "Automatic",
+        "ref": "e17"
+      },
+      {
+        "identifier": "settings.reader.cropBorders",
+        "rect": {
+          "y": 635.5,
+          "x": 20,
+          "height": 72,
+          "width": 374
+        },
+        "type": "Button",
+        "label": "Crop borders",
+        "hittable": true,
+        "index": 17,
+        "depth": 7,
+        "parentIndex": 12,
+        "enabled": true,
+        "value": "Off",
+        "ref": "e18"
+      },
+      {
+        "identifier": "settings.reader.landscapeZoom",
+        "rect": {
+          "y": 715.5,
+          "x": 20,
+          "height": 72,
+          "width": 374
+        },
+        "type": "Button",
+        "label": "Landscape zoom, Fill the screen in landscape",
+        "hittable": true,
+        "index": 18,
+        "depth": 7,
+        "parentIndex": 12,
+        "enabled": true,
+        "value": "On",
+        "ref": "e19"
+      },
+      {
+        "identifier": "settings.reader.navigatePan",
+        "rect": {
+          "y": 795.5,
+          "x": 20,
+          "height": 72,
+          "width": 374
+        },
+        "type": "Button",
+        "label": "Pan before page turn",
+        "hittable": true,
+        "index": 19,
+        "depth": 7,
+        "parentIndex": 12,
+        "enabled": true,
+        "value": "On",
+        "ref": "e20"
+      },
+      {
+        "identifier": "settings.reader.dualSplit",
+        "rect": {
+          "y": 875.5,
+          "x": 20,
+          "height": 20.5,
+          "width": 374
+        },
+        "type": "Button",
+        "label": "Dual page split, Split a wide image into two pages",
+        "hittable": false,
+        "index": 20,
+        "depth": 7,
+        "parentIndex": 12,
+        "enabled": true,
+        "value": "Off",
+        "ref": "e21"
+      }
+    ],
+    "truncated": false,
+    "appName": "app.farees.youshiki",
+    "appBundleId": "app.farees.youshiki",
+    "visibility": {
+      "partial": true,
+      "visibleNodeCount": 21,
+      "totalNodeCount": 21,
+      "reasons": [
+        "scroll-hidden-above",
+        "scroll-hidden-below"
+      ]
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 345.4669713973999,
+        "presentationMs": 0.4379749298095703
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 22,
+        "p50Ms": 502,
+        "p95Ms": 520,
+        "maxMs": 6688,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 22
+        }
+      }
+    },
+    "refsGeneration": 841267
+  }
+}

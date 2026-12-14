@@ -1,0 +1,512 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.mitaku/106004/install-1941516232266110309/extension.apk",
+    "sha256": "d9ea22bc1a9d413afcfbcb2d9acc259a3b9a008156192676a19da0fef37b602d",
+    "bytes": 86835,
+    "package": "eu.kanade.tachiyomi.extension.all.mitaku",
+    "versionName": "1.6.4",
+    "versionCode": 106004,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "d9ea22bc1a9d413afcfbcb2d9acc259a3b9a008156192676a19da0fef37b602d"
+  },
+  "conversion": {
+    "dexClasses": 19,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=70 patchedSites=3 patchedClasses=2 ctorsAdded=3",
+    "jarSha256": "0c3dd1bcf3b392cc738f6829d5a2c62440210a5082b906d3ab34fdf5270f6214",
+    "jarBytes": 89161
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "Mitaku",
+      "lang": "all",
+      "id": 7541045796029140694,
+      "baseUrl": "https://mitaku.net"
+    }
+  ],
+  "search": {
+    "query": "a",
+    "count": 9,
+    "hasNextPage": true,
+    "first": [
+      "PoppaChan – Moria Luluka | /ero-cosplay/poppachan-moria-luluka/",
+      "Tokar 浵卡 – Nefer (Genshin Impact) (Video) | /ero-cosplay/tokar-nefer-genshin-impact/",
+      "Comatozze – Lola Bunny (Video) | /ero-cosplay/comatozze-lola-bunny/",
+      "Mia Malkova – Cammy White | /ero-cosplay/mia-malkova-cammy-white/",
+      "Alina Becker – Falin Touden Chimera | /ero-cosplay/alina-becker-falin-touden-chimera/",
+      "MollyRedWolf – Yae Miko Lingerie (Video) | /ero-cosplay/mollyredwolf-yae-miko-lingerie/",
+      "Amy_Bibikawaii – Liliel (Video) | /ero-cosplay/amy_bibikawaii-liliel/",
+      "Shimo – Guitar Sister | /sexy-set/shimo-guitar-sister/",
+      "Hana Bunny – Daring Mommy | /sexy-set/hana-bunny-daring-mommy/"
+    ]
+  },
+  "details": {
+    "title": "PoppaChan – Moria Luluka",
+    "url": "/ero-cosplay/poppachan-moria-luluka/",
+    "author": "",
+    "artist": "",
+    "status": 2,
+    "genres": "Ero Cosplay, Online Video, Moria Luluka, PoppaChan, Pretty Cure",
+    "description": ""
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "Gallery",
+        "url": "/ero-cosplay/poppachan-moria-luluka/",
+        "number": 1.0,
+        "dateUpload": 1793123400000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Gallery",
+    "count": 79,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-1.jpg"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-2.jpg"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-3.jpg"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-4.jpg"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-5.jpg"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-6.jpg"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-7.jpg"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-8.jpg"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-9.jpg"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-10.jpg"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-11.jpg"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-12.jpg"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-13.jpg"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-14.jpg"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-15.jpg"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-16.jpg"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-17.jpg"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-18.jpg"
+      },
+      {
+        "index": 18,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-19.jpg"
+      },
+      {
+        "index": 19,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-20.jpg"
+      },
+      {
+        "index": 20,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-21.jpg"
+      },
+      {
+        "index": 21,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-22.jpg"
+      },
+      {
+        "index": 22,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-23.jpg"
+      },
+      {
+        "index": 23,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-24.jpg"
+      },
+      {
+        "index": 24,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-25.jpg"
+      },
+      {
+        "index": 25,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-26.jpg"
+      },
+      {
+        "index": 26,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-27.jpg"
+      },
+      {
+        "index": 27,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-28.jpg"
+      },
+      {
+        "index": 28,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-29.jpg"
+      },
+      {
+        "index": 29,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-30.jpg"
+      },
+      {
+        "index": 30,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-31.jpg"
+      },
+      {
+        "index": 31,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-32.jpg"
+      },
+      {
+        "index": 32,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-33.jpg"
+      },
+      {
+        "index": 33,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-34.jpg"
+      },
+      {
+        "index": 34,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-35.jpg"
+      },
+      {
+        "index": 35,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-36.jpg"
+      },
+      {
+        "index": 36,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-37.jpg"
+      },
+      {
+        "index": 37,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-38.jpg"
+      },
+      {
+        "index": 38,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-39.jpg"
+      },
+      {
+        "index": 39,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-40.jpg"
+      },
+      {
+        "index": 40,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-41.jpg"
+      },
+      {
+        "index": 41,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-42.jpg"
+      },
+      {
+        "index": 42,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-43.jpg"
+      },
+      {
+        "index": 43,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-44.jpg"
+      },
+      {
+        "index": 44,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-45.jpg"
+      },
+      {
+        "index": 45,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-46.jpg"
+      },
+      {
+        "index": 46,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-47.jpg"
+      },
+      {
+        "index": 47,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-48.jpg"
+      },
+      {
+        "index": 48,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-49.jpg"
+      },
+      {
+        "index": 49,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-50.jpg"
+      },
+      {
+        "index": 50,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-51.jpg"
+      },
+      {
+        "index": 51,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-52.jpg"
+      },
+      {
+        "index": 52,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-53.jpg"
+      },
+      {
+        "index": 53,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-54.jpg"
+      },
+      {
+        "index": 54,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-55.jpg"
+      },
+      {
+        "index": 55,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-56.jpg"
+      },
+      {
+        "index": 56,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-57.jpg"
+      },
+      {
+        "index": 57,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-58.jpg"
+      },
+      {
+        "index": 58,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-59.jpg"
+      },
+      {
+        "index": 59,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-60.jpg"
+      },
+      {
+        "index": 60,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-61.jpg"
+      },
+      {
+        "index": 61,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-62.jpg"
+      },
+      {
+        "index": 62,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-63.jpg"
+      },
+      {
+        "index": 63,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-64.jpg"
+      },
+      {
+        "index": 64,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-65.jpg"
+      },
+      {
+        "index": 65,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-66.jpg"
+      },
+      {
+        "index": 66,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-67.jpg"
+      },
+      {
+        "index": 67,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-68.jpg"
+      },
+      {
+        "index": 68,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-69.jpg"
+      },
+      {
+        "index": 69,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-70.jpg"
+      },
+      {
+        "index": 70,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-71.jpg"
+      },
+      {
+        "index": 71,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-72.jpg"
+      },
+      {
+        "index": 72,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-73.jpg"
+      },
+      {
+        "index": 73,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-74.jpg"
+      },
+      {
+        "index": 74,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-75.jpg"
+      },
+      {
+        "index": 75,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-76.jpg"
+      },
+      {
+        "index": 76,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-77.jpg"
+      },
+      {
+        "index": 77,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-78.jpg"
+      },
+      {
+        "index": 78,
+        "url": "",
+        "imageUrl": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-79.jpg"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://mitaku.net/wp-content/uploads/2026/10/PoppaChan-Moria-Luluka-1.jpg",
+    "bytes": 293057,
+    "sha256": "2e99565895aac8e7126b59c6016b041d765ae8c28cd4301b65cbd556b932a6e1",
+    "path": "/tmp/extwork/eu.kanade.tachiyomi.extension.all.mitaku/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://mitaku.net/",
+      "Origin: https://mitaku.net",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "date: Wed, 28 Oct 2026 07:06:14 GMT",
+      "content-type: image/jpeg",
+      "content-length: 293057",
+      "server: cloudflare",
+      "last-modified: Tue, 27 Oct 2026 02:23:59 GMT",
+      "accept-ranges: bytes",
+      "cf-apo-via: origin,nohtml",
+      "nel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "age: 1307",
+      "cache-control: max-age=86400",
+      "cf-cache-status: HIT",
+      "server-timing: cfCacheStatus;desc=\"HIT\"",
+      "server-timing: cfEdge;dur=46,cfOrigin;dur=0",
+      "report-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=WX0PtmHVSLRy0uhvE5yT%2FEIN7zSjaqIMLpvM2zDoLQMliqa%2FkI5CoXI9c%2FJAgQtyb4M2K7fZivyEom7TExFKvfx0BFbsUlbHCHlqv0XgZY10hGPE0E%2BmYi6vzD2Pk1srZvWb3E6pKM01\"}]}",
+      "cf-ray: a51818be49422925-SIN",
+      "alt-svc: h3=\":443\"; ma=86400"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 1965
+}

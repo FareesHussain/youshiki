@@ -1,0 +1,312 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 414,
+          "height": 896
+        },
+        "label": "Tachimanga",
+        "index": 0,
+        "ref": "e1"
+      },
+      {
+        "enabled": true,
+        "label": "Scrim",
+        "hittable": true,
+        "type": "Other",
+        "depth": 1,
+        "parentIndex": 0,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 414,
+          "height": 896
+        },
+        "index": 1,
+        "ref": "e2"
+      },
+      {
+        "enabled": true,
+        "label": "Filter\nTab 1 of 3",
+        "hittable": true,
+        "type": "Other",
+        "depth": 2,
+        "parentIndex": 1,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 414,
+          "height": 896
+        },
+        "index": 2,
+        "ref": "e3"
+      },
+      {
+        "enabled": true,
+        "label": "Sort\nTab 2 of 3",
+        "hittable": true,
+        "selected": true,
+        "type": "Other",
+        "depth": 4,
+        "parentIndex": 2,
+        "rect": {
+          "x": 138,
+          "y": 392,
+          "width": 138,
+          "height": 48
+        },
+        "index": 3,
+        "ref": "e4"
+      },
+      {
+        "enabled": true,
+        "label": "Display\nTab 3 of 3",
+        "hittable": true,
+        "type": "StaticText",
+        "depth": 4,
+        "parentIndex": 2,
+        "rect": {
+          "x": 276,
+          "y": 392,
+          "width": 138,
+          "height": 48
+        },
+        "index": 4,
+        "ref": "e5"
+      },
+      {
+        "enabled": true,
+        "label": "Alphabetical",
+        "hittable": true,
+        "type": "Other",
+        "depth": 4,
+        "parentIndex": 2,
+        "rect": {
+          "x": 0,
+          "y": 440,
+          "width": 414,
+          "height": 456
+        },
+        "index": 5,
+        "ref": "e6"
+      },
+      {
+        "enabled": true,
+        "hittable": true,
+        "type": "ScrollView",
+        "depth": 5,
+        "parentIndex": 5,
+        "index": 6,
+        "rect": {
+          "y": 440,
+          "width": 414,
+          "height": 456,
+          "x": 0
+        },
+        "ref": "e7"
+      },
+      {
+        "enabled": true,
+        "label": "Alphabetical",
+        "hittable": true,
+        "type": "Button",
+        "depth": 5,
+        "parentIndex": 5,
+        "index": 7,
+        "rect": {
+          "y": 440,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "ref": "e8"
+      },
+      {
+        "enabled": true,
+        "label": "Total chapters",
+        "hittable": true,
+        "type": "Button",
+        "depth": 5,
+        "parentIndex": 5,
+        "index": 8,
+        "rect": {
+          "y": 496,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "ref": "e9"
+      },
+      {
+        "enabled": true,
+        "label": "Last Read",
+        "hittable": true,
+        "type": "Button",
+        "depth": 5,
+        "parentIndex": 5,
+        "index": 9,
+        "rect": {
+          "y": 552,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "ref": "e10"
+      },
+      {
+        "label": "Unread",
+        "rect": {
+          "y": 608,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "parentIndex": 5,
+        "enabled": true,
+        "index": 10,
+        "depth": 5,
+        "hittable": true,
+        "type": "Button",
+        "ref": "e11"
+      },
+      {
+        "label": "Latest chapter",
+        "rect": {
+          "y": 664,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "parentIndex": 5,
+        "enabled": true,
+        "index": 11,
+        "depth": 5,
+        "hittable": true,
+        "type": "Button",
+        "ref": "e12"
+      },
+      {
+        "label": "Chapter fetch date",
+        "rect": {
+          "y": 720,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "parentIndex": 5,
+        "enabled": true,
+        "index": 12,
+        "depth": 5,
+        "hittable": true,
+        "type": "Button",
+        "ref": "e13"
+      },
+      {
+        "label": "Date Added",
+        "rect": {
+          "y": 776,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "parentIndex": 5,
+        "enabled": true,
+        "index": 13,
+        "depth": 5,
+        "hittable": true,
+        "type": "Button",
+        "ref": "e14"
+      },
+      {
+        "label": "Set as default",
+        "rect": {
+          "y": 832,
+          "width": 414,
+          "height": 48,
+          "x": 0
+        },
+        "parentIndex": 5,
+        "enabled": true,
+        "index": 14,
+        "depth": 5,
+        "hittable": true,
+        "type": "Other",
+        "ref": "e15"
+      },
+      {
+        "label": "Set as default",
+        "rect": {
+          "y": 832,
+          "width": 118.53837585449219,
+          "height": 48,
+          "x": 54.264461517333984
+        },
+        "parentIndex": 14,
+        "enabled": false,
+        "index": 15,
+        "depth": 6,
+        "hittable": false,
+        "type": "Button",
+        "ref": "e16"
+      },
+      {
+        "label": "Reset to default",
+        "rect": {
+          "y": 832,
+          "width": 132.66822814941406,
+          "height": 48,
+          "x": 227.0673065185547
+        },
+        "parentIndex": 14,
+        "enabled": false,
+        "index": 16,
+        "depth": 6,
+        "hittable": false,
+        "type": "Button",
+        "ref": "e17"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 17,
+      "totalNodeCount": 17,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 226.2740135192871,
+        "presentationMs": 0.3110170364379883
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 234,
+        "p50Ms": 428,
+        "p95Ms": 659,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 234
+        }
+      }
+    },
+    "refsGeneration": 626492
+  }
+}

@@ -1,0 +1,32 @@
+PASS BackupArchiveCheck.swift
+PASS ChapterActionsCheck.swift
+PASS CloudflareMessageCheck.swift
+PASS CredentialStateCheck.swift
+PASS EngineDeadlineCheck.swift
+PASS ExtensionStoreCheck.swift
+PASS GridMetricsCheck.swift
+PASS ImageCacheCheck.swift
+PASS LibraryQueryCheck.swift
+PASS LibraryUpdateCheck.swift
+PASS PreferencesBehaviorCheck.swift
+PASS ReaderBehaviorCheck.swift
+PASS ReadingStateCheck.swift
+PASS SourceReconnectCheck.swift
+PASS StatisticsSummaryCheck.swift
+SKIP StorageCheck.swift (no command in its header)
+PASS TabOrderCheck.swift
+PASS TagsCheck.swift
+PASS TrackingHTTPCheck.swift
+PASS TrackingStateCheck.swift
+PASS EngineCatalogueCheck.java
+PASS EngineCloudflareCheck.java
+PASS EngineImageCheck.java
+PASS EngineSourceRequestCheck.java
+PASS EngineTrustCheck.java
+SKIP HttpCompressionCheck.java (no command in its header)
+PASS NetworkSettingsCheck.java
+PASS WidgetStubCheck.java
+PASS scripts/check-settings-defaults.py
+PASS scripts/check-storage.sh
+
+26 passed, 0 failed, 2 skipped

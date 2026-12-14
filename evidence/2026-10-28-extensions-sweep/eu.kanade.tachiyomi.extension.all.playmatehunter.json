@@ -1,0 +1,43 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/libdump/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.playmatehunter/106003/install-6827691075865083142/extension.apk",
+    "sha256": "58da69ff9395d83f50f77af4e0d66b4212b4bc411824baf4e90ca98b48440a78",
+    "bytes": 44087,
+    "package": "eu.kanade.tachiyomi.extension.all.playmatehunter",
+    "versionName": "1.6.3",
+    "versionCode": 106003,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "2",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "58da69ff9395d83f50f77af4e0d66b4212b4bc411824baf4e90ca98b48440a78"
+  },
+  "conversion": {
+    "dexClasses": 27,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=90 patchedSites=5 patchedClasses=3 ctorsAdded=5",
+    "jarSha256": "c295ef05e9597316942eecc6a4dfcd45904dc706b9cff8e4f4fac14b08f14f85",
+    "jarBytes": 49288
+  },
+  "sources": [
+    {
+      "class": "keiyoushi.source.Generated",
+      "name": "Playmate Hunter",
+      "lang": "all",
+      "id": 1082062847119890629,
+      "baseUrl": "https://pmatehunter.com"
+    }
+  ],
+  "error": "java.io.IOException: https://pmatehunter.com/search/post/a/mpage/1/",
+  "durationMs": 1597
+}

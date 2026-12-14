@@ -1,0 +1,155 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "x": 0,
+          "width": 414,
+          "y": 0,
+          "height": 896
+        },
+        "index": 0,
+        "label": "Tachimanga",
+        "ref": "e1"
+      },
+      {
+        "type": "CollectionView",
+        "label": "Select",
+        "rect": {
+          "x": 150.5,
+          "width": 250,
+          "y": 78,
+          "height": 170
+        },
+        "depth": 3,
+        "parentIndex": 0,
+        "hittable": true,
+        "enabled": true,
+        "index": 1,
+        "hiddenContentBelow": true,
+        "ref": "e2"
+      },
+      {
+        "type": "Cell",
+        "label": "Select",
+        "rect": {
+          "x": 150.5,
+          "y": 78,
+          "width": 250,
+          "height": 22
+        },
+        "depth": 4,
+        "parentIndex": 1,
+        "hittable": true,
+        "enabled": true,
+        "index": 2,
+        "ref": "e3"
+      },
+      {
+        "type": "Cell",
+        "label": "Category Update",
+        "rect": {
+          "x": 150.5,
+          "width": 250,
+          "y": 100,
+          "height": 42
+        },
+        "depth": 4,
+        "parentIndex": 1,
+        "hittable": true,
+        "enabled": true,
+        "index": 3,
+        "ref": "e4"
+      },
+      {
+        "type": "Cell",
+        "label": "Global Update",
+        "rect": {
+          "x": 150.5,
+          "width": 250,
+          "y": 142,
+          "height": 42
+        },
+        "depth": 4,
+        "parentIndex": 1,
+        "hittable": true,
+        "enabled": true,
+        "index": 4,
+        "ref": "e5"
+      },
+      {
+        "label": "Updates Summary",
+        "rect": {
+          "y": 184,
+          "width": 250,
+          "height": 42,
+          "x": 150.5
+        },
+        "parentIndex": 1,
+        "enabled": true,
+        "index": 5,
+        "depth": 4,
+        "hittable": true,
+        "type": "Cell",
+        "ref": "e6"
+      },
+      {
+        "label": "Open random entry",
+        "rect": {
+          "x": 150.5,
+          "y": 226,
+          "width": 250,
+          "height": 22
+        },
+        "parentIndex": 1,
+        "enabled": true,
+        "index": 6,
+        "depth": 4,
+        "hittable": true,
+        "type": "Cell",
+        "ref": "e7"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": true,
+      "visibleNodeCount": 7,
+      "totalNodeCount": 7,
+      "reasons": [
+        "scroll-hidden-below"
+      ]
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 354.49790954589844,
+        "presentationMs": 0.4780292510986328
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 240,
+        "p50Ms": 428,
+        "p95Ms": 622,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 240
+        }
+      }
+    },
+    "refsGeneration": 626498
+  }
+}

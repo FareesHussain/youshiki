@@ -1,0 +1,13 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 9 visible nodes
+@e1 [application] "Tachimanga"
+@e2 [collection] "Select"
+  [content below collection hidden]
+@e3 [cell] "Select"
+@e4 [cell] "Share"
+@e5 [cell] "Edit Category"
+@e6 [cell] "Notes"
+@e7 [cell] "Refresh"
+@e8 [cell] "Reset reading progress"
+@e9 [cell] "Open in Web View"

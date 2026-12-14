@@ -1,0 +1,74 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/apks/en.eightmuses.apk",
+    "sha256": "0c0cd57b830710d143746fd89ffe9351c7f951ab7806dd138456fd4466c580c3",
+    "bytes": 65209,
+    "package": "eu.kanade.tachiyomi.extension.en.eightmuses",
+    "versionName": "1.4.2",
+    "versionCode": 2,
+    "minSdk": 21,
+    "targetSdk": 34,
+    "factory": ".EightMuses",
+    "extensionLib": null,
+    "contentWarning": null,
+    "signatureSchemes": [
+      "v1",
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "0c0cd57b830710d143746fd89ffe9351c7f951ab7806dd138456fd4466c580c3"
+  },
+  "conversion": {
+    "dexClasses": 31,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=167 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "18e96f8f5fd59fdf2c64feeff8e9f171319196503372982b289d90442e231b18",
+    "jarBytes": 72806
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.en.eightmuses.EightMuses",
+      "name": "8Muses",
+      "lang": "en",
+      "id": 1802675169972965535,
+      "baseUrl": "https://comics.8muses.com"
+    }
+  ],
+  "search": {
+    "query": "naruto",
+    "count": 31,
+    "hasNextPage": false,
+    "first": [
+      "Naruto XXX | /porn/album/Jay-Marvel-Comics/Naruto-XXX",
+      "Naruto | /porn/album/MilfToon-Comics/Naruto",
+      "Naruto - Kunoichi Training | /porn/album/PalComix-Comics/Naruto-Kunoichi-Training",
+      "Naruto and Hinata's Sunbathing Experience | /porn/album/Various-Authors/Shiin-Comics/Naruto-and-Hinatas-Sunbathing-Experience",
+      "Cyberunique - NarutoBomb Comics | /porn/album/Cyberunique-NarutoBomb-Comics",
+      "Naruto - The Last Beast | /porn/album/Various-Authors/Super-Melons/Naruto-The-Last-Beast",
+      "Narutoon | /porn/album/Tufos-Comics/Comics/Narutoon",
+      "Naruto | /porn/album/Theme-Collections/Naruto",
+      "Naruto x Kushina | /porn/album/Various-Authors/Marcus-Crot/Naruto-x-Kushina",
+      "Naruto Doujinshi - Hinata | /porn/album/Hentai-and-Manga-English/Crimson-Hentai/Naruto-Doujinshi-Hinata"
+    ]
+  },
+  "details": {
+    "title": "",
+    "url": "/porn/album/Jay-Marvel-Comics/Naruto-XXX",
+    "author": "Jay Marvel Comics",
+    "artist": "",
+    "status": 0,
+    "genres": "",
+    "description": ""
+  },
+  "chapters": {
+    "count": 0,
+    "first": []
+  },
+  "error": "java.lang.IllegalStateException: source returned no chapters",
+  "durationMs": 13406
+}

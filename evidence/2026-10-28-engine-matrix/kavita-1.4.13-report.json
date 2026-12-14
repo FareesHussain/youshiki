@@ -1,0 +1,58 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/kavita-1.4.13.apk",
+    "sha256": "ba0e7b69ad3bedef41437a5ea2eaaf5f33c1e7ec78cd9fcd35ef1732c1622983",
+    "bytes": 128200,
+    "package": "eu.kanade.tachiyomi.extension.all.kavita",
+    "versionName": "1.4.13",
+    "versionCode": 13,
+    "minSdk": 21,
+    "targetSdk": 34,
+    "factory": ".KavitaFactory",
+    "extensionLib": null,
+    "contentWarning": null,
+    "signatureSchemes": [
+      "v1",
+      "v2"
+    ],
+    "signerSha256": [
+      "7ce04da7773d41b489f4693a366c36bcd0a11fc39b547168553c285bd7348e23"
+    ],
+    "sha256After": "ba0e7b69ad3bedef41437a5ea2eaaf5f33c1e7ec78cd9fcd35ef1732c1622983"
+  },
+  "conversion": {
+    "dexClasses": 221,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=673 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "c9a06cea65385ba1284a1406ad0c2cf1fff2987c393be732d13186008ecc3c57",
+    "jarBytes": 318975
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.kavita.Kavita",
+      "name": "Kavita (1)",
+      "lang": "all",
+      "id": 7266875667263635239,
+      "baseUrl": ""
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.kavita.Kavita",
+      "name": "Kavita (2)",
+      "lang": "all",
+      "id": 3764816291200082561,
+      "baseUrl": ""
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.kavita.Kavita",
+      "name": "Kavita (3)",
+      "lang": "all",
+      "id": 778637366235559582,
+      "baseUrl": ""
+    }
+  ],
+  "error": "java.io.IOException: You must set up the address to communicate with Kavita",
+  "durationMs": 1331
+}

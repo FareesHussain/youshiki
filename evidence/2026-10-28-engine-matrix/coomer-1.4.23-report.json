@@ -1,0 +1,146 @@
+{
+  "ok": false,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/all.coomer.apk",
+    "sha256": "408567b3107483955017503387ce5e0386f6680ad9ef597f78eb71f7d3ed4609",
+    "bytes": 58720,
+    "package": "eu.kanade.tachiyomi.extension.all.coomer",
+    "versionName": "1.4.23",
+    "versionCode": 23,
+    "minSdk": 21,
+    "targetSdk": 34,
+    "factory": ".Coomer",
+    "extensionLib": null,
+    "contentWarning": null,
+    "signatureSchemes": [
+      "v1",
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "408567b3107483955017503387ce5e0386f6680ad9ef597f78eb71f7d3ed4609"
+  },
+  "conversion": {
+    "dexClasses": 62,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=146 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "c772af998d0a8117fcdf7d4d3ab6456972e68fd008e5e7ffda0a7d87fac1ac75",
+    "jarBytes": 101338
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.coomer.Coomer",
+      "name": "Coomer",
+      "lang": "all",
+      "id": 8715899195746116471,
+      "baseUrl": "https://coomer.st"
+    }
+  ],
+  "search": {
+    "query": "elf",
+    "count": 50,
+    "hasNextPage": true,
+    "first": [
+      "evaelfie | /onlyfans/user/evaelfie",
+      "Elfie_cutie | /fansly/user/285009200533221376",
+      "elfgirltalia | /onlyfans/user/elfgirltalia",
+      "angelferrnandezz | /onlyfans/user/angelferrnandezz",
+      "angelferrnandezzz | /onlyfans/user/angelferrnandezzz",
+      "highelfhill | /onlyfans/user/highelfhill",
+      "angelferrnandezz | /fansly/user/597635072438317056",
+      "empresselfiie | /onlyfans/user/empresselfiie",
+      "angelferrnandezzvip | /onlyfans/user/angelferrnandezzvip",
+      "elefire_the_elf | /onlyfans/user/elefire_the_elf"
+    ]
+  },
+  "details": {
+    "title": "evaelfie",
+    "url": "/onlyfans/user/evaelfie",
+    "author": "OnlyFans",
+    "artist": "",
+    "status": 0,
+    "genres": "",
+    "description": "You can change how many posts to load in the extension preferences."
+  },
+  "chapters": {
+    "count": 36,
+    "first": [
+      {
+        "name": "you said “free the nips,” and i said “say less” hahah🗯️🍓",
+        "url": "/onlyfans/user/evaelfie/post/1841384163",
+        "number": -2.0,
+        "dateUpload": 1752901225000
+      },
+      {
+        "name": "be honest…",
+        "url": "/onlyfans/user/evaelfie/post/1841384858",
+        "number": -2.0,
+        "dateUpload": 1752728434000
+      },
+      {
+        "name": "me rn: phone in hand, waiting for ur message📱u comin or u ju..",
+        "url": "/onlyfans/user/evaelfie/post/1813225983",
+        "number": -2.0,
+        "dateUpload": 1752526820000
+      },
+      {
+        "name": "last cozy sunday moment before we pretend to be responsible ..",
+        "url": "/onlyfans/user/evaelfie/post/1813219912",
+        "number": -2.0,
+        "dateUpload": 1752354016000
+      },
+      {
+        "name": "some things are too hot for the feedbut juuust right for DMs..",
+        "url": "/onlyfans/user/evaelfie/post/1813214017",
+        "number": -2.0,
+        "dateUpload": 1752008428000
+      },
+      {
+        "name": "ok but like… it’s saturdayand i lowkey wanna spoil someone😌 ..",
+        "url": "/onlyfans/user/evaelfie/post/1813210353",
+        "number": -2.0,
+        "dateUpload": 1751662830000
+      },
+      {
+        "name": "heyyy babe!! july just started sooo lemme ask u real quick:w..",
+        "url": "/onlyfans/user/evaelfie/post/1813180488",
+        "number": -2.0,
+        "dateUpload": 1751388889000
+      },
+      {
+        "name": "July’s here and I’ve got one goal: look hot, feel good, and ..",
+        "url": "/onlyfans/user/evaelfie/post/1784878178",
+        "number": -2.0,
+        "dateUpload": 1751346014000
+      },
+      {
+        "name": "this isn’t me seducing you through the mirror… unless it’s w..",
+        "url": "/onlyfans/user/evaelfie/post/1784883526",
+        "number": -2.0,
+        "dateUpload": 1750827628000
+      },
+      {
+        "name": "I was gonna get dressed… and then I didn’t😌",
+        "url": "/onlyfans/user/evaelfie/post/1784884807",
+        "number": -2.0,
+        "dateUpload": 1750654825000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "you said “free the nips,” and i said “say less” hahah🗯️🍓",
+    "count": 1,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://coomer.st/data/b2/0c/b20cfc18a22693313938e91014f40f9a467a3dbc3f81c837471e9f73c01bebd7.jpg?f=3024x4032_11e62de33f3282d5f69aa572c5c6783e.jpg"
+      }
+    ]
+  },
+  "error": "java.io.IOException: Connect timed out",
+  "durationMs": 40967
+}

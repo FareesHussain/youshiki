@@ -1,0 +1,27 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 20 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Scrim"
+@e3 [other] "Filter
+Tab 1 of 3"
+@e4 [text] "Sort
+Tab 2 of 3"
+@e5 [other] "Display
+Tab 3 of 3" [selected]
+@e6 [other] "Display Mode"
+@e7 [scroll-area] [scrollable]
+@e8 [other] "Grid"
+@e9 [scroll-area] [scrollable]
+@e10 [button] "Grid" [selected]
+@e11 [button] "List"
+@e12 [button] "Descriptive List"
+@e13 [other] "Items per row
+2"
+@e14 [other] "Badges"
+@e15 [text] "X"
+@e16 [text] "Y"
+@e17 [switch] "Unread"
+@e18 [switch] "Downloaded"
+@e19 [text] "Tabs"
+@e20 [switch] "Show number of items"

@@ -1,0 +1,117 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/tmp/kavita-1.4.13.apk",
+    "sha256": "ba0e7b69ad3bedef41437a5ea2eaaf5f33c1e7ec78cd9fcd35ef1732c1622983",
+    "bytes": 128200,
+    "package": "eu.kanade.tachiyomi.extension.all.kavita",
+    "versionName": "1.4.13",
+    "versionCode": 13,
+    "minSdk": 21,
+    "targetSdk": 34,
+    "factory": ".KavitaFactory",
+    "extensionLib": null,
+    "contentWarning": null,
+    "signatureSchemes": [
+      "v1",
+      "v2"
+    ],
+    "signerSha256": [
+      "7ce04da7773d41b489f4693a366c36bcd0a11fc39b547168553c285bd7348e23"
+    ],
+    "sha256After": "ba0e7b69ad3bedef41437a5ea2eaaf5f33c1e7ec78cd9fcd35ef1732c1622983"
+  },
+  "conversion": {
+    "dexClasses": 221,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=673 patchedSites=0 patchedClasses=0 ctorsAdded=0",
+    "jarSha256": "56596db70c7135fcf2920e3d800f13bb68647e4b3452f2e8e9df069a96cd08e4",
+    "jarBytes": 318975
+  },
+  "sources": [
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.kavita.Kavita",
+      "name": "Kavita (1)",
+      "lang": "all",
+      "id": 7266875667263635239,
+      "baseUrl": ""
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.kavita.Kavita",
+      "name": "Kavita (2)",
+      "lang": "all",
+      "id": 3764816291200082561,
+      "baseUrl": ""
+    },
+    {
+      "class": "eu.kanade.tachiyomi.extension.all.kavita.Kavita",
+      "name": "Kavita (3)",
+      "lang": "all",
+      "id": 778637366235559582,
+      "baseUrl": ""
+    }
+  ],
+  "search": {
+    "query": "test",
+    "count": 1,
+    "hasNextPage": true,
+    "first": [
+      "Test Series | http://127.0.0.1:8787/api/Series/1"
+    ]
+  },
+  "details": {
+    "title": "Test Series",
+    "url": "http://127.0.0.1:8787/api/Series/1",
+    "author": "",
+    "artist": "",
+    "status": 0,
+    "genres": "",
+    "description": "A public-domain test series."
+  },
+  "chapters": {
+    "count": 1,
+    "first": [
+      {
+        "name": "Volume 1 Chapter 1",
+        "url": "1",
+        "number": 1.0,
+        "dateUpload": 1577836800000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Volume 1 Chapter 1",
+    "count": 1,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "http://127.0.0.1:8787/api/Reader/image?chapterId=1&page=0&extractPdf=true&apiKey=mock-token"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "http://127.0.0.1:8787/api/Reader/image?chapterId=1&page=0&extractPdf=true&apiKey=mock-token",
+    "bytes": 67,
+    "sha256": "ebf4f635a17d10d6eb46ba680b70142419aa3220f228001a036d311a22ee9d2a",
+    "path": "/tmp/work-k13/image.bin",
+    "requestHeaders": [
+      "User-Agent: Tachiyomi Kavita v2.4.2366",
+      "Content-Type: application/json",
+      "Authorization: Bearer mock-token",
+      "Cache-Control: max-age=600"
+    ],
+    "responseHeaders": [
+      "Server: BaseHTTP/0.6 Python/3.9.6",
+      "Date: Tue, 27 Oct 2026 19:31:46 GMT",
+      "Content-Type: image/png",
+      "Content-Length: 67"
+    ],
+    "setCookie": []
+  },
+  "cookies": [],
+  "durationMs": 1864
+}

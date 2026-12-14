@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>day</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ dni</string>
+			<key>many</key>
+			<string>%2$@ dni</string>
+			<key>one</key>
+			<string>1 dzień</string>
+			<key>other</key>
+			<string>%2$@ dni</string>
+		</dict>
+	</dict>
+	<key>download_amount</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Następne %2$@ rozdziały</string>
+			<key>many</key>
+			<string>Następne %2$@ rozdziałów</string>
+			<key>one</key>
+			<string>Następny rozdział</string>
+			<key>other</key>
+			<string>Następne %2$@ rozdziałów</string>
+		</dict>
+	</dict>
+	<key>download_queue_summary</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Pozostało %2$@</string>
+			<key>many</key>
+			<string>Pozostało %2$@</string>
+			<key>one</key>
+			<string>Pozostał %2$@</string>
+			<key>other</key>
+			<string>Pozostało %2$@</string>
+		</dict>
+	</dict>
+	<key>lock_after_mins</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Po %2$@ minutach</string>
+			<key>many</key>
+			<string>Po %2$@ minutach</string>
+			<key>one</key>
+			<string>Po %2$@ minucie</string>
+			<key>other</key>
+			<string>Po %2$@ minutach</string>
+		</dict>
+	</dict>
+	<key>manga_num_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ rozdziały</string>
+			<key>many</key>
+			<string>%2$@ rozdziałów</string>
+			<key>one</key>
+			<string>%2$@ rozdział</string>
+			<key>other</key>
+			<string>%2$@ rozdziałów</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.copyTitle</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Copy %2$@ entry?</string>
+			<key>other</key>
+			<string>Copy %2$@ entries?</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.migrateTitle</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Migrate %2$@ entry?</string>
+			<key>other</key>
+			<string>Migrate %2$@ entries?</string>
+		</dict>
+	</dict>
+	<key>migrationListScreen.migrateDialog.skipText</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>An entry was skipped</string>
+			<key>other</key>
+			<string>%2$@ entries were skipped</string>
+		</dict>
+	</dict>
+	<key>missing_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Brakujące %2$@ rozdziały</string>
+			<key>many</key>
+			<string>Brakuje %2$@ rozdziałów</string>
+			<key>one</key>
+			<string>Brakujący %2$@ rozdział</string>
+			<key>other</key>
+			<string>Brakuje %2$@ rozdziałów</string>
+		</dict>
+	</dict>
+	<key>missing_chapters_warning</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ brakujące rozdziały</string>
+			<key>many</key>
+			<string>%2$@ brakujących rozdziałów</string>
+			<key>one</key>
+			<string>%2$@ brakujący rozdział</string>
+			<key>other</key>
+			<string>%2$@ brakujących rozdziałów</string>
+		</dict>
+	</dict>
+	<key>next_unread_chapters</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Następne %2$@ nieprzeczytane rozdziały</string>
+			<key>many</key>
+			<string>Następne %2$@ nieprzeczytanych rozdziałów</string>
+			<key>one</key>
+			<string>Następny nieprzeczytany rozdział</string>
+			<key>other</key>
+			<string>Następne %2$@ nieprzeczytanych rozdziałów</string>
+		</dict>
+	</dict>
+	<key>notification_chapters_generic</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ nowe rozdziały</string>
+			<key>many</key>
+			<string>%2$@ nowych rozdziałów</string>
+			<key>one</key>
+			<string>%2$@ nowy rozdział</string>
+			<key>other</key>
+			<string>%2$@ nowych rozdziałów</string>
+		</dict>
+	</dict>
+	<key>notification_chapters_multiple_and_more</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Rozdziały %2$@ i %3$@</string>
+			<key>many</key>
+			<string>Rozdziały %2$@ i %3$@</string>
+			<key>one</key>
+			<string>Rozdziały %2$@ i jeden więcej</string>
+			<key>other</key>
+			<string>Rozdziały %2$@ i %3$@</string>
+		</dict>
+	</dict>
+	<key>notification_new_chapters_summary</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Dla %2$@ wpisów</string>
+			<key>many</key>
+			<string>Dla %2$@ wpisów</string>
+			<key>one</key>
+			<string>Dla %2$@ wpisu</string>
+			<key>other</key>
+			<string>Dla %2$@ wpisów</string>
+		</dict>
+	</dict>
+	<key>notification_update_error</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ aktualizacje się nie powiodły</string>
+			<key>many</key>
+			<string>%2$@ aktualizacji się nie powiodły</string>
+			<key>one</key>
+			<string>%2$@ aktualizacja się nie powiodła</string>
+			<key>other</key>
+			<string>%2$@ aktualizacji się nie powiodły</string>
+		</dict>
+	</dict>
+	<key>num_categories</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ kategorie</string>
+			<key>many</key>
+			<string>%2$@ kategorii</string>
+			<key>one</key>
+			<string>%2$@ kategoria</string>
+			<key>other</key>
+			<string>%2$@ kategorii</string>
+		</dict>
+	</dict>
+	<key>num_repos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ repozytoria</string>
+			<key>many</key>
+			<string>%2$@ repozytoriów</string>
+			<key>one</key>
+			<string>%2$@ repozytorium</string>
+			<key>other</key>
+			<string>%2$@ repozytoriów</string>
+		</dict>
+	</dict>
+	<key>num_trackers</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ serwisy śledzące</string>
+			<key>many</key>
+			<string>%2$@ serwisów śledzących</string>
+			<key>one</key>
+			<string>1 serwis śledzący</string>
+			<key>other</key>
+			<string>%2$@ serwisów śledzących</string>
+		</dict>
+	</dict>
+	<key>pref_pages</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ strony</string>
+			<key>many</key>
+			<string>%2$@ stron</string>
+			<key>one</key>
+			<string>1 strona</string>
+			<key>other</key>
+			<string>%2$@ stron</string>
+		</dict>
+	</dict>
+	<key>relative_time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%2$@ dni temu</string>
+			<key>many</key>
+			<string>%2$@ dni temu</string>
+			<key>one</key>
+			<string>Wczoraj</string>
+			<key>other</key>
+			<string>%2$@ dni temu</string>
+		</dict>
+	</dict>
+	<key>restore_completed_message</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Wykonano w %2$@ z %3$@ błędami</string>
+			<key>many</key>
+			<string>Wykonano w %2$@ z %3$@ błędami</string>
+			<key>one</key>
+			<string>Wykonano w %2$@ z %3$@ błędem</string>
+			<key>other</key>
+			<string>Wykonano w %2$@ z %3$@ błędami</string>
+		</dict>
+	</dict>
+	<key>upcoming_relative_time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Za %2$@ dni</string>
+			<key>many</key>
+			<string>Za %2$@ dni</string>
+			<key>one</key>
+			<string>Jutro</string>
+			<key>other</key>
+			<string>Za %2$@ dni</string>
+		</dict>
+	</dict>
+	<key>update_check_notification_ext_updates</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@quantity@</string>
+		<key>quantity</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Dostępne %2$@ aktualizacje rozszerzeń</string>
+			<key>many</key>
+			<string>Dostępne %2$@ aktualizacji rozszerzeń</string>
+			<key>one</key>
+			<string>Dostępna aktualizacja rozszerzenia</string>
+			<key>other</key>
+			<string>Dostępne %2$@ aktualizacji rozszerzeń</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

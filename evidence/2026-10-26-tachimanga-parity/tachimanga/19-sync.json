@@ -1,0 +1,279 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "enabled": true,
+        "hittable": false,
+        "depth": 0,
+        "index": 0,
+        "label": "Tachimanga",
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "y": 0,
+          "height": 896
+        },
+        "type": "Application",
+        "ref": "e1"
+      },
+      {
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "depth": 1,
+        "index": 1,
+        "label": "FAQ",
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "y": 0,
+          "height": 896
+        },
+        "type": "Other",
+        "ref": "e2"
+      },
+      {
+        "label": "Back",
+        "type": "NavigationBar",
+        "rect": {
+          "width": 414,
+          "x": 0,
+          "y": 48,
+          "height": 56
+        },
+        "depth": 4,
+        "parentIndex": 1,
+        "hittable": true,
+        "enabled": true,
+        "index": 2,
+        "ref": "e3"
+      },
+      {
+        "label": "Back",
+        "type": "Button",
+        "rect": {
+          "width": 36,
+          "x": 24,
+          "y": 52,
+          "height": 36
+        },
+        "depth": 5,
+        "parentIndex": 2,
+        "hittable": true,
+        "enabled": true,
+        "index": 3,
+        "ref": "e4"
+      },
+      {
+        "type": "Button",
+        "label": "Help",
+        "rect": {
+          "height": 36,
+          "y": 52,
+          "width": 36,
+          "x": 354
+        },
+        "depth": 5,
+        "parentIndex": 2,
+        "hittable": true,
+        "enabled": true,
+        "index": 4,
+        "ref": "e5"
+      },
+      {
+        "type": "Other",
+        "label": "Sync",
+        "rect": {
+          "height": 56,
+          "y": 48,
+          "width": 414,
+          "x": 0
+        },
+        "depth": 4,
+        "parentIndex": 1,
+        "hittable": true,
+        "enabled": true,
+        "index": 5,
+        "ref": "e6"
+      },
+      {
+        "type": "Other",
+        "label": "Real-time sync across devices. iPhone, iPad, Mac. Your library, reading progress, and bookmarks update instantly on every device.\nSYNC\nLIVE\nReal-time sync across devices\nYour library, reading progress, and bookmarks update instantly on every device.",
+        "rect": {
+          "height": 896,
+          "y": 0,
+          "width": 414,
+          "x": 0
+        },
+        "depth": 2,
+        "parentIndex": 1,
+        "hittable": true,
+        "enabled": true,
+        "index": 6,
+        "ref": "e7"
+      },
+      {
+        "type": "ScrollView",
+        "depth": 3,
+        "rect": {
+          "height": 896,
+          "y": 0,
+          "width": 414,
+          "x": 0
+        },
+        "parentIndex": 6,
+        "hittable": true,
+        "enabled": true,
+        "index": 7,
+        "ref": "e8"
+      },
+      {
+        "type": "Button",
+        "label": "Log in to Enable Sync",
+        "rect": {
+          "height": 48,
+          "y": 430,
+          "width": 344,
+          "x": 35
+        },
+        "depth": 4,
+        "parentIndex": 6,
+        "hittable": true,
+        "enabled": true,
+        "index": 8,
+        "ref": "e9"
+      },
+      {
+        "depth": 4,
+        "index": 9,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 6,
+        "label": "What is Sync?",
+        "rect": {
+          "height": 48,
+          "y": 556,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e10"
+      },
+      {
+        "depth": 4,
+        "index": 10,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 6,
+        "label": "Which devices support Sync?",
+        "rect": {
+          "height": 48,
+          "y": 604,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e11"
+      },
+      {
+        "depth": 4,
+        "index": 11,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 6,
+        "label": "What data is synced?",
+        "rect": {
+          "height": 48,
+          "y": 652,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e12"
+      },
+      {
+        "depth": 4,
+        "index": 12,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 6,
+        "label": "What data is not synced?",
+        "rect": {
+          "height": 48,
+          "y": 700,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e13"
+      },
+      {
+        "depth": 4,
+        "index": 13,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 6,
+        "label": "When does Sync happen?",
+        "rect": {
+          "height": 48,
+          "y": 748,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e14"
+      },
+      {
+        "depth": 4,
+        "index": 14,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 6,
+        "label": "How long does Sync take, and how much data does it use?",
+        "rect": {
+          "height": 56,
+          "y": 796,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e15"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 15,
+      "totalNodeCount": 15,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 266.9188976287842,
+        "presentationMs": 0.4349946975708008
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 151,
+        "p50Ms": 428,
+        "p95Ms": 514,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 151
+        }
+      }
+    },
+    "refsGeneration": 626409
+  }
+}

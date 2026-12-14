@@ -1,0 +1,309 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "index": 0,
+        "depth": 0,
+        "label": "Youshiki",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "height": 896,
+          "width": 414
+        },
+        "type": "Application",
+        "enabled": true,
+        "hittable": false,
+        "ref": "e1"
+      },
+      {
+        "index": 1,
+        "depth": 4,
+        "label": "Back",
+        "rect": {
+          "x": 20,
+          "y": 48,
+          "height": 44,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "identifier": "topbar.back",
+        "ref": "e2"
+      },
+      {
+        "index": 2,
+        "depth": 4,
+        "label": "Settings",
+        "rect": {
+          "x": 170,
+          "y": 48,
+          "height": 44,
+          "width": 74.5
+        },
+        "type": "StaticText",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "ref": "e3"
+      },
+      {
+        "index": 3,
+        "depth": 5,
+        "label": "Search settings",
+        "rect": {
+          "x": 350,
+          "y": 48,
+          "height": 44,
+          "width": 44
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "identifier": "topbar.search",
+        "ref": "e4"
+      },
+      {
+        "index": 4,
+        "depth": 2,
+        "label": "Appearance, Theme, date & time format",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "height": 896,
+          "width": 414
+        },
+        "type": "ScrollView",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 0,
+        "ref": "e5"
+      },
+      {
+        "index": 5,
+        "depth": 3,
+        "rect": {
+          "x": 20,
+          "y": 104,
+          "height": 792,
+          "width": 374
+        },
+        "type": "Other",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 4,
+        "ref": "e6",
+        "inheritsLabel": true
+      },
+      {
+        "index": 6,
+        "depth": 4,
+        "rect": {
+          "x": 20,
+          "y": 104,
+          "height": 73.5,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "identifier": "settings.group.appearance",
+        "ref": "e7",
+        "inheritsLabel": true
+      },
+      {
+        "index": 7,
+        "depth": 4,
+        "label": "Library, Categories, global update, chapter swipe",
+        "rect": {
+          "x": 20,
+          "y": 185.5,
+          "height": 73.5,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "identifier": "settings.group.library",
+        "ref": "e8"
+      },
+      {
+        "index": 8,
+        "depth": 4,
+        "label": "Reader, Reading mode, display, navigation",
+        "rect": {
+          "x": 20,
+          "y": 267,
+          "height": 73.5,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "identifier": "settings.group.reader",
+        "ref": "e9"
+      },
+      {
+        "index": 9,
+        "depth": 4,
+        "label": "Downloads, Automatic download, download ahead",
+        "rect": {
+          "x": 20,
+          "y": 348.5,
+          "height": 73.5,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "identifier": "settings.group.downloads",
+        "ref": "e10"
+      },
+      {
+        "index": 10,
+        "depth": 4,
+        "label": "Tracking, One-way progress sync, enhanced sync",
+        "rect": {
+          "x": 20,
+          "y": 430,
+          "height": 73.5,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "identifier": "settings.group.tracking",
+        "ref": "e11"
+      },
+      {
+        "index": 11,
+        "depth": 4,
+        "label": "Browse, Sources, extensions, global search",
+        "rect": {
+          "x": 20,
+          "y": 511.5,
+          "height": 73.5,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "identifier": "settings.group.browse",
+        "ref": "e12"
+      },
+      {
+        "index": 12,
+        "depth": 4,
+        "label": "Data and storage, Manual & automatic backups, storage space",
+        "rect": {
+          "x": 20,
+          "y": 593,
+          "height": 73.5,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "identifier": "settings.group.dataStorage",
+        "ref": "e13"
+      },
+      {
+        "index": 13,
+        "depth": 4,
+        "label": "Security and privacy, App lock, secure screen",
+        "rect": {
+          "x": 20,
+          "y": 674.5,
+          "height": 78,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "identifier": "settings.group.security",
+        "ref": "e14"
+      },
+      {
+        "index": 14,
+        "depth": 4,
+        "label": "Advanced, Dump crash logs, battery optimizations",
+        "rect": {
+          "x": 20,
+          "y": 760.5,
+          "height": 73.5,
+          "width": 374
+        },
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "identifier": "settings.group.advanced",
+        "ref": "e15"
+      },
+      {
+        "index": 15,
+        "value": "Youshiki 1.0 (1)",
+        "label": "About, Version, licenses, privacy, help",
+        "rect": {
+          "x": 20,
+          "y": 842,
+          "height": 54,
+          "width": 374
+        },
+        "depth": 4,
+        "type": "Button",
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 5,
+        "identifier": "settings.group.about",
+        "ref": "e16"
+      }
+    ],
+    "truncated": false,
+    "appName": "app.farees.youshiki",
+    "appBundleId": "app.farees.youshiki",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 16,
+      "totalNodeCount": 16,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 214.36595916748047,
+        "presentationMs": 0.5129575729370117
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 6,
+        "p50Ms": 399,
+        "p95Ms": 1562,
+        "maxMs": 1562,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 6
+        }
+      }
+    },
+    "refsGeneration": 249539
+  }
+}

@@ -1,0 +1,19 @@
+Youshiki parity API smoke
+2026-10-23T16:32:45Z
+PASS bundled Roboto and Dynamic Type: 17.0/48.0
+PASS fixed-height badge text at accessibility size
+PASS bounded custom top-bar text at accessibility size
+PASS filter pill text fits at accessibility size
+PASS shared scrollable pill row fits at accessibility size
+PASS shared value-row text and 51 x 31 toggle at accessibility size
+PASS settings value-row text and full-row tap target at accessibility size
+PASS browse merge and filter state checks
+PASS isolated download manifest, queue and recovery checks
+Published downloads on disk: 529
+PASS isolated backup category and tracker merge checks
+PASS history calendar-day grouping
+sources: 13
+library before: 24
+PASS saved chapter -1.0: 20 local pages extracted and decoded
+PASS owner library preserved
+No source HTTP call. Radio state, UI and gesture checks remain separate.

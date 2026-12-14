@@ -1,0 +1,68 @@
+Launched application with app.farees.youshiki bundle identifier.
+Waiting for the application to terminate…
+WARNING: Final field headers$delegate in class eu.kanade.tachiyomi.source.online.HttpSource has been mutated reflectively by class l in unnamed module @40669d39 (file:/var/mobile/Containers/Data/Application/5BF0B53D-E9F7-4151-87A3-0BC3FA2DDBB0/Library/Application%20Support/Youshiki/Extensions/eu.kanade.tachiyomi.extension.all.webtoons/106002/extension.jar)
+WARNING: Use --enable-final-field-mutation=ALL-UNNAMED to avoid a warning
+WARNING: Mutating final fields will be blocked in a future release unless final field mutation is enabled
+kotlin-logging: initializing... active logger factory: Slf4jLoggerFactory
+SLF4J(E): A service provider failed to instantiate:
+org.slf4j.spi.SLF4JServiceProvider: Provider ch.qos.logback.classic.spi.LogbackServiceProvider not found
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+YOUSHIKI_PROBE_REPORT_BEGIN
+Youshiki runtime probe
+2026-10-26T17:06:07Z
+native elapsed: 3.87 s
+
+JVM: OpenJDK 64-Bit Zero VM / 28-internal-adhoc.farees.openjdk-mobile
+Runtime version: 28-internal-adhoc.farees.openjdk-mobile
+java.home: /private/var/containers/Bundle/Application/58CBFAA7-A6E0-453E-8999-E0E362AFDF61/Youshiki.app/lib
+writable: /var/mobile/Containers/Data/Application/5BF0B53D-E9F7-4151-87A3-0BC3FA2DDBB0/Documents
+payload source: /private/var/containers/Bundle/Application/58CBFAA7-A6E0-453E-8999-E0E362AFDF61/Youshiki.app/ProbePayload.jar
+
+PASS copy external jar into writable container (37 ms)
+  /var/mobile/Containers/Data/Application/5BF0B53D-E9F7-4151-87A3-0BC3FA2DDBB0/Documents/ProbePayload-copy.jar (863 bytes)
+PASS zip read (2 ms)
+  5 entries, Payload.class present=true
+PASS dynamic class load + reflection (211 ms)
+  value=youshiki-payload-ok, isolated=true, origin=file:/var/mobile/Containers/Data/Application/5BF0B53D-E9F7-4151-87A3-0BC3FA2DDBB0/Documents/ProbePayload-copy.jar
+PASS unicode roundtrip (0 ms)
+  日本語 — manga ✓ 📖
+PASS worker thread join (2 ms)
+  value=thread-ok
+PASS HTTPS GET example.com (3377 ms)
+  status=200, bytes=256
+
+Module checks (needed by extension dependencies):
+PASS java.logging logger (0 ms)
+  handlers=0
+PASS java.xml parse (40 ms)
+  parser=DocumentBuilderFactoryImpl, text=yes
+PASS jdk.unsupported Unsafe (1 ms)
+  instance=true
+PASS jdk.zipfs jar filesystem (37 ms)
+  jar filesystem created and removed
+
+Informational:
+AVAILABLE java.util.logging.Logger in java.logging
+AVAILABLE javax.xml.parsers.DocumentBuilderFactory in java.xml
+UNAVAILABLE java.util.prefs.Preferences: java.lang.ClassNotFoundException: java.util.prefs.Preferences
+UNAVAILABLE java.awt.image.BufferedImage: java.lang.ClassNotFoundException: java.awt.image.BufferedImage
+AVAILABLE sun.security.ec.SunEC in java.base
+
+RESULT: 10 passed, 0 failed
+
+
+INSTALLED SOURCE SEARCH CHECK
+sources listed: 34
+weebcentral: PASS (5 + 5 results), one piece title true
+  search 1: PASS 5 mangas in 1404 ms
+  search 2: PASS 5 mangas in 1983 ms
+nhentaito: PASS (24 + 24 results)
+  search 1: PASS 24 mangas in 2151 ms
+  search 2: PASS 24 mangas in 621 ms
+mangadex: FAIL not installed, package eu.kanade.tachiyomi.extension.all.mangadex lang all
+INSTALLED SOURCE SEARCH CHECK FAIL 2/3 sources in 6199 ms
+
+YOUSHIKI_PROBE_REPORT_END
+The app terminated with the exit code 143.

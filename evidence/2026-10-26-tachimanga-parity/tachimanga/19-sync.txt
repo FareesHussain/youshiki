@@ -1,0 +1,22 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 15 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "FAQ"
+@e3 [navigation-bar] "Back"
+@e4 [button] "Back"
+@e5 [button] "Help"
+@e6 [other] "Sync"
+@e7 [other] "Real-time sync across devices. iPhone, iPad, Mac. Your library, reading progress, and bookmarks update instantly on every device.
+SYNC
+LIVE
+Real-time sync across devices
+Your library, reading progress, and bookmarks update instantly on every device."
+@e8 [scroll-area] [scrollable]
+@e9 [button] "Log in to Enable Sync"
+@e10 [button] "What is Sync?"
+@e11 [button] "Which devices support Sync?"
+@e12 [button] "What data is synced?"
+@e13 [button] "What data is not synced?"
+@e14 [button] "When does Sync happen?"
+@e15 [button] "How long does Sync take, and how much data does it use?"

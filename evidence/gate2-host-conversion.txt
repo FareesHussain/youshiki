@@ -1,0 +1,38 @@
+Gate 2 host evidence — 2026-10-22T05:43:05Z
+
+Fixture: tachiyomi-all.komga-v1.6.74.apk
+sha256: 0fd95b938742d7f203281350c7f901098425b6fe5eafab873411e2430bd693b9
+size: 93555 bytes
+
+== AndroidManifest (apk-parser 2.6.10) ==
+package=eu.kanade.tachiyomi.extension.all.komga
+label=Tachiyomi: Komga
+versionName=1.6.74
+versionCode=106074
+libVersion=1.6
+manifest <manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="106074" android:versionName="1.6.74" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="eu.kanade.tachiyomi.extension.all.komga" platformBuildVersionCode="37" platformBuildVersionName="17">
+manifest <uses-feature android:name="tachiyomi.extension" />
+manifest <meta-data android:name="tachiyomix.name" android:value="Komga" />
+manifest <meta-data android:name="tachiyomi.extension.class" android:value="keiyoushi.source.Generated" />
+manifest <meta-data android:name="tachiyomi.extension.nsfw" android:value="0" />
+manifest <meta-data android:name="tachiyomix.contentWarning" android:value="0" />
+manifest <meta-data android:name="tachiyomix.extensionLib" android:value="{4:1070386381}" />
+
+== DEX conversion (de.femtopedia.dex2jar:dex-translator:2.4.38) ==
+Dex2jar.from("classes.dex").to("komga-out.jar")
+dex classes: 102
+converted classes: 102
+dex class names (packaged only): Leu/kanade/tachiyomi/extension/all/komga/Komga; Lkeiyoushi/source/Generated; 
+
+== Declared factory after conversion ==
+public final class keiyoushi.source.Generated implements eu.kanade.tachiyomi.source.SourceFactory {
+  public keiyoushi.source.Generated();
+  public final java.util.List createSources();
+}
+
+== APK signature (apksig 9.4.0, dl.google.com maven) ==
+verified=true
+v1=false v2=true v3=false
+signer=CN=AntsyLich,O=WorkshopOfAntsyLich sha256=9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2
+
+Store index signingKeyFingerprint = 9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d

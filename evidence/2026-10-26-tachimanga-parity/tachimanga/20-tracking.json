@@ -1,0 +1,698 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "y": 0,
+          "width": 414,
+          "x": 0,
+          "height": 896
+        },
+        "index": 0,
+        "label": "Tachimanga",
+        "ref": "e1"
+      },
+      {
+        "depth": 1,
+        "enabled": true,
+        "type": "Other",
+        "hittable": true,
+        "rect": {
+          "y": 0,
+          "width": 414,
+          "x": 0,
+          "height": 896
+        },
+        "parentIndex": 0,
+        "index": 1,
+        "label": "Tracking services",
+        "ref": "e2"
+      },
+      {
+        "enabled": true,
+        "label": "Back",
+        "hittable": true,
+        "type": "NavigationBar",
+        "depth": 4,
+        "parentIndex": 1,
+        "index": 2,
+        "rect": {
+          "y": 48,
+          "width": 414,
+          "x": 0,
+          "height": 56
+        },
+        "ref": "e3"
+      },
+      {
+        "enabled": true,
+        "label": "Back",
+        "hittable": true,
+        "type": "Button",
+        "depth": 5,
+        "parentIndex": 2,
+        "index": 3,
+        "rect": {
+          "y": 52,
+          "width": 36,
+          "x": 24,
+          "height": 36
+        },
+        "ref": "e4"
+      },
+      {
+        "enabled": true,
+        "label": "Help",
+        "hittable": true,
+        "type": "Button",
+        "depth": 5,
+        "parentIndex": 2,
+        "index": 4,
+        "rect": {
+          "height": 36,
+          "y": 52,
+          "width": 36,
+          "x": 354
+        },
+        "ref": "e5"
+      },
+      {
+        "enabled": true,
+        "label": "Tracking",
+        "hittable": true,
+        "type": "Other",
+        "depth": 4,
+        "parentIndex": 1,
+        "index": 5,
+        "rect": {
+          "height": 56,
+          "y": 48,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e6"
+      },
+      {
+        "enabled": true,
+        "hittable": true,
+        "type": "ScrollView",
+        "depth": 2,
+        "parentIndex": 1,
+        "index": 6,
+        "rect": {
+          "height": 896,
+          "y": 0,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e7"
+      },
+      {
+        "enabled": true,
+        "label": "MyAnimeList",
+        "hittable": true,
+        "type": "Button",
+        "depth": 3,
+        "parentIndex": 1,
+        "index": 7,
+        "rect": {
+          "height": 56,
+          "y": 139,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e8"
+      },
+      {
+        "enabled": true,
+        "label": "Log in",
+        "hittable": true,
+        "type": "Button",
+        "depth": 3,
+        "parentIndex": 1,
+        "index": 8,
+        "rect": {
+          "height": 48,
+          "y": 143,
+          "width": 65.35617065429688,
+          "x": 324.6438293457031
+        },
+        "ref": "e9"
+      },
+      {
+        "depth": 3,
+        "index": 9,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "AniList",
+        "rect": {
+          "height": 56,
+          "y": 195,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e10"
+      },
+      {
+        "depth": 3,
+        "index": 10,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Log in",
+        "rect": {
+          "height": 48,
+          "y": 199,
+          "width": 65.35617065429688,
+          "x": 324.6438293457031
+        },
+        "ref": "e11"
+      },
+      {
+        "depth": 3,
+        "index": 11,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Bangumi",
+        "rect": {
+          "height": 56,
+          "y": 251,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e12"
+      },
+      {
+        "depth": 3,
+        "index": 12,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Log in",
+        "rect": {
+          "height": 48,
+          "y": 255,
+          "width": 65.35617065429688,
+          "x": 324.6438293457031
+        },
+        "ref": "e13"
+      },
+      {
+        "depth": 3,
+        "index": 13,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "MangaUpdates",
+        "rect": {
+          "height": 56,
+          "y": 307,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e14"
+      },
+      {
+        "depth": 3,
+        "index": 14,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Log in",
+        "rect": {
+          "height": 48,
+          "y": 311,
+          "width": 65.35617065429688,
+          "x": 324.6438293457031
+        },
+        "ref": "e15"
+      },
+      {
+        "depth": 3,
+        "index": 15,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "MangaBaka",
+        "rect": {
+          "height": 56,
+          "y": 363,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e16"
+      },
+      {
+        "depth": 3,
+        "index": 16,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Log in",
+        "rect": {
+          "height": 48,
+          "y": 367,
+          "width": 65.35617065429688,
+          "x": 324.6438293457031
+        },
+        "ref": "e17"
+      },
+      {
+        "depth": 3,
+        "index": 17,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Comick",
+        "rect": {
+          "height": 56,
+          "y": 419,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e18"
+      },
+      {
+        "depth": 3,
+        "index": 18,
+        "hittable": true,
+        "type": "Button",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Log in",
+        "rect": {
+          "height": 48,
+          "y": 423,
+          "width": 65.35617065429688,
+          "x": 324.6438293457031
+        },
+        "ref": "e19"
+      },
+      {
+        "depth": 2,
+        "index": 19,
+        "hittable": true,
+        "type": "StaticText",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Track reading progress for individual manga with external services. Local progress is uploaded automatically; remote progress can be applied manually from the Tracking panel.",
+        "rect": {
+          "height": 88,
+          "y": 475,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e20"
+      },
+      {
+        "depth": 2,
+        "index": 20,
+        "hittable": true,
+        "type": "StaticText",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Enhanced tracking",
+        "rect": {
+          "height": 35,
+          "y": 563,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e21"
+      },
+      {
+        "depth": 2,
+        "index": 21,
+        "hittable": true,
+        "type": "Other",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Komga\nInstall the Komga source to enable this tracker.",
+        "rect": {
+          "height": 72,
+          "y": 598,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e22"
+      },
+      {
+        "depth": 3,
+        "index": 22,
+        "hittable": false,
+        "type": "Image",
+        "enabled": false,
+        "parentIndex": 21,
+        "rect": {
+          "height": 72,
+          "y": 598,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e23",
+        "inheritsLabel": true
+      },
+      {
+        "depth": 3,
+        "index": 23,
+        "hittable": false,
+        "type": "Switch",
+        "enabled": false,
+        "parentIndex": 21,
+        "label": "0",
+        "rect": {
+          "height": 48,
+          "y": 610,
+          "width": 60,
+          "x": 330
+        },
+        "value": "0",
+        "ref": "e24"
+      },
+      {
+        "depth": 2,
+        "index": 24,
+        "hittable": true,
+        "type": "Other",
+        "enabled": true,
+        "parentIndex": 1,
+        "label": "Kavita",
+        "rect": {
+          "height": 72,
+          "y": 670,
+          "width": 414,
+          "x": 0
+        },
+        "ref": "e25"
+      },
+      {
+        "label": "Kavita",
+        "rect": {
+          "height": 72,
+          "y": 670,
+          "width": 414,
+          "x": 0
+        },
+        "parentIndex": 24,
+        "index": 25,
+        "enabled": false,
+        "depth": 3,
+        "type": "Image",
+        "hittable": false,
+        "ref": "e26"
+      },
+      {
+        "label": "Install the Kavita source to enable this tracker.",
+        "rect": {
+          "height": 32,
+          "y": 702,
+          "width": 234,
+          "x": 80
+        },
+        "parentIndex": 24,
+        "index": 26,
+        "enabled": true,
+        "depth": 3,
+        "type": "Other",
+        "hittable": true,
+        "ref": "e27"
+      },
+      {
+        "label": "Setup guide",
+        "rect": {
+          "height": 24,
+          "y": 714,
+          "width": 82,
+          "x": 125
+        },
+        "parentIndex": 26,
+        "index": 27,
+        "enabled": true,
+        "depth": 4,
+        "type": "Link",
+        "hittable": true,
+        "ref": "e28"
+      },
+      {
+        "label": "0",
+        "rect": {
+          "height": 48,
+          "y": 682,
+          "width": 60,
+          "x": 330
+        },
+        "parentIndex": 24,
+        "value": "0",
+        "index": 28,
+        "enabled": false,
+        "depth": 3,
+        "type": "Switch",
+        "hittable": false,
+        "ref": "e29"
+      },
+      {
+        "label": "Suwayomi",
+        "rect": {
+          "x": 0,
+          "width": 414,
+          "height": 72,
+          "y": 742
+        },
+        "parentIndex": 1,
+        "enabled": true,
+        "index": 29,
+        "depth": 2,
+        "hittable": true,
+        "type": "Other",
+        "ref": "e30"
+      },
+      {
+        "label": "Suwayomi",
+        "rect": {
+          "y": 742,
+          "width": 414,
+          "x": 0,
+          "height": 72
+        },
+        "parentIndex": 29,
+        "index": 30,
+        "enabled": false,
+        "depth": 3,
+        "type": "Image",
+        "hittable": false,
+        "ref": "e31"
+      },
+      {
+        "label": "Install the Suwayomi source to enable this tracker.",
+        "rect": {
+          "y": 774,
+          "width": 234,
+          "height": 32,
+          "x": 80
+        },
+        "parentIndex": 29,
+        "enabled": true,
+        "index": 31,
+        "depth": 3,
+        "hittable": true,
+        "type": "Other",
+        "ref": "e32"
+      },
+      {
+        "label": "Setup guide",
+        "rect": {
+          "y": 786,
+          "width": 82,
+          "height": 24,
+          "x": 151
+        },
+        "parentIndex": 31,
+        "enabled": true,
+        "index": 32,
+        "depth": 4,
+        "hittable": true,
+        "type": "Link",
+        "ref": "e33"
+      },
+      {
+        "label": "0",
+        "rect": {
+          "y": 754,
+          "width": 60,
+          "height": 48,
+          "x": 330
+        },
+        "parentIndex": 29,
+        "value": "0",
+        "enabled": false,
+        "index": 33,
+        "depth": 3,
+        "type": "Switch",
+        "hittable": false,
+        "ref": "e34"
+      },
+      {
+        "label": "Only supports the Komga, Kavita, and Suwayomi sources. Manga from these sources are automatically tracked when added to your library, with reading progress synced both ways.",
+        "rect": {
+          "y": 814,
+          "width": 414,
+          "height": 82,
+          "x": 0
+        },
+        "parentIndex": 1,
+        "enabled": true,
+        "index": 34,
+        "depth": 2,
+        "hittable": true,
+        "type": "StaticText",
+        "ref": "e35"
+      },
+      {
+        "label": "FAQ",
+        "rect": {
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "x": 0
+        },
+        "parentIndex": 1,
+        "enabled": true,
+        "index": 35,
+        "depth": 2,
+        "hittable": false,
+        "type": "Other",
+        "ref": "e36"
+      },
+      {
+        "label": "What is Tracking?",
+        "rect": {
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "x": 0
+        },
+        "parentIndex": 35,
+        "enabled": true,
+        "index": 36,
+        "depth": 3,
+        "hittable": false,
+        "type": "Button",
+        "ref": "e37"
+      },
+      {
+        "label": "How is Tracking different from Sync?",
+        "rect": {
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "x": 0
+        },
+        "parentIndex": 35,
+        "enabled": true,
+        "index": 37,
+        "depth": 3,
+        "hittable": false,
+        "type": "Button",
+        "ref": "e38"
+      },
+      {
+        "label": "How do I set up Tracking?",
+        "rect": {
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "x": 0
+        },
+        "parentIndex": 35,
+        "enabled": true,
+        "index": 38,
+        "depth": 3,
+        "hittable": false,
+        "type": "Button",
+        "ref": "e39"
+      },
+      {
+        "label": "When is progress uploaded to a tracker?",
+        "rect": {
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "x": 0
+        },
+        "parentIndex": 35,
+        "enabled": true,
+        "index": 39,
+        "depth": 3,
+        "hittable": false,
+        "type": "Button",
+        "ref": "e40"
+      },
+      {
+        "label": "When is tracker progress applied to local chapters?",
+        "rect": {
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "x": 0
+        },
+        "parentIndex": 35,
+        "enabled": true,
+        "index": 40,
+        "depth": 3,
+        "hittable": false,
+        "type": "Button",
+        "ref": "e41"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 41,
+      "totalNodeCount": 41,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 325.6399631500244,
+        "presentationMs": 0.9840726852416992
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 159,
+        "p50Ms": 429,
+        "p95Ms": 514,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 159
+        }
+      }
+    },
+    "refsGeneration": 626418
+  }
+}

@@ -1,0 +1,608 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 414,
+          "height": 896
+        },
+        "label": "Tachimanga",
+        "index": 0,
+        "ref": "e1"
+      },
+      {
+        "parentIndex": 0,
+        "depth": 1,
+        "label": "Tab Bar",
+        "hittable": true,
+        "index": 1,
+        "type": "Other",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 414,
+          "height": 896
+        },
+        "enabled": true,
+        "ref": "e2"
+      },
+      {
+        "parentIndex": 1,
+        "depth": 2,
+        "label": "Search",
+        "hittable": true,
+        "index": 2,
+        "type": "Other",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 414,
+          "height": 104
+        },
+        "enabled": true,
+        "ref": "e3"
+      },
+      {
+        "parentIndex": 2,
+        "depth": 4,
+        "label": "Search",
+        "hittable": true,
+        "index": 3,
+        "type": "NavigationBar",
+        "rect": {
+          "x": 0,
+          "y": 48,
+          "width": 414,
+          "height": 56
+        },
+        "enabled": true,
+        "ref": "e4"
+      },
+      {
+        "parentIndex": 3,
+        "depth": 5,
+        "label": "Search",
+        "hittable": true,
+        "index": 4,
+        "type": "Button",
+        "rect": {
+          "x": 242,
+          "y": 52,
+          "width": 40,
+          "height": 36
+        },
+        "enabled": true,
+        "ref": "e5"
+      },
+      {
+        "parentIndex": 3,
+        "depth": 5,
+        "label": "Global Search",
+        "hittable": true,
+        "index": 5,
+        "type": "Button",
+        "rect": {
+          "x": 298,
+          "y": 52,
+          "width": 38,
+          "height": 36
+        },
+        "enabled": true,
+        "ref": "e6"
+      },
+      {
+        "parentIndex": 3,
+        "depth": 5,
+        "label": "Languages",
+        "hittable": true,
+        "index": 6,
+        "type": "Button",
+        "rect": {
+          "x": 352,
+          "y": 52,
+          "width": 38,
+          "height": 36
+        },
+        "enabled": true,
+        "ref": "e7"
+      },
+      {
+        "parentIndex": 2,
+        "depth": 4,
+        "label": "Browse",
+        "hittable": true,
+        "index": 7,
+        "type": "Other",
+        "rect": {
+          "x": 0,
+          "y": 48,
+          "width": 414,
+          "height": 56
+        },
+        "enabled": true,
+        "ref": "e8"
+      },
+      {
+        "parentIndex": 7,
+        "depth": 5,
+        "label": "Sync Settings",
+        "hittable": true,
+        "index": 8,
+        "type": "Button",
+        "rect": {
+          "x": 118,
+          "y": 57,
+          "width": 32,
+          "height": 32
+        },
+        "enabled": true,
+        "ref": "e9"
+      },
+      {
+        "index": 9,
+        "label": "Sources",
+        "rect": {
+          "y": 106,
+          "width": 382,
+          "height": 44,
+          "x": 16
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "type": "ScrollView",
+        "depth": 4,
+        "ref": "e10"
+      },
+      {
+        "selected": true,
+        "index": 10,
+        "label": "Sources",
+        "rect": {
+          "y": 106,
+          "width": 191,
+          "height": 44,
+          "x": 16
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 9,
+        "type": "Button",
+        "depth": 5,
+        "ref": "e11"
+      },
+      {
+        "index": 11,
+        "label": "Extensions",
+        "rect": {
+          "y": 106,
+          "width": 191,
+          "height": 44,
+          "x": 207
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 9,
+        "type": "Button",
+        "depth": 5,
+        "ref": "e12"
+      },
+      {
+        "index": 12,
+        "label": "Last used",
+        "rect": {
+          "y": 0,
+          "width": 414,
+          "height": 896,
+          "x": 0
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 1,
+        "type": "Other",
+        "depth": 2,
+        "ref": "e13"
+      },
+      {
+        "index": 13,
+        "rect": {
+          "y": 0,
+          "width": 414,
+          "height": 896,
+          "x": 0
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "type": "ScrollView",
+        "depth": 3,
+        "ref": "e14"
+      },
+      {
+        "index": 14,
+        "label": "Kiutaku\nMulti",
+        "rect": {
+          "y": 216,
+          "width": 414,
+          "height": 72,
+          "x": 0
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e15"
+      },
+      {
+        "index": 15,
+        "rect": {
+          "y": 232,
+          "width": 40,
+          "height": 40,
+          "x": 328
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e16"
+      },
+      {
+        "index": 16,
+        "rect": {
+          "y": 232,
+          "width": 40,
+          "height": 40,
+          "x": 368
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e17"
+      },
+      {
+        "index": 17,
+        "label": "Multi",
+        "rect": {
+          "y": 288,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "type": "StaticText",
+        "depth": 3,
+        "ref": "e18"
+      },
+      {
+        "index": 18,
+        "label": "Kemono\nMulti",
+        "rect": {
+          "y": 344,
+          "width": 414,
+          "height": 72,
+          "x": 0
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e19"
+      },
+      {
+        "index": 19,
+        "rect": {
+          "y": 360,
+          "width": 40,
+          "height": 40,
+          "x": 288
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e20"
+      },
+      {
+        "index": 20,
+        "rect": {
+          "y": 360,
+          "width": 40,
+          "height": 40,
+          "x": 328
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e21"
+      },
+      {
+        "index": 21,
+        "rect": {
+          "y": 360,
+          "width": 40,
+          "height": 40,
+          "x": 368
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e22"
+      },
+      {
+        "index": 22,
+        "label": "Kiutaku\nMulti",
+        "rect": {
+          "y": 416,
+          "width": 414,
+          "height": 72,
+          "x": 0
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e23"
+      },
+      {
+        "index": 23,
+        "rect": {
+          "y": 432,
+          "width": 40,
+          "height": 40,
+          "x": 328
+        },
+        "enabled": true,
+        "hittable": true,
+        "parentIndex": 12,
+        "type": "Button",
+        "depth": 4,
+        "ref": "e24"
+      },
+      {
+        "parentIndex": 12,
+        "rect": {
+          "y": 432,
+          "width": 40,
+          "height": 40,
+          "x": 368
+        },
+        "enabled": true,
+        "index": 24,
+        "depth": 4,
+        "hittable": true,
+        "type": "Button",
+        "ref": "e25"
+      },
+      {
+        "label": "Local source",
+        "rect": {
+          "y": 488,
+          "width": 414,
+          "height": 56,
+          "x": 0
+        },
+        "parentIndex": 12,
+        "enabled": true,
+        "index": 25,
+        "depth": 3,
+        "hittable": true,
+        "type": "StaticText",
+        "ref": "e26"
+      },
+      {
+        "label": "Local source\nOther",
+        "rect": {
+          "y": 544,
+          "width": 414,
+          "height": 72,
+          "x": 0
+        },
+        "parentIndex": 12,
+        "enabled": true,
+        "index": 26,
+        "depth": 4,
+        "hittable": true,
+        "type": "Button",
+        "ref": "e27"
+      },
+      {
+        "parentIndex": 12,
+        "rect": {
+          "y": 560,
+          "width": 40,
+          "height": 40,
+          "x": 328
+        },
+        "enabled": true,
+        "index": 27,
+        "depth": 4,
+        "hittable": true,
+        "type": "Button",
+        "ref": "e28"
+      },
+      {
+        "parentIndex": 12,
+        "rect": {
+          "y": 560,
+          "width": 40,
+          "height": 40,
+          "x": 368
+        },
+        "enabled": true,
+        "index": 28,
+        "depth": 4,
+        "hittable": true,
+        "type": "Button",
+        "ref": "e29"
+      },
+      {
+        "label": "Tab Bar",
+        "rect": {
+          "y": 813,
+          "width": 414,
+          "height": 83,
+          "x": 0
+        },
+        "parentIndex": 1,
+        "enabled": true,
+        "index": 29,
+        "depth": 4,
+        "hittable": true,
+        "type": "TabBar",
+        "ref": "e30"
+      },
+      {
+        "label": "Library",
+        "rect": {
+          "y": 813,
+          "width": 372,
+          "height": 62,
+          "x": 21
+        },
+        "parentIndex": 29,
+        "enabled": true,
+        "index": 30,
+        "depth": 5,
+        "hittable": true,
+        "type": "Other",
+        "ref": "e31"
+      },
+      {
+        "label": "Library",
+        "rect": {
+          "y": 817,
+          "width": 79.4,
+          "height": 54,
+          "x": 25
+        },
+        "parentIndex": 30,
+        "enabled": true,
+        "index": 31,
+        "depth": 6,
+        "hittable": true,
+        "type": "Button",
+        "ref": "e32"
+      },
+      {
+        "label": "Updates",
+        "rect": {
+          "x": 96.15,
+          "y": 817,
+          "width": 79.4,
+          "height": 54
+        },
+        "parentIndex": 30,
+        "enabled": true,
+        "index": 32,
+        "depth": 6,
+        "hittable": true,
+        "type": "Button",
+        "ref": "e33"
+      },
+      {
+        "label": "Browse",
+        "rect": {
+          "width": 79.4,
+          "y": 817,
+          "height": 54,
+          "x": 167.3
+        },
+        "selected": true,
+        "parentIndex": 30,
+        "index": 33,
+        "enabled": true,
+        "depth": 6,
+        "type": "Button",
+        "hittable": true,
+        "ref": "e34"
+      },
+      {
+        "label": "History",
+        "rect": {
+          "width": 79.39999999999998,
+          "y": 817,
+          "height": 54,
+          "x": 238.45000000000005
+        },
+        "parentIndex": 30,
+        "index": 34,
+        "enabled": true,
+        "depth": 6,
+        "type": "Button",
+        "hittable": true,
+        "ref": "e35"
+      },
+      {
+        "label": "More",
+        "rect": {
+          "width": 79.39999999999998,
+          "y": 817,
+          "height": 54,
+          "x": 309.6
+        },
+        "parentIndex": 30,
+        "index": 35,
+        "enabled": true,
+        "depth": 6,
+        "type": "Button",
+        "hittable": true,
+        "ref": "e36"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 36,
+      "totalNodeCount": 36,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 506.6729784011841,
+        "presentationMs": 0.9570121765136719
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 253,
+        "p50Ms": 432,
+        "p95Ms": 698,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 253
+        }
+      }
+    },
+    "refsGeneration": 626511
+  }
+}

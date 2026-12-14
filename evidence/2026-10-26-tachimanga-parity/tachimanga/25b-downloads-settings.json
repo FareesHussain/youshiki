@@ -1,0 +1,184 @@
+{
+  "success": true,
+  "data": {
+    "nodes": [
+      {
+        "depth": 0,
+        "enabled": true,
+        "type": "Application",
+        "hittable": false,
+        "rect": {
+          "height": 896,
+          "x": 0,
+          "width": 414,
+          "y": 0
+        },
+        "label": "Tachimanga",
+        "index": 0,
+        "ref": "e1"
+      },
+      {
+        "depth": 1,
+        "enabled": true,
+        "type": "Other",
+        "hittable": true,
+        "rect": {
+          "height": 896,
+          "x": 0,
+          "width": 414,
+          "y": 0
+        },
+        "parentIndex": 0,
+        "label": "Concurrent downloads\n1",
+        "index": 1,
+        "ref": "e2"
+      },
+      {
+        "type": "NavigationBar",
+        "label": "Back",
+        "rect": {
+          "height": 56,
+          "x": 0,
+          "width": 414,
+          "y": 48
+        },
+        "depth": 4,
+        "parentIndex": 1,
+        "hittable": true,
+        "enabled": true,
+        "index": 2,
+        "ref": "e3"
+      },
+      {
+        "type": "Button",
+        "label": "Back",
+        "rect": {
+          "height": 36,
+          "x": 24,
+          "width": 36,
+          "y": 52
+        },
+        "depth": 5,
+        "parentIndex": 2,
+        "hittable": true,
+        "enabled": true,
+        "index": 3,
+        "ref": "e4"
+      },
+      {
+        "type": "Other",
+        "label": "Download settings",
+        "rect": {
+          "height": 56,
+          "x": 0,
+          "width": 414,
+          "y": 48
+        },
+        "depth": 4,
+        "parentIndex": 1,
+        "hittable": true,
+        "enabled": true,
+        "index": 4,
+        "ref": "e5"
+      },
+      {
+        "type": "ScrollView",
+        "depth": 2,
+        "rect": {
+          "height": 896,
+          "x": 0,
+          "width": 414,
+          "y": 0
+        },
+        "parentIndex": 1,
+        "hittable": true,
+        "enabled": true,
+        "index": 5,
+        "ref": "e6"
+      },
+      {
+        "type": "Button",
+        "label": "Concurrent downloads\n1",
+        "rect": {
+          "height": 72,
+          "x": 0,
+          "width": 414,
+          "y": 104
+        },
+        "depth": 2,
+        "parentIndex": 1,
+        "hittable": true,
+        "enabled": true,
+        "index": 6,
+        "ref": "e7"
+      },
+      {
+        "type": "Button",
+        "label": "Background Download\nDisable",
+        "rect": {
+          "height": 72,
+          "x": 0,
+          "width": 414,
+          "y": 176
+        },
+        "depth": 2,
+        "parentIndex": 1,
+        "hittable": true,
+        "enabled": true,
+        "index": 7,
+        "ref": "e8"
+      },
+      {
+        "type": "Switch",
+        "label": "Delete download after reading",
+        "rect": {
+          "height": 56,
+          "x": 0,
+          "width": 414,
+          "y": 248
+        },
+        "depth": 3,
+        "value": "0",
+        "hittable": true,
+        "parentIndex": 1,
+        "enabled": true,
+        "index": 8,
+        "ref": "e9"
+      }
+    ],
+    "truncated": false,
+    "appName": "com.mangacrush.ios",
+    "appBundleId": "com.mangacrush.ios",
+    "visibility": {
+      "partial": false,
+      "visibleNodeCount": 9,
+      "totalNodeCount": 9,
+      "reasons": []
+    },
+    "keyboard": {
+      "kind": "absent"
+    },
+    "snapshotQuality": {
+      "state": "healthy",
+      "backend": "tree",
+      "timing": {
+        "acquisitionMs": 246.40703201293945,
+        "presentationMs": 0.3540515899658203
+      }
+    },
+    "snapshotDiagnostics": {
+      "stats": {
+        "count": 190,
+        "p50Ms": 423,
+        "p95Ms": 513,
+        "maxMs": 5140,
+        "slowThresholdMs": 1500,
+        "platform": "ios",
+        "backends": {
+          "xctest": 190
+        }
+      }
+    },
+    "refsGeneration": 626449
+  }
+}

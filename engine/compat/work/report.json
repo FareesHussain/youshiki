@@ -1,0 +1,846 @@
+{
+  "ok": true,
+  "harness": "desktop-jvm-compat",
+  "api": "Tachiyomi extensions-lib 1.6",
+  "apk": {
+    "path": "/Users/farees/dev/indie/youshiki/engine/compat/fixtures/tachiyomi-all.webtoons-v1.6.2.apk",
+    "sha256": "8a9842dc5db97f9d3939a35eb819b154d5805a5338f5e35706d62bd3f0476079",
+    "bytes": 62811,
+    "package": "eu.kanade.tachiyomi.extension.all.webtoons",
+    "versionName": "1.6.2",
+    "versionCode": 106002,
+    "minSdk": 26,
+    "targetSdk": 37,
+    "factory": "keiyoushi.source.Generated",
+    "extensionLib": "{4:1070386381}",
+    "contentWarning": "0",
+    "signatureSchemes": [
+      "v2"
+    ],
+    "signerSha256": [
+      "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
+    ],
+    "sha256After": "8a9842dc5db97f9d3939a35eb819b154d5805a5338f5e35706d62bd3f0476079"
+  },
+  "conversion": {
+    "dexClasses": 51,
+    "dex2jarVersion": "2.4.38",
+    "repair": "dexSites=168 patchedSites=11 patchedClasses=11 ctorsAdded=11",
+    "jarSha256": "6f112ded3b588ddcab4c078633f9cdc361beb969d8d81f5096bc4368151870e9",
+    "jarBytes": 82565
+  },
+  "sources": [
+    {
+      "class": "l",
+      "name": "Webtoons.com",
+      "lang": "en",
+      "id": 2522335540328470744,
+      "baseUrl": "https://www.webtoons.com"
+    },
+    {
+      "class": "l",
+      "name": "Webtoons.com",
+      "lang": "id",
+      "id": 8749627068478740298,
+      "baseUrl": "https://www.webtoons.com"
+    },
+    {
+      "class": "l",
+      "name": "Webtoons.com",
+      "lang": "th",
+      "id": 3330861233813615504,
+      "baseUrl": "https://www.webtoons.com"
+    },
+    {
+      "class": "l",
+      "name": "Webtoons.com",
+      "lang": "es",
+      "id": 8664735734660636295,
+      "baseUrl": "https://www.webtoons.com"
+    },
+    {
+      "class": "l",
+      "name": "Webtoons.com",
+      "lang": "fr",
+      "id": 8251758253314457060,
+      "baseUrl": "https://www.webtoons.com"
+    },
+    {
+      "class": "l",
+      "name": "Webtoons.com",
+      "lang": "zh-Hant",
+      "id": 2959982438613576472,
+      "baseUrl": "https://www.webtoons.com"
+    },
+    {
+      "class": "l",
+      "name": "Webtoons.com",
+      "lang": "de",
+      "id": 1486822823904297379,
+      "baseUrl": "https://www.webtoons.com"
+    }
+  ],
+  "search": {
+    "query": "tower of god",
+    "count": 15,
+    "hasNextPage": false,
+    "first": [
+      "Tower of God: Urek Mazino | /en/fantasy/tower-of-god-urek-mazino/list?title_no=8136",
+      "Tower of God | /en/fantasy/tower-of-god/list?title_no=95",
+      "G.O.D. | /en/drama/god/list?title_no=4837",
+      "Tower Of God (No Mans Tower) | /en/canvas/tower-of-god-no-mans-tower/list?title_no=726081",
+      "In the Shadow of the Tower: Triple Blue | /en/canvas/in-the-shadow-of-the-tower-triple-blue/list?title_no=908587",
+      "Death Tower. | /en/canvas/death-tower/list?title_no=785461",
+      "THE TOWER. | /en/canvas/the-tower/list?title_no=624546",
+      "MAX BLADE: Code Of Honor | /en/canvas/max-blade-code-of-honor/list?title_no=237139",
+      "Pokey and the Quest for Power | /en/canvas/pokey-and-the-quest-for-power/list?title_no=644385",
+      "Power of 3 | /en/canvas/power-of-3/list?title_no=479936"
+    ]
+  },
+  "details": {
+    "title": "Tower of God: Urek Mazino",
+    "url": "/en/fantasy/tower-of-god-urek-mazino/list?title_no=8136",
+    "author": "SIU",
+    "artist": "SIU",
+    "status": 1,
+    "genres": "Fantasy",
+    "description": "You know him as the legendary Ranker, Urek Mazino—but once, he was just another Regular, climbing the Tower alongside both teammates and enemies. What awaits him after charging into the Tower, chasing after Phantaminum? Whatever it is he desires... will he find it there?"
+  },
+  "chapters": {
+    "count": 68,
+    "first": [
+      {
+        "name": "Ep. 68 - Head of the Ari Family (ch. 68)",
+        "url": "/en/fantasy/tower-of-god-urek-mazino/ep-68-head-of-the-ari-family/viewer?title_no=8136&episode_no=68",
+        "number": 68.0,
+        "dateUpload": 1793062869000
+      },
+      {
+        "name": "Ep. 67 - The Hidden Well and Moonlight (4) (ch. 67)",
+        "url": "/en/fantasy/tower-of-god-urek-mazino/ep-67-the-hidden-well-and-moonlight-4/viewer?title_no=8136&episode_no=67",
+        "number": 67.0,
+        "dateUpload": 1792458064000
+      },
+      {
+        "name": "Ep. 66 - The Hidden Well and Moonlight (3) (ch. 66)",
+        "url": "/en/fantasy/tower-of-god-urek-mazino/ep-66-the-hidden-well-and-moonlight-3/viewer?title_no=8136&episode_no=66",
+        "number": 66.0,
+        "dateUpload": 1791853264000
+      },
+      {
+        "name": "Ep. 65 - The Hidden Well and Moonlight (2) (ch. 65)",
+        "url": "/en/fantasy/tower-of-god-urek-mazino/ep-65-the-hidden-well-and-moonlight-2/viewer?title_no=8136&episode_no=65",
+        "number": 65.0,
+        "dateUpload": 1791248465000
+      },
+      {
+        "name": "Ep. 64 - The Hidden Well and Moonlight (1) (ch. 64)",
+        "url": "/en/fantasy/tower-of-god-urek-mazino/ep-64-the-hidden-well-and-moonlight-1/viewer?title_no=8136&episode_no=64",
+        "number": 64.0,
+        "dateUpload": 1790643664000
+      },
+      {
+        "name": "Ep. 63 - The Woman Who Guards the Well and Delamode (3) (ch. 63)",
+        "url": "/en/fantasy/tower-of-god-urek-mazino/ep-63-the-woman-who-guards-the-well-and-delamode-3/viewer?title_no=8136&episode_no=63",
+        "number": 63.0,
+        "dateUpload": 1790038864000
+      },
+      {
+        "name": "Ep. 62 - The Woman Who Guards the Well and Delamode (2) (ch. 62)",
+        "url": "/en/fantasy/tower-of-god-urek-mazino/ep-62-the-woman-who-guards-the-well-and-delamode-2/viewer?title_no=8136&episode_no=62",
+        "number": 62.0,
+        "dateUpload": 1789434075000
+      },
+      {
+        "name": "Ep. 61 - The Woman Who Guards the Well and Delamode (1) (ch. 61)",
+        "url": "/en/fantasy/tower-of-god-urek-mazino/ep-61-the-woman-who-guards-the-well-and-delamode-1/viewer?title_no=8136&episode_no=61",
+        "number": 61.0,
+        "dateUpload": 1788829274000
+      },
+      {
+        "name": "Ep. 60 - The Arie Family's Test (2) (ch. 60)",
+        "url": "/en/fantasy/tower-of-god-urek-mazino/ep-60-the-arie-familys-test-2/viewer?title_no=8136&episode_no=60",
+        "number": 60.0,
+        "dateUpload": 1788224478000
+      },
+      {
+        "name": "Ep. 59 - The Arie Family's Test (1) (ch. 59)",
+        "url": "/en/fantasy/tower-of-god-urek-mazino/ep-59-the-arie-familys-test-1/viewer?title_no=8136&episode_no=59",
+        "number": 59.0,
+        "dateUpload": 1787619675000
+      }
+    ]
+  },
+  "pages": {
+    "chapter": "Ep. 68 - Head of the Ari Family (ch. 68)",
+    "count": 126,
+    "first": [
+      {
+        "index": 0,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_207/1785736434691hpP5G_JPEG/17857364346452868_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 1,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_68/1785736434950ycI28_JPEG/17857364349166290_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 2,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_242/1785736435361fzf6K_JPEG/17857364353213065_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 3,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_216/1785736433539ASo9b_JPEG/17857364335235663_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 4,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_236/1785736433703ICLJ6_JPEG/17857364336914363_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 5,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_85/1785736433938BvsP7_JPEG/17857364339032142_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 6,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_118/1785736434245FyCbx_JPEG/17857364341906086_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 7,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_189/1785736432926FwS5a_JPEG/17857364328949581_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 8,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_144/1785736433148m8DrP_JPEG/17857364331251554_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 9,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_52/1785736433644NXi92_JPEG/1785736433618226_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fina.jpg?type=q90"
+      },
+      {
+        "index": 10,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_130/1785736433884wbFLP_JPEG/1785736433844295_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fina.jpg?type=q90"
+      },
+      {
+        "index": 11,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_165/1785736434305tuA89_JPEG/17857364342849236_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 12,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_91/1785736434622quVQu_JPEG/17857364345999427_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 13,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_279/1785736434993XG8xa_JPEG/17857364349308606_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 14,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_95/178573643576765f4z_JPEG/17857364357269633_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 15,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_226/1785736434023gLCl7_JPEG/17857364340069218_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 16,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_266/1785736434280xCWNQ_JPEG/17857364342389620_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 17,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_48/1785736434615jQzAT_JPEG/17857364345871248_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 18,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_244/1785736434826YSPbo_JPEG/17857364347932453_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 19,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_241/1785736432880QhCPb_JPEG/17857364328346943_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 20,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_282/1785736433154GyL2r_JPEG/17857364331293097_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 21,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_260/1785736433445zKnfx_JPEG/17857364334141023_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 22,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_255/1785736433738nPbqb_JPEG/17857364337078830_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 23,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_190/17857364346821X9BH_JPEG/17857364346639934_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 24,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_16/1785736434908U7eev_JPEG/17857364348851651_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 25,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_83/1785736435168peKiC_JPEG/17857364351219126_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 26,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_169/17857364357039WR4K_JPEG/17857364356613064_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 27,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_174/1785736433551JIonR_JPEG/17857364335142068_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 28,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_207/1785736433813FmSQb_JPEG/17857364337641449_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 29,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_277/1785736434038Ldu09_JPEG/17857364340142604_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 30,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_84/1785736434388zdvYo_JPEG/17857364343612179_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 31,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_138/1785736434583p3Hr1_JPEG/17857364345567873_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 32,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_72/178573643483612bRX_JPEG/17857364348176718_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 33,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_241/1785736435132wl2Sj_JPEG/17857364350868816_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 34,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_270/1785736435652EyBUU_JPEG/17857364355985966_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 35,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_86/1785736433394zB1vT_JPEG/17857364333577769_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 36,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_197/1785736433708vjmBo_JPEG/1785736433675494_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fina.jpg?type=q90"
+      },
+      {
+        "index": 37,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_277/1785736433957hRaIw_JPEG/17857364339246185_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 38,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_248/1785736434200o8iwQ_JPEG/17857364341804038_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 39,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_104/17857364300034fHrT_JPEG/17857364299689264_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 40,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_15/1785736430282Yej6L_JPEG/17857364302335288_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 41,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_23/1785736430643V0PMb_JPEG/17857364306061807_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 42,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_18/1785736431544OebBr_JPEG/17857364315111461_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 43,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_277/17857364318102QMa5_JPEG/17857364317802124_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 44,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_219/1785736432079yLHjy_JPEG/17857364320064106_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 45,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_77/1785736432666BCWir_JPEG/1785736432638327_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fina.jpg?type=q90"
+      },
+      {
+        "index": 46,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_155/1785736432919e3HEP_JPEG/17857364328878618_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 47,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_225/17857364357759Uu74_JPEG/1785736435721148_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fina.jpg?type=q90"
+      },
+      {
+        "index": 48,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_144/1785736436041dpm6f_JPEG/17857364360147635_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 49,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_70/17857364365955oVDn_JPEG/17857364365349001_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 50,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_172/1785736436905435e7_JPEG/17857364368849285_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 51,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_203/17857364352091EEqL_JPEG/17857364351807998_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 52,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_119/1785736436089W0PS7_JPEG/1785736436052908_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fina.jpg?type=q90"
+      },
+      {
+        "index": 53,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_74/1785736436402pNrIB_JPEG/17857364363586584_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 54,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_138/1785736436754tDkjJ_JPEG/17857364367181064_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 55,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_192/1785736433116acOz9_JPEG/17857364331031638_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 56,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_73/1785736433454gNyB1_JPEG/17857364334259598_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 57,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_189/1785736433690tPor1_JPEG/17857364336591775_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 58,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_52/1785736434003f07zn_JPEG/17857364339414889_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 59,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_62/1785736434308XLkcA_JPEG/17857364342899177_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 60,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_81/1785736434688MKAeD_JPEG/17857364346437961_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 61,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_290/178573643503434Rxk_JPEG/17857364349882357_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 62,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_9/1785736435380YXQMd_JPEG/17857364353479786_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 63,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_82/1785736431185RUyeU_JPEG/1785736431140296_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fina.jpg?type=q90"
+      },
+      {
+        "index": 64,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_119/1785736431628e1tNA_JPEG/17857364315936879_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 65,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_184/1785736431889h3iJc_JPEG/17857364318695849_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 66,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_156/1785736429998Ny4Gu_JPEG/17857364299592484_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 67,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_10/1785736430319QTMJf_JPEG/17857364302941254_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 68,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_256/1785736430871cdpXI_JPEG/17857364307509529_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 69,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_177/1785736431130OJneG_JPEG/1785736431102212_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fina.jpg?type=q90"
+      },
+      {
+        "index": 70,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_117/1785736430052Y2ES8_JPEG/17857364300155069_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 71,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_293/17857364305940m14f_JPEG/1785736430563168_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fina.jpg?type=q90"
+      },
+      {
+        "index": 72,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_285/1785736430838bvYdK_JPEG/17857364308109209_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 73,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_84/17857364312092dcGt_JPEG/17857364311779500_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 74,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_283/1785736431315hrAJg_JPEG/17857364312636555_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 75,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_187/1785736431624qk3VR_JPEG/17857364316093479_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 76,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_1/17857364319264dsoD_JPEG/17857364319051640_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 77,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_224/1785736432154URAD2_JPEG/17857364321316307_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 78,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_252/1785736430013T5OV6_JPEG/17857364299782609_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 79,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_131/1785736430389BN1fM_JPEG/17857364303619538_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 80,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_35/1785736430659tprtd_JPEG/17857364306352240_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 81,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_97/1785736430967LqLEk_JPEG/17857364309036096_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 82,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_114/1785736429997zCW1l_JPEG/17857364299739637_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 83,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_128/1785736430323yso06_JPEG/17857364302788651_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 84,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_106/1785736430615YIPfY_JPEG/17857364305673020_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 85,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_286/1785736430870bg5Tr_JPEG/17857364308494790_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 86,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_16/1785736430002SEcaR_JPEG/17857364299698765_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 87,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_157/1785736430276le94q_JPEG/17857364302305725_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 88,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_195/1785736430691U4AOf_JPEG/17857364306636067_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 89,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_10/1785736430892sBltV_JPEG/17857364308538950_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 90,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_13/1785736430016CpPTp_JPEG/17857364299723402_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 91,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_185/1785736430387N1Eck_JPEG/17857364303412364_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 92,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_21/1785736430717s2D8A_JPEG/17857364306699458_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 93,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_272/1785736431136xceB7_JPEG/17857364311067040_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 94,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_120/1785736431710Boy11_JPEG/1785736431669149_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fina.jpg?type=q90"
+      },
+      {
+        "index": 95,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_161/178573643198792T7W_JPEG/17857364319597642_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 96,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_151/1785736432256uxDUN_JPEG/17857364322201571_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 97,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_63/1785736433203dDd2E_JPEG/17857364331427387_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 98,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_226/17857364316733w0nV_JPEG/17857364316448475_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 99,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_206/1785736431949XXLWR_JPEG/178573643190145_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Final.jpg?type=q90"
+      },
+      {
+        "index": 100,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_247/1785736432195mi8bU_JPEG/17857364321634605_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 101,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_147/1785736432686NhcHn_JPEG/17857364326535092_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 102,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_285/1785736431455KhN3J_JPEG/17857364314177141_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 103,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_153/1785736431776DX4V5_JPEG/17857364317202904_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 104,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_68/1785736432063cRfAF_JPEG/17857364320129912_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 105,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_196/1785736432540Vtv2M_JPEG/17857364324485280_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 106,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_142/1785736432227xSqcE_JPEG/17857364321891554_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 107,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_175/1785736432613lCEoY_JPEG/17857364325624120_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 108,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_214/1785736432907lTUDg_JPEG/17857364328912100_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 109,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_41/1785736433160GM3IH_JPEG/17857364331341310_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 110,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_218/178573643188782XQU_JPEG/17857364318523870_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 111,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_254/17857364323402IpgN_JPEG/17857364322904805_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 112,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_68/1785736432658ghFtt_JPEG/17857364326118121_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 113,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_117/1785736432928O3Lt0_JPEG/17857364328925807_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 114,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_201/1785736430022FbzRw_JPEG/17857364299837883_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 115,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_223/1785736430694qnK91_JPEG/17857364306584406_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 116,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_86/1785736431232hGWkK_JPEG/17857364312116245_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 117,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_255/1785736431619IVkqr_JPEG/17857364315951095_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 118,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_300/1785736434302hjoUH_JPEG/17857364342728824_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 119,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_8/1785736434720TuuNi_JPEG/1785736434683306_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fina.jpg?type=q90"
+      },
+      {
+        "index": 120,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_192/17857364350454i4Ll_JPEG/17857364350198982_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 121,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_106/1785736435350LQlXR_JPEG/17857364353066087_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 122,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_162/1785736432747JHhSa_JPEG/17857364327262171_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 123,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_226/1785736433054eXrBq_JPEG/17857364330203438_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 124,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_287/1785736433747sMXWO_JPEG/17857364335652131_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      },
+      {
+        "index": 125,
+        "url": "",
+        "imageUrl": "https://webtoon-phinf.pstatic.net/20260803_50/1785736433953YEv1g_JPEG/17857364339373191_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90"
+      }
+    ]
+  },
+  "image": {
+    "status": 200,
+    "url": "https://webtoon-phinf.pstatic.net/20260803_207/1785736434691hpP5G_JPEG/17857364346452868_Tower_of_God__Urek_Mazino_Ep__68_-_Head_of_the_Ari_Family__Fin.jpg?type=q90",
+    "bytes": 192504,
+    "sha256": "62279eef93e09dcbecc69ff25ad6478758217f0851f8ac0de7606bbc68527f8b",
+    "path": "/Users/farees/dev/indie/youshiki/engine/compat/work/image.bin",
+    "requestHeaders": [
+      "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer: https://www.webtoons.com/",
+      "Origin: https://www.webtoons.com",
+      "Accept-Encoding: br, gzip, zstd"
+    ],
+    "responseHeaders": [
+      "accept-ranges: bytes",
+      "cache-control: max-age=2592000",
+      "content-length: 192504",
+      "content-type: image/jpeg",
+      "expires: Thu, 26 Nov 2026 01:04:43 GMT",
+      "last-modified: Tue, 27 Oct 2026 01:04:43 GMT",
+      "p3p: CP=\"ALL CURa ADMa DEVa TAIa OUR BUS IND PHY ONL UNI PUR FIN COM NAV INT DEM CNT STA POL HEA PRE LOC OTC\"",
+      "referrer-policy: unsafe-url",
+      "server: nfront",
+      "date: Wed, 28 Oct 2026 09:36:09 GMT",
+      "akamai-request-bc: [a=23.62.12.60,b=121995197,c=g,n=IN_KA_BANGALORE,o=24309]",
+      "access-control-expose-headers: Content-Length, Server, Cache-Control, Date, Accept-Ranges,Akamai-Request-BC",
+      "access-control-allow-origin: *"
+    ],
+    "setCookie": []
+  },
+  "cookies": [
+    "needGDPR=false; domain=webtoons.com; path=/; expiresAt=1793201768000",
+    "needCCPA=false; domain=webtoons.com; path=/; expiresAt=1793201768000",
+    "needCOPPA=false; domain=webtoons.com; path=/; expiresAt=1793201768000",
+    "countryCode=IN; domain=webtoons.com; path=/; expiresAt=1793201768000"
+  ],
+  "durationMs": 3037
+}

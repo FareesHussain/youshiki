@@ -1,0 +1,45 @@
+Page: com.mangacrush.ios
+App: com.mangacrush.ios
+Snapshot: 41 nodes
+@e1 [application] "Tachimanga"
+@e2 [other] "Tracking services"
+@e3 [navigation-bar] "Back"
+@e4 [button] "Back"
+@e5 [button] "Help"
+@e6 [other] "Tracking"
+@e7 [scroll-area] [scrollable]
+@e8 [button] "MyAnimeList"
+@e9 [button] "Log in"
+@e10 [button] "AniList"
+@e11 [button] "Log in"
+@e12 [button] "Bangumi"
+@e13 [button] "Log in"
+@e14 [button] "MangaUpdates"
+@e15 [button] "Log in"
+@e16 [button] "MangaBaka"
+@e17 [button] "Log in"
+@e18 [button] "Comick"
+@e19 [button] "Log in"
+@e20 [text] "Track reading progress for individual manga with external services. Local progress is uploaded automatically; remote progress can be applied manually from the Tracking panel."
+@e21 [text] "Enhanced tracking"
+@e22 [other] "Komga
+Install the Komga source to enable this tracker."
+@e23 [image] [disabled] [same label as parent]
+@e24 [switch] "0" [disabled]
+@e25 [other] "Kavita"
+@e26 [image] "Kavita" [disabled]
+@e27 [other] "Install the Kavita source to enable this tracker."
+@e28 [link] "Setup guide"
+@e29 [switch] "0" [disabled]
+@e30 [other] "Suwayomi"
+@e31 [image] "Suwayomi" [disabled]
+@e32 [other] "Install the Suwayomi source to enable this tracker."
+@e33 [link] "Setup guide"
+@e34 [switch] "0" [disabled]
+@e35 [text] "Only supports the Komga, Kavita, and Suwayomi sources. Manga from these sources are automatically tracked when added to your library, with reading progress synced both ways."
+@e36 [other] "FAQ"
+@e37 [button] "What is Tracking?"
+@e38 [button] "How is Tracking different from Sync?"
+@e39 [button] "How do I set up Tracking?"
+@e40 [button] "When is progress uploaded to a tracker?"
+@e41 [button] "When is tracker progress applied to local chapters?"

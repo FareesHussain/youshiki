@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MihonMoreSelected: Mihon Stable v0.21.2 app/src/main/res/drawable/animated_more.xml (Apache-2.0). Path data, group transforms and animator end state come from that vector. Only the empty trailing curve command and surrounding whitespace are dropped. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 1080 1080">
+  <g id="_R_G">
+    <g id="_R_G_L_2_G">
+      <path fill="#000000" d="M270.46 450.51 C220.99,450.51 180.52,490.99 180.52,540.46 C180.52,589.93 220.99,630.41 270.46,630.41 C319.93,630.41 360.41,589.93 360.41,540.46 C360.41,490.99 319.93,450.51 270.46,450.51"/>
+    </g>
+    <g id="_R_G_L_1_G">
+      <path fill="#000000" d="M540.31 450.51 C490.84,450.51 450.36,490.99 450.36,540.46 C450.36,589.93 490.84,630.41 540.31,630.41 C589.78,630.41 630.26,589.93 630.26,540.46 C630.26,490.99 589.78,450.51 540.31,450.51"/>
+    </g>
+    <g id="_R_G_L_0_G">
+      <path fill="#000000" d="M810.16 450.51 C760.68,450.51 720.21,490.99 720.21,540.46 C720.21,589.93 760.68,630.41 810.16,630.41 C859.63,630.41 900.1,589.93 900.1,540.46 C900.1,490.99 859.63,450.51 810.16,450.51"/>
+    </g>
+  </g>
+  <g id="time_group">
+  </g>
+</svg>
